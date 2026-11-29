@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-27T02:29:59.867Z",
+  "generated_at": "2026-11-29T02:29:59.672Z",
   "lang": "en",
   "slug": "zapfast",
   "url": "https://tesign.com/en/item/zapfast/",
@@ -127,10 +127,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-26T20:00:00.000Z",
-    "stars": 5131,
+    "as_of": "2026-11-28T07:00:00.000Z",
+    "stars": 5283,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-27T02:18:24.819Z",
+    "stars_checked_at": "2026-11-29T02:18:16.746Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -160,7 +160,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-11-26T20:00:00.000Z",
+    "as_of": "2026-11-28T07:00:00.000Z",
     "all_time": null,
     "rising": {
       "24h": null,
@@ -176,18 +176,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-11-24T21:32:01.000Z",
+    "pushed_at": "2026-11-29T01:35:10.000Z",
     "owner_type": "User",
-    "open_issues": 379,
-    "contributors": 96,
+    "open_issues": 394,
+    "contributors": 98,
     "releases_count": 50,
     "latest_release": {
       "tag": "v0.21.3",
       "published_at": "2026-11-17T05:06:07.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-27T02:18:24.819Z",
-    "core_checked_at": "2026-11-27T02:18:24.819Z"
+    "checked_at": "2026-11-29T02:18:16.746Z",
+    "core_checked_at": "2026-11-29T02:18:16.746Z"
   },
   "signals": [
     {

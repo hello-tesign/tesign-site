@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/aipoch-open-science/
 - JSON: https://tesign.com/en/item/aipoch-open-science/index.json
 - Korean Markdown: https://tesign.com/item/aipoch-open-science/index.md
-- Generated: 2026-11-27 02:29 UTC
+- Generated: 2026-11-29 02:29 UTC
 
 ## RANKS
 
-- SCIENCE #3 (As of 2026-11-26 20:00 UTC)
+- SCIENCE #3 (As of 2026-11-28 07:00 UTC)
 
 ## Numbers
 
-- 5,583 stars — checked on GitHub 2026-11-27 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-26 20:00 UTC)
+- 5,592 stars — checked on GitHub 2026-11-29 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +32,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-27 01:09 UTC
-- Latest release: v1.3.5 (2026-11-26)
+- Last commit: 2026-11-29 01:48 UTC
+- Latest release: nightly (2026-09-03) · pre-release
 - Contributors: 35
-- Open issues (incl. PRs): 38
+- Open issues (incl. PRs): 44
 - Made by: an organization
-- Checked on GitHub: 2026-11-27 02:17 UTC
+- Checked on GitHub: 2026-11-29 02:17 UTC
 
 ## Signals and evidence
 

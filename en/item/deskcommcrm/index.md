@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/deskcommcrm/
 - JSON: https://tesign.com/en/item/deskcommcrm/index.json
 - Korean Markdown: https://tesign.com/item/deskcommcrm/index.md
-- Generated: 2026-11-27 02:29 UTC
+- Generated: 2026-11-29 02:29 UTC
 
 ## RANKS
 
-- COMMERCE #3 (As of 2026-11-26 20:00 UTC)
+- COMMERCE #3 (As of 2026-11-28 07:00 UTC)
 
 ## Numbers
 
-- 5,574 stars — checked on GitHub 2026-11-27 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-26 20:00 UTC)
+- 5,605 stars — checked on GitHub 2026-11-29 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +32,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-26 21:30 UTC
-- Latest release: v1.126.0 (2026-11-25)
-- Contributors: 282
-- Open issues (incl. PRs): 503
+- Last commit: 2026-11-29 01:57 UTC
+- Latest release: v1.129.0 (2026-11-28)
+- Contributors: 289
+- Open issues (incl. PRs): 502
 - Made by: an individual
-- Checked on GitHub: 2026-11-27 02:16 UTC
+- Checked on GitHub: 2026-11-29 02:16 UTC
 
 ## TESIGN TAKE
 

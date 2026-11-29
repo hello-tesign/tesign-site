@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-27T02:29:59.867Z",
+  "generated_at": "2026-11-29T02:29:59.672Z",
   "lang": "ko",
   "slug": "ui-ux-pro-max-skill",
   "url": "https://tesign.com/item/ui-ux-pro-max-skill/",
@@ -85,18 +85,16 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-26T20:00:00.000Z",
-    "stars": 154663,
+    "as_of": "2026-11-28T07:00:00.000Z",
+    "stars": 155588,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-27T02:15:21.784Z",
+    "stars_checked_at": "2026-11-29T02:15:20.654Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 4,
-    "star_delta_7d": 8,
-    "star_delta_30d": 8,
+    "star_delta_24h": null,
+    "star_delta_7d": 10,
+    "star_delta_30d": 10,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
-      null,
-      null,
       null,
       null,
       null,
@@ -108,7 +106,9 @@
       4,
       null,
       null,
-      4
+      4,
+      2,
+      null
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -118,8 +118,8 @@
     "method": "별 총합 = GitHub에서 마지막으로 확인한 값(stars_checked_at) + 그 뒤 GH Archive에서 관측한 증가. 24h·7d·30d 증가는 GH Archive 시간별 이벤트를 기준 시각(as_of)까지 합한 값. 우리 점수는 없습니다."
   },
   "ranks": {
-    "as_of": "2026-11-26T20:00:00.000Z",
-    "all_time": 11,
+    "as_of": "2026-11-28T07:00:00.000Z",
+    "all_time": 10,
     "rising": {
       "24h": null,
       "7d": null,
@@ -129,7 +129,7 @@
       {
         "category": "ai",
         "label": "AI",
-        "rank": 10
+        "rank": 9
       },
       {
         "category": "design",
@@ -139,18 +139,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-11-27T01:05:17.000Z",
+    "pushed_at": "2026-11-28T22:04:38.000Z",
     "owner_type": "Organization",
-    "open_issues": 87,
-    "contributors": 129,
+    "open_issues": 88,
+    "contributors": 130,
     "releases_count": 41,
     "latest_release": {
       "tag": "v2.15.0",
       "published_at": "2026-08-13T17:10:40.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-27T02:15:21.784Z",
-    "core_checked_at": "2026-11-27T02:15:21.784Z"
+    "checked_at": "2026-11-29T02:15:20.654Z",
+    "core_checked_at": "2026-11-29T02:15:20.654Z"
   },
   "signals": [],
   "images": {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-27T02:29:59.867Z",
+  "generated_at": "2026-11-29T02:29:59.672Z",
   "lang": "en",
   "slug": "proton-cli",
   "url": "https://tesign.com/en/item/proton-cli/",
@@ -119,10 +119,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-26T20:00:00.000Z",
-    "stars": 121,
+    "as_of": "2026-11-28T07:00:00.000Z",
+    "stars": 122,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-27T02:17:16.674Z",
+    "stars_checked_at": "2026-11-29T02:17:10.219Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -153,7 +153,7 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-23T15:17:02.000Z",
+    "pushed_at": "2026-11-27T11:21:16.000Z",
     "owner_type": "User",
     "open_issues": 0,
     "contributors": 1,
@@ -163,8 +163,8 @@
       "published_at": "2026-11-23T15:20:55.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-27T02:17:16.674Z",
-    "core_checked_at": "2026-11-27T02:17:16.674Z"
+    "checked_at": "2026-11-29T02:17:10.219Z",
+    "core_checked_at": "2026-11-29T02:17:10.219Z"
   },
   "signals": [
     {

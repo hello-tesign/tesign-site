@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/status-trio/
 - JSON: https://tesign.com/en/item/status-trio/index.json
 - Korean Markdown: https://tesign.com/item/status-trio/index.md
-- Generated: 2026-11-27 02:29 UTC
+- Generated: 2026-11-29 02:29 UTC
 
 ## Numbers
 
-- 2,155 stars — checked on GitHub 2026-11-27 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-26 20:00 UTC)
+- 2,183 stars — checked on GitHub 2026-11-29 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-27 01:52 UTC
+- Last commit: 2026-11-28 17:26 UTC
 - Latest release: v1.10.5 (2026-11-24)
 - Contributors: 24
-- Open issues (incl. PRs): 36
+- Open issues (incl. PRs): 41
 - Made by: an individual
-- Checked on GitHub: 2026-11-27 02:16 UTC
+- Checked on GitHub: 2026-11-29 02:16 UTC
 
 ## TESIGN TAKE
 

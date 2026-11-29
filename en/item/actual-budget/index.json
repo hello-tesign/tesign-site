@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-27T02:29:59.867Z",
+  "generated_at": "2026-11-29T02:29:59.672Z",
   "lang": "en",
   "slug": "actual-budget",
   "url": "https://tesign.com/en/item/actual-budget/",
@@ -88,10 +88,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-26T20:00:00.000Z",
-    "stars": 30476,
+    "as_of": "2026-11-28T07:00:00.000Z",
+    "stars": 30522,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-27T02:16:03.313Z",
+    "stars_checked_at": "2026-11-29T02:15:59.994Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -121,8 +121,8 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-11-26T20:00:00.000Z",
-    "all_time": 237,
+    "as_of": "2026-11-28T07:00:00.000Z",
+    "all_time": 235,
     "rising": {
       "24h": null,
       "7d": null,
@@ -142,18 +142,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-11-26T23:56:52.000Z",
+    "pushed_at": "2026-11-28T22:15:46.000Z",
     "owner_type": "Organization",
-    "open_issues": 187,
-    "contributors": 815,
+    "open_issues": 181,
+    "contributors": 818,
     "releases_count": 64,
     "latest_release": {
       "tag": "v26.11.0",
       "published_at": "2026-11-02T01:54:02.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-27T02:16:03.313Z",
-    "core_checked_at": "2026-11-27T02:16:03.313Z"
+    "checked_at": "2026-11-29T02:15:59.994Z",
+    "core_checked_at": "2026-11-29T02:15:59.994Z"
   },
   "signals": [],
   "images": {

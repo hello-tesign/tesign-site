@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/gitdiagram/
 - JSON: https://tesign.com/en/item/gitdiagram/index.json
 - Korean Markdown: https://tesign.com/item/gitdiagram/index.md
-- Generated: 2026-11-27 02:29 UTC
+- Generated: 2026-11-29 02:29 UTC
 
 ## Numbers
 
-- 19,137 stars — checked on GitHub 2026-11-27 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-26 20:00 UTC)
+- 19,155 stars — checked on GitHub 2026-11-29 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -31,9 +31,9 @@
 - Last commit: 2026-11-23 23:35 UTC
 - Latest release: no releases
 - Contributors: 5
-- Open issues (incl. PRs): 55
+- Open issues (incl. PRs): 56
 - Made by: an individual
-- Checked on GitHub: 2026-11-27 02:16 UTC
+- Checked on GitHub: 2026-11-29 02:16 UTC
 
 ## TESIGN TAKE
 

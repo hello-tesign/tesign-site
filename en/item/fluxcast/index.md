@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/fluxcast/
 - JSON: https://tesign.com/en/item/fluxcast/index.json
 - Korean Markdown: https://tesign.com/item/fluxcast/index.md
-- Generated: 2026-11-27 02:29 UTC
+- Generated: 2026-11-29 02:29 UTC
 
 ## Numbers
 
-- 512 stars — checked on GitHub 2026-11-27 02:15 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-26 20:00 UTC)
+- 514 stars — checked on GitHub 2026-11-29 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
 - 1 Show HN points — observed 2026-10-01 02:02 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -31,10 +31,10 @@
 
 - Last commit: 2026-11-10 22:35 UTC
 - Latest release: v0.3.0 (2026-11-03)
-- Contributors: 29
+- Contributors: 28
 - Open issues (incl. PRs): 38
 - Made by: an individual
-- Checked on GitHub: 2026-11-27 02:15 UTC
+- Checked on GitHub: 2026-11-29 02:15 UTC
 
 ## Signals and evidence
 

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-27T02:29:59.867Z",
+  "generated_at": "2026-11-29T02:29:59.672Z",
   "lang": "ko",
   "slug": "martin-loop",
   "url": "https://tesign.com/item/martin-loop/",
@@ -118,10 +118,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-26T20:00:00.000Z",
+    "as_of": "2026-11-28T07:00:00.000Z",
     "stars": 262,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-27T02:18:25.846Z",
+    "stars_checked_at": "2026-11-29T02:18:17.651Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -152,18 +152,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-27T01:15:14.000Z",
+    "pushed_at": "2026-11-27T02:42:34.000Z",
     "owner_type": "User",
-    "open_issues": 4,
+    "open_issues": 2,
     "contributors": 5,
-    "releases_count": 121,
+    "releases_count": 123,
     "latest_release": {
-      "tag": "v0.10.0",
-      "published_at": "2026-11-19T02:54:18.000Z",
+      "tag": "v1.0.0",
+      "published_at": "2026-11-27T03:02:22.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-27T02:18:25.846Z",
-    "core_checked_at": "2026-11-27T02:18:25.846Z"
+    "checked_at": "2026-11-29T02:18:17.651Z",
+    "core_checked_at": "2026-11-29T02:18:17.651Z"
   },
   "signals": [],
   "images": {

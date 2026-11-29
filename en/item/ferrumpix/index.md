@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/ferrumpix/
 - JSON: https://tesign.com/en/item/ferrumpix/index.json
 - Korean Markdown: https://tesign.com/item/ferrumpix/index.md
-- Generated: 2026-11-27 02:29 UTC
+- Generated: 2026-11-29 02:29 UTC
 
 ## Numbers
 
-- 769 stars — checked on GitHub 2026-11-27 02:18 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-26 20:00 UTC)
+- 770 stars — checked on GitHub 2026-11-29 02:18 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
 - 2 Show HN points — observed 2026-09-13 14:16 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-27 01:42 UTC
-- Latest release: latest (2026-11-25)
+- Last commit: 2026-11-28 21:55 UTC
+- Latest release: 0.9.93-3 (2026-11-27)
 - Contributors: 5
-- Open issues (incl. PRs): 9
+- Open issues (incl. PRs): 8
 - Made by: an individual
-- Checked on GitHub: 2026-11-27 02:18 UTC
+- Checked on GitHub: 2026-11-29 02:18 UTC
 
 ## Signals and evidence
 

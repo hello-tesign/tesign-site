@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-27T02:29:59.867Z",
+  "generated_at": "2026-11-29T02:29:59.672Z",
   "lang": "ko",
   "slug": "partmode",
   "url": "https://tesign.com/item/partmode/",
@@ -116,10 +116,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-26T20:00:00.000Z",
+    "as_of": "2026-11-28T07:00:00.000Z",
     "stars": 434,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-27T02:17:33.295Z",
+    "stars_checked_at": "2026-11-29T02:17:26.682Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -160,8 +160,8 @@
       "published_at": "2026-08-10T16:36:53.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-11-27T02:17:33.295Z",
-    "core_checked_at": "2026-11-27T02:17:33.295Z"
+    "checked_at": "2026-11-29T02:17:26.682Z",
+    "core_checked_at": "2026-11-29T02:17:26.682Z"
   },
   "signals": [
     {
