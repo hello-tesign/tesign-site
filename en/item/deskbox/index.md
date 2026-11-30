@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/deskbox/
 - JSON: https://tesign.com/en/item/deskbox/index.json
 - Korean Markdown: https://tesign.com/item/deskbox/index.md
-- Generated: 2026-11-29 02:29 UTC
+- Generated: 2026-11-30 02:29 UTC
 
 ## Numbers
 
-- 9,910 stars — checked on GitHub 2026-11-29 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
+- 10,044 stars — checked on GitHub 2026-11-30 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-29 09:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -31,9 +31,9 @@
 - Last commit: 2026-11-25 08:18 UTC
 - Latest release: v1.6.2 (2026-11-25)
 - Contributors: 1
-- Open issues (incl. PRs): 115
+- Open issues (incl. PRs): 116
 - Made by: an individual
-- Checked on GitHub: 2026-11-29 02:17 UTC
+- Checked on GitHub: 2026-11-30 02:17 UTC
 
 ## TESIGN TAKE
 

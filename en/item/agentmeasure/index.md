@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/agentmeasure/
 - JSON: https://tesign.com/en/item/agentmeasure/index.json
 - Korean Markdown: https://tesign.com/item/agentmeasure/index.md
-- Generated: 2026-11-29 02:29 UTC
+- Generated: 2026-11-30 02:29 UTC
 
 ## Numbers
 
-- 221 stars — checked on GitHub 2026-11-29 02:15 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
+- 221 stars — checked on GitHub 2026-11-30 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-29 09:00 UTC)
 - 2 Show HN points — observed 2026-09-25 10:49 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-27 12:41 UTC
-- Latest release: v1.0.0 (2026-11-27)
+- Last commit: 2026-11-29 14:03 UTC
+- Latest release: v1.1.1 (2026-11-29)
 - Contributors: 21
 - Open issues (incl. PRs): 11
 - Made by: an individual
-- Checked on GitHub: 2026-11-29 02:15 UTC
+- Checked on GitHub: 2026-11-30 02:15 UTC
 
 ## Signals and evidence
 

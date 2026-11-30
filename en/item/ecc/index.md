@@ -5,13 +5,13 @@
 - Page: https://tesign.com/en/item/ecc/
 - JSON: https://tesign.com/en/item/ecc/index.json
 - Korean Markdown: https://tesign.com/item/ecc/index.md
-- Generated: 2026-11-29 02:29 UTC
+- Generated: 2026-11-30 02:29 UTC
 
 ## Numbers
 
-- 312,532 stars — checked on GitHub 2026-11-29 02:16 UTC
-- 7-day +12 observed via GH Archive (as of 2026-11-28 07:00 UTC)
-- 24h +2 ★ · 30d +12 ★ (as of 2026-11-28 07:00 UTC)
+- 313,047 stars — checked on GitHub 2026-11-30 02:16 UTC
+- 7-day +12 observed via GH Archive (as of 2026-11-29 09:00 UTC)
+- 24h +2 ★ · 30d +12 ★ (as of 2026-11-29 09:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,9 +32,9 @@
 - Last commit: 2026-11-23 04:55 UTC
 - Latest release: v2.2.3 (2026-10-01)
 - Contributors: 547
-- Open issues (incl. PRs): 245
+- Open issues (incl. PRs): 249
 - Made by: an individual
-- Checked on GitHub: 2026-11-29 02:16 UTC
+- Checked on GitHub: 2026-11-30 02:16 UTC
 
 ## TESIGN TAKE
 

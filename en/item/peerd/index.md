@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/peerd/
 - JSON: https://tesign.com/en/item/peerd/index.json
 - Korean Markdown: https://tesign.com/item/peerd/index.md
-- Generated: 2026-11-29 02:29 UTC
+- Generated: 2026-11-30 02:29 UTC
 
 ## Numbers
 
-- 430 stars — checked on GitHub 2026-11-29 02:18 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
+- 434 stars — checked on GitHub 2026-11-30 02:18 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-29 09:00 UTC)
 - 75 Show HN points — observed 2026-09-13 15:49 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-28 21:09 UTC
-- Latest release: nightly (2026-11-18) · pre-release
+- Last commit: 2026-11-29 03:02 UTC
+- Latest release: v0.11.0 (2026-11-29)
 - Contributors: 9
 - Open issues (incl. PRs): 58
 - Made by: an individual
-- Checked on GitHub: 2026-11-29 02:18 UTC
+- Checked on GitHub: 2026-11-30 02:18 UTC
 
 ## Signals and evidence
 

@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/anydoc/
 - JSON: https://tesign.com/en/item/anydoc/index.json
 - Korean Markdown: https://tesign.com/item/anydoc/index.md
-- Generated: 2026-11-29 02:29 UTC
+- Generated: 2026-11-30 02:29 UTC
 
 ## RANKS
 
-- PRODUCTIVITY #19 (As of 2026-11-28 07:00 UTC)
+- PRODUCTIVITY #19 (As of 2026-11-29 09:00 UTC)
 
 ## Numbers
 
-- 23,745 stars — checked on GitHub 2026-11-29 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
+- 23,767 stars — checked on GitHub 2026-11-30 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-29 09:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -35,9 +35,9 @@
 - Last commit: 2026-11-18 20:15 UTC
 - Latest release: v0.2.5 (2026-11-18)
 - Contributors: 10
-- Open issues (incl. PRs): 141
+- Open issues (incl. PRs): 142
 - Made by: an organization
-- Checked on GitHub: 2026-11-29 02:16 UTC
+- Checked on GitHub: 2026-11-30 02:17 UTC
 
 ## TESIGN TAKE
 

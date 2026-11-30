@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/gods-eye-view/
 - JSON: https://tesign.com/en/item/gods-eye-view/index.json
 - Korean Markdown: https://tesign.com/item/gods-eye-view/index.md
-- Generated: 2026-11-29 02:29 UTC
+- Generated: 2026-11-30 02:29 UTC
 
 ## RANKS
 
-- All-time #82 · DATA #2 · SCIENCE #1 (As of 2026-11-28 07:00 UTC)
+- All-time #82 · DATA #2 · SCIENCE #1 (As of 2026-11-29 09:00 UTC)
 
 ## Numbers
 
-- 67,346 stars — checked on GitHub 2026-11-29 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-28 07:00 UTC)
+- 67,489 stars — checked on GitHub 2026-11-30 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-29 09:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -31,12 +31,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-29 01:58 UTC
+- Last commit: 2026-11-30 02:11 UTC
 - Latest release: v0.3.0 (2026-10-28)
 - Contributors: 118
-- Open issues (incl. PRs): 456
+- Open issues (incl. PRs): 455
 - Made by: an individual
-- Checked on GitHub: 2026-11-29 02:16 UTC
+- Checked on GitHub: 2026-11-30 02:16 UTC
 
 ## TESIGN TAKE
 

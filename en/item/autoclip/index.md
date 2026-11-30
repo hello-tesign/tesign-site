@@ -5,17 +5,17 @@
 - Page: https://tesign.com/en/item/autoclip/
 - JSON: https://tesign.com/en/item/autoclip/index.json
 - Korean Markdown: https://tesign.com/item/autoclip/index.md
-- Generated: 2026-11-29 02:29 UTC
+- Generated: 2026-11-30 02:29 UTC
 
 ## RANKS
 
-- MEDIA #10 (As of 2026-11-28 07:00 UTC)
+- MEDIA #10 (As of 2026-11-29 09:00 UTC)
 
 ## Numbers
 
-- 18,166 stars — checked on GitHub 2026-11-29 02:15 UTC
-- 7-day +14 observed via GH Archive (as of 2026-11-28 07:00 UTC)
-- 24h +2 ★ · 30d +14 ★ (as of 2026-11-28 07:00 UTC)
+- 18,710 stars — checked on GitHub 2026-11-30 02:15 UTC
+- 7-day +14 observed via GH Archive (as of 2026-11-29 09:00 UTC)
+- 24h +2 ★ · 30d +14 ★ (as of 2026-11-29 09:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -33,12 +33,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-28 15:53 UTC
-- Latest release: v1.6.3 (2026-11-28)
-- Contributors: 14
-- Open issues (incl. PRs): 27
+- Last commit: 2026-11-30 02:07 UTC
+- Latest release: v1.6.4 (2026-11-29)
+- Contributors: 15
+- Open issues (incl. PRs): 37
 - Made by: an individual
-- Checked on GitHub: 2026-11-29 02:15 UTC
+- Checked on GitHub: 2026-11-30 02:15 UTC
 
 ## TESIGN TAKE
 

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-29T02:29:59.672Z",
+  "generated_at": "2026-11-30T02:29:59.774Z",
   "lang": "en",
   "slug": "deskcommcrm",
   "url": "https://tesign.com/en/item/deskcommcrm/",
@@ -115,10 +115,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-28T07:00:00.000Z",
-    "stars": 5605,
+    "as_of": "2026-11-29T09:00:00.000Z",
+    "stars": 5613,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-29T02:16:37.769Z",
+    "stars_checked_at": "2026-11-30T02:16:40.160Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -148,7 +148,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-11-28T07:00:00.000Z",
+    "as_of": "2026-11-29T09:00:00.000Z",
     "all_time": null,
     "rising": {
       "24h": null,
@@ -164,18 +164,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-11-29T01:57:22.000Z",
+    "pushed_at": "2026-11-29T18:29:16.000Z",
     "owner_type": "User",
-    "open_issues": 502,
-    "contributors": 289,
+    "open_issues": 508,
+    "contributors": 291,
     "releases_count": 155,
     "latest_release": {
       "tag": "v1.129.0",
       "published_at": "2026-11-28T18:22:57.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-29T02:16:37.769Z",
-    "core_checked_at": "2026-11-29T02:16:37.769Z"
+    "checked_at": "2026-11-30T02:16:40.160Z",
+    "core_checked_at": "2026-11-30T02:16:40.160Z"
   },
   "signals": [],
   "images": {

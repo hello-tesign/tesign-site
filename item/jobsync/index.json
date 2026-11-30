@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-29T02:29:59.672Z",
+  "generated_at": "2026-11-30T02:29:59.774Z",
   "lang": "ko",
   "slug": "jobsync",
   "url": "https://tesign.com/item/jobsync/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-28T07:00:00.000Z",
-    "stars": 1562,
+    "as_of": "2026-11-29T09:00:00.000Z",
+    "stars": 1565,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-29T02:16:09.252Z",
+    "stars_checked_at": "2026-11-30T02:16:10.634Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -119,18 +119,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-28T00:31:10.000Z",
+    "pushed_at": "2026-11-29T21:13:24.000Z",
     "owner_type": "User",
-    "open_issues": 37,
+    "open_issues": 36,
     "contributors": 3,
-    "releases_count": 21,
+    "releases_count": 22,
     "latest_release": {
-      "tag": "v1.2.1",
-      "published_at": "2026-11-14T17:15:57.000Z",
+      "tag": "v1.2.2",
+      "published_at": "2026-11-29T21:13:32.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-29T02:16:09.252Z",
-    "core_checked_at": "2026-11-29T02:16:09.252Z"
+    "checked_at": "2026-11-30T02:16:10.634Z",
+    "core_checked_at": "2026-11-30T02:16:10.634Z"
   },
   "signals": [],
   "images": {

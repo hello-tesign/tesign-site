@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-29T02:29:59.672Z",
+  "generated_at": "2026-11-30T02:29:59.774Z",
   "lang": "ko",
   "slug": "lertaro",
   "url": "https://tesign.com/item/lertaro/",
@@ -106,10 +106,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-28T07:00:00.000Z",
-    "stars": 1526,
+    "as_of": "2026-11-29T09:00:00.000Z",
+    "stars": 1533,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-29T02:18:01.100Z",
+    "stars_checked_at": "2026-11-30T02:18:04.679Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -140,18 +140,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-27T13:38:00.000Z",
+    "pushed_at": "2026-11-29T15:00:41.000Z",
     "owner_type": "Organization",
-    "open_issues": 3,
+    "open_issues": 4,
     "contributors": 7,
-    "releases_count": 182,
+    "releases_count": 183,
     "latest_release": {
-      "tag": "v5.14.0",
-      "published_at": "2026-11-27T13:33:51.000Z",
+      "tag": "v5.14.1",
+      "published_at": "2026-11-29T14:57:51.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-29T02:18:01.100Z",
-    "core_checked_at": "2026-11-29T02:18:01.100Z"
+    "checked_at": "2026-11-30T02:18:04.679Z",
+    "core_checked_at": "2026-11-30T02:18:04.679Z"
   },
   "signals": [
     {
