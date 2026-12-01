@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "en",
   "slug": "agency",
   "url": "https://tesign.com/en/item/agency/",
@@ -113,10 +113,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
-    "stars": 513,
+    "as_of": "2026-11-30T21:00:00.000Z",
+    "stars": 514,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:16:42.093Z",
+    "stars_checked_at": "2026-12-01T02:16:46.838Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -147,14 +147,14 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-11T00:42:15.000Z",
+    "pushed_at": "2026-11-30T07:05:36.000Z",
     "owner_type": "Organization",
-    "open_issues": 14,
-    "contributors": 1,
+    "open_issues": 13,
+    "contributors": 2,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-11-30T02:16:42.093Z",
-    "core_checked_at": "2026-11-30T02:16:42.093Z"
+    "checked_at": "2026-12-01T02:16:46.838Z",
+    "core_checked_at": "2026-12-01T02:16:46.838Z"
   },
   "signals": [],
   "images": {

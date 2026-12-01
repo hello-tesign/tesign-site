@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/diplay/
 - JSON: https://tesign.com/en/item/diplay/index.json
 - Korean Markdown: https://tesign.com/item/diplay/index.md
-- Generated: 2026-11-30 02:29 UTC
+- Generated: 2026-12-01 02:29 UTC
 
 ## RANKS
 
-- HARDWARE #1 (As of 2026-11-29 09:00 UTC)
+- HARDWARE #1 (As of 2026-11-30 21:00 UTC)
 
 ## Numbers
 
-- 14,326 stars — checked on GitHub 2026-11-30 02:15 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-29 09:00 UTC)
+- 14,362 stars — checked on GitHub 2026-12-01 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-30 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +32,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-27 10:27 UTC
+- Last commit: 2026-11-30 14:22 UTC
 - Latest release: v0.2.22 (2026-10-28) · pre-release
-- Contributors: 74
-- Open issues (incl. PRs): 374
+- Contributors: 76
+- Open issues (incl. PRs): 364
 - Made by: an individual
-- Checked on GitHub: 2026-11-30 02:15 UTC
+- Checked on GitHub: 2026-12-01 02:15 UTC
 
 ## TESIGN TAKE
 

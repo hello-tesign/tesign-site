@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "en",
   "slug": "strata",
   "url": "https://tesign.com/en/item/strata/",
@@ -110,10 +110,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
+    "as_of": "2026-11-30T21:00:00.000Z",
     "stars": 1735,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:18:00.450Z",
+    "stars_checked_at": "2026-12-01T02:18:11.369Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -144,9 +144,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-30T02:17:38.000Z",
+    "pushed_at": "2026-11-30T18:57:10.000Z",
     "owner_type": "Organization",
-    "open_issues": 46,
+    "open_issues": 50,
     "contributors": 67,
     "releases_count": 83,
     "latest_release": {
@@ -154,8 +154,8 @@
       "published_at": "2026-11-24T17:31:32.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-30T02:18:00.450Z",
-    "core_checked_at": "2026-11-30T02:18:00.450Z"
+    "checked_at": "2026-12-01T02:18:11.369Z",
+    "core_checked_at": "2026-12-01T02:18:11.369Z"
   },
   "signals": [
     {

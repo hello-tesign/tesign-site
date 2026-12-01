@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "en",
   "slug": "openmausbot",
   "url": "https://tesign.com/en/item/openmausbot/",
@@ -115,10 +115,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
-    "stars": 29097,
+    "as_of": "2026-11-30T21:00:00.000Z",
+    "stars": 29391,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:17:43.546Z",
+    "stars_checked_at": "2026-12-01T02:17:53.368Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": 2,
@@ -135,8 +135,8 @@
       null,
       null,
       null,
-      null,
       2,
+      null,
       null,
       null
     ],
@@ -147,20 +147,29 @@
     "store": null,
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
-  "ranks": null,
+  "ranks": {
+    "as_of": "2026-11-30T21:00:00.000Z",
+    "all_time": 247,
+    "rising": {
+      "24h": null,
+      "7d": null,
+      "30d": null
+    },
+    "categories": []
+  },
   "activity": {
-    "pushed_at": "2026-11-29T19:34:45.000Z",
+    "pushed_at": "2026-11-30T22:46:02.000Z",
     "owner_type": "User",
-    "open_issues": 1466,
-    "contributors": 360,
+    "open_issues": 1373,
+    "contributors": 370,
     "releases_count": 132,
     "latest_release": {
       "tag": "v0.1.187",
       "published_at": "2026-11-29T07:01:49.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-30T02:17:43.546Z",
-    "core_checked_at": "2026-11-30T02:17:43.546Z"
+    "checked_at": "2026-12-01T02:17:53.368Z",
+    "core_checked_at": "2026-12-01T02:17:53.368Z"
   },
   "signals": [
     {

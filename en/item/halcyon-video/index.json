@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "en",
   "slug": "halcyon-video",
   "url": "https://tesign.com/en/item/halcyon-video/",
@@ -115,10 +115,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
+    "as_of": "2026-11-30T21:00:00.000Z",
     "stars": 1008,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:17:44.964Z",
+    "stars_checked_at": "2026-12-01T02:17:54.809Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -159,8 +159,8 @@
       "published_at": "2026-11-09T14:55:40.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-30T02:17:44.964Z",
-    "core_checked_at": "2026-11-30T02:17:44.964Z"
+    "checked_at": "2026-12-01T02:17:54.809Z",
+    "core_checked_at": "2026-12-01T02:17:54.809Z"
   },
   "signals": [
     {

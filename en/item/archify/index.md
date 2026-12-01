@@ -5,17 +5,16 @@
 - Page: https://tesign.com/en/item/archify/
 - JSON: https://tesign.com/en/item/archify/index.json
 - Korean Markdown: https://tesign.com/item/archify/index.md
-- Generated: 2026-11-30 02:29 UTC
+- Generated: 2026-12-01 02:29 UTC
 
 ## RANKS
 
-- All-time #32 · DEV TOOLS #8 · DESIGN #3 (As of 2026-11-29 09:00 UTC)
+- All-time #32 · DEV TOOLS #8 · DESIGN #3 (As of 2026-11-30 21:00 UTC)
 
 ## Numbers
 
-- 101,477 stars — checked on GitHub 2026-11-30 02:16 UTC
-- 7-day +7 observed via GH Archive (as of 2026-11-29 09:00 UTC)
-- 24h +2 ★ · 30d +7 ★ (as of 2026-11-29 09:00 UTC)
+- 101,830 stars — checked on GitHub 2026-12-01 02:16 UTC
+- 7-day +7 observed via GH Archive (as of 2026-11-30 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -33,12 +32,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-29 15:41 UTC
-- Latest release: v3.3.2 (2026-11-25)
-- Contributors: 108
-- Open issues (incl. PRs): 362
+- Last commit: 2026-11-30 16:44 UTC
+- Latest release: v3.3.3 (2026-11-30)
+- Contributors: 109
+- Open issues (incl. PRs): 354
 - Made by: an individual
-- Checked on GitHub: 2026-11-30 02:16 UTC
+- Checked on GitHub: 2026-12-01 02:16 UTC
 
 ## TESIGN TAKE
 

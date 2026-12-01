@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "en",
   "slug": "highball",
   "url": "https://tesign.com/en/item/highball/",
@@ -111,10 +111,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
-    "stars": 2389,
+    "as_of": "2026-11-30T21:00:00.000Z",
+    "stars": 2401,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:16:46.291Z",
+    "stars_checked_at": "2026-12-01T02:16:51.176Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -144,7 +144,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-11-29T09:00:00.000Z",
+    "as_of": "2026-11-30T21:00:00.000Z",
     "all_time": null,
     "rising": {
       "24h": null,
@@ -162,7 +162,7 @@
   "activity": {
     "pushed_at": "2026-11-27T23:50:08.000Z",
     "owner_type": "User",
-    "open_issues": 127,
+    "open_issues": 129,
     "contributors": 26,
     "releases_count": 123,
     "latest_release": {
@@ -170,8 +170,8 @@
       "published_at": "2026-11-24T00:31:35.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-30T02:16:46.291Z",
-    "core_checked_at": "2026-11-30T02:16:46.291Z"
+    "checked_at": "2026-12-01T02:16:51.176Z",
+    "core_checked_at": "2026-12-01T02:16:51.176Z"
   },
   "signals": [
     {

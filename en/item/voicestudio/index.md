@@ -5,16 +5,17 @@
 - Page: https://tesign.com/en/item/voicestudio/
 - JSON: https://tesign.com/en/item/voicestudio/index.json
 - Korean Markdown: https://tesign.com/item/voicestudio/index.md
-- Generated: 2026-11-30 02:29 UTC
+- Generated: 2026-12-01 02:29 UTC
 
 ## RANKS
 
-- All-time #20 · AI #15 · MEDIA #1 (As of 2026-11-29 09:00 UTC)
+- All-time #20 · AI #15 · MEDIA #1 (As of 2026-11-30 21:00 UTC)
 
 ## Numbers
 
-- 120,380 stars — checked on GitHub 2026-11-30 02:16 UTC
-- 7-day +10 observed via GH Archive (as of 2026-11-29 09:00 UTC)
+- 120,950 stars — checked on GitHub 2026-12-01 02:16 UTC
+- 7-day +16 observed via GH Archive (as of 2026-11-30 21:00 UTC)
+- 24h +4 ★ · 30d +16 ★ (as of 2026-11-30 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +33,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-30 02:15 UTC
+- Last commit: 2026-12-01 01:23 UTC
 - Latest release: v0.5.9-beta.11 (2026-11-28) · pre-release
-- Contributors: 175
-- Open issues (incl. PRs): 26
+- Contributors: 178
+- Open issues (incl. PRs): 6
 - Made by: an individual
-- Checked on GitHub: 2026-11-30 02:16 UTC
+- Checked on GitHub: 2026-12-01 02:16 UTC
 
 ## TESIGN TAKE
 

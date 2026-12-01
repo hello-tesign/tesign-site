@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/terminal-browser/
 - JSON: https://tesign.com/en/item/terminal-browser/index.json
 - Korean Markdown: https://tesign.com/item/terminal-browser/index.md
-- Generated: 2026-11-30 02:29 UTC
+- Generated: 2026-12-01 02:29 UTC
 
 ## Numbers
 
-- 5,104 stars — checked on GitHub 2026-11-30 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-29 09:00 UTC)
+- 5,137 stars — checked on GitHub 2026-12-01 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-30 21:00 UTC)
 - 4 Show HN points — observed 2026-09-13 14:00 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-30 02:00 UTC
-- Latest release: v0.16.4 (2026-11-29)
+- Last commit: 2026-11-30 23:13 UTC
+- Latest release: pixel-v0.3.7 (2026-11-30)
 - Contributors: 9
-- Open issues (incl. PRs): 158
+- Open issues (incl. PRs): 162
 - Made by: an organization
-- Checked on GitHub: 2026-11-30 02:17 UTC
+- Checked on GitHub: 2026-12-01 02:17 UTC
 
 ## Signals and evidence
 

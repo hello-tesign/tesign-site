@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "ko",
   "slug": "mac-mouse-fix",
   "url": "https://tesign.com/item/mac-mouse-fix/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
-    "stars": 11299,
+    "as_of": "2026-11-30T21:00:00.000Z",
+    "stars": 11306,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:15:30.631Z",
+    "stars_checked_at": "2026-12-01T02:15:32.326Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -118,7 +118,7 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-29T17:55:57.000Z",
+    "pushed_at": "2026-11-30T21:05:49.000Z",
     "owner_type": "User",
     "open_issues": 1325,
     "contributors": 16,
@@ -128,8 +128,8 @@
       "published_at": "2026-10-03T21:18:58.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-30T02:15:30.631Z",
-    "core_checked_at": "2026-11-30T02:15:30.631Z"
+    "checked_at": "2026-12-01T02:15:32.326Z",
+    "core_checked_at": "2026-12-01T02:15:32.326Z"
   },
   "signals": [],
   "images": {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "en",
   "slug": "aipoch-open-science",
   "url": "https://tesign.com/en/item/aipoch-open-science/",
@@ -112,10 +112,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
-    "stars": 5596,
+    "as_of": "2026-11-30T21:00:00.000Z",
+    "stars": 5601,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:17:41.617Z",
+    "stars_checked_at": "2026-12-01T02:17:51.205Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -145,7 +145,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-11-29T09:00:00.000Z",
+    "as_of": "2026-11-30T21:00:00.000Z",
     "all_time": null,
     "rising": {
       "24h": null,
@@ -161,18 +161,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-11-30T02:03:43.000Z",
+    "pushed_at": "2026-12-01T02:08:23.000Z",
     "owner_type": "Organization",
-    "open_issues": 38,
-    "contributors": 35,
+    "open_issues": 34,
+    "contributors": 37,
     "releases_count": 94,
     "latest_release": {
       "tag": "v1.4.0",
       "published_at": "2026-11-29T16:51:19.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-30T02:17:41.617Z",
-    "core_checked_at": "2026-11-30T02:17:41.617Z"
+    "checked_at": "2026-12-01T02:17:51.205Z",
+    "core_checked_at": "2026-12-01T02:17:51.205Z"
   },
   "signals": [
     {

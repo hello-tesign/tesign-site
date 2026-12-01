@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "en",
   "slug": "agent-memory",
   "url": "https://tesign.com/en/item/agent-memory/",
@@ -113,10 +113,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
-    "stars": 3970,
+    "as_of": "2026-11-30T21:00:00.000Z",
+    "stars": 3971,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:16:43.029Z",
+    "stars_checked_at": "2026-12-01T02:16:47.875Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -149,12 +149,12 @@
   "activity": {
     "pushed_at": "2026-11-12T08:13:46.000Z",
     "owner_type": "Organization",
-    "open_issues": 15,
+    "open_issues": 14,
     "contributors": 23,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-11-30T02:16:43.029Z",
-    "core_checked_at": "2026-11-30T02:16:43.029Z"
+    "checked_at": "2026-12-01T02:16:47.875Z",
+    "core_checked_at": "2026-12-01T02:16:47.875Z"
   },
   "signals": [],
   "images": {

@@ -5,16 +5,17 @@
 - Page: https://tesign.com/en/item/diagram-design/
 - JSON: https://tesign.com/en/item/diagram-design/index.json
 - Korean Markdown: https://tesign.com/item/diagram-design/index.md
-- Generated: 2026-11-30 02:29 UTC
+- Generated: 2026-12-01 02:29 UTC
 
 ## RANKS
 
-- All-time #66 · DEV TOOLS #16 · DESIGN #4 (As of 2026-11-29 09:00 UTC)
+- All-time #64 · DEV TOOLS #16 · DESIGN #4 (As of 2026-11-30 21:00 UTC)
 
 ## Numbers
 
-- 75,542 stars — checked on GitHub 2026-11-30 02:16 UTC
-- 7-day +8 observed via GH Archive (as of 2026-11-29 09:00 UTC)
+- 76,262 stars — checked on GitHub 2026-12-01 02:16 UTC
+- 7-day +14 observed via GH Archive (as of 2026-11-30 21:00 UTC)
+- 24h +6 ★ · 30d +14 ★ (as of 2026-11-30 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +33,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-26 19:48 UTC
+- Last commit: 2026-12-01 00:50 UTC
 - Latest release: no releases
-- Contributors: 78
-- Open issues (incl. PRs): 40
+- Contributors: 79
+- Open issues (incl. PRs): 42
 - Made by: an individual
-- Checked on GitHub: 2026-11-30 02:16 UTC
+- Checked on GitHub: 2026-12-01 02:16 UTC
 
 ## TESIGN TAKE
 

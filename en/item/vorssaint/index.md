@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/vorssaint/
 - JSON: https://tesign.com/en/item/vorssaint/index.json
 - Korean Markdown: https://tesign.com/item/vorssaint/index.md
-- Generated: 2026-11-30 02:29 UTC
+- Generated: 2026-12-01 02:29 UTC
 
 ## RANKS
 
-- All-time #183 · PRODUCTIVITY #15 (As of 2026-11-29 09:00 UTC)
+- All-time #180 · PRODUCTIVITY #15 (As of 2026-11-30 21:00 UTC)
 
 ## Numbers
 
-- 37,005 stars — checked on GitHub 2026-11-30 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-29 09:00 UTC)
+- 37,130 stars — checked on GitHub 2026-12-01 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-30 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -35,9 +35,9 @@
 - Last commit: 2026-11-25 06:32 UTC
 - Latest release: v3.4.5 (2026-11-25)
 - Contributors: 269
-- Open issues (incl. PRs): 1,836
+- Open issues (incl. PRs): 1,877
 - Made by: an individual
-- Checked on GitHub: 2026-11-30 02:17 UTC
+- Checked on GitHub: 2026-12-01 02:17 UTC
 
 ## TESIGN TAKE
 

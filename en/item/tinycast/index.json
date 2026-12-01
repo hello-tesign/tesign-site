@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "en",
   "slug": "tinycast",
   "url": "https://tesign.com/en/item/tinycast/",
@@ -110,10 +110,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
-    "stars": 10082,
+    "as_of": "2026-11-30T21:00:00.000Z",
+    "stars": 10126,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:17:47.161Z",
+    "stars_checked_at": "2026-12-01T02:17:56.925Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -144,7 +144,7 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-29T19:07:30.000Z",
+    "pushed_at": "2026-11-30T23:14:45.000Z",
     "owner_type": "User",
     "open_issues": 1,
     "contributors": 91,
@@ -154,8 +154,8 @@
       "published_at": "2026-11-27T01:07:53.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-30T02:17:47.161Z",
-    "core_checked_at": "2026-11-30T02:17:47.161Z"
+    "checked_at": "2026-12-01T02:17:56.925Z",
+    "core_checked_at": "2026-12-01T02:17:56.925Z"
   },
   "signals": [
     {

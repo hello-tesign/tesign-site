@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "en",
   "slug": "mvt",
   "url": "https://tesign.com/en/item/mvt/",
@@ -86,10 +86,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
-    "stars": 16243,
+    "as_of": "2026-11-30T21:00:00.000Z",
+    "stars": 16255,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:15:34.533Z",
+    "stars_checked_at": "2026-12-01T02:15:36.693Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -119,7 +119,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-11-29T09:00:00.000Z",
+    "as_of": "2026-11-30T21:00:00.000Z",
     "all_time": null,
     "rising": {
       "24h": null,
@@ -135,18 +135,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-11-25T12:12:14.000Z",
+    "pushed_at": "2026-12-01T00:31:43.000Z",
     "owner_type": "Organization",
-    "open_issues": 62,
+    "open_issues": 64,
     "contributors": 90,
-    "releases_count": 32,
+    "releases_count": 33,
     "latest_release": {
-      "tag": "v2026.11.23",
-      "published_at": "2026-11-23T09:02:49.000Z",
+      "tag": "v2026.11.30",
+      "published_at": "2026-11-30T09:03:08.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-11-30T02:15:34.533Z",
-    "core_checked_at": "2026-11-30T02:15:34.533Z"
+    "checked_at": "2026-12-01T02:15:36.693Z",
+    "core_checked_at": "2026-12-01T02:15:36.693Z"
   },
   "signals": [],
   "images": {

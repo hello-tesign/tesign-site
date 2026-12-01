@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/rcdesktop/
 - JSON: https://tesign.com/en/item/rcdesktop/index.json
 - Korean Markdown: https://tesign.com/item/rcdesktop/index.md
-- Generated: 2026-11-30 02:29 UTC
+- Generated: 2026-12-01 02:29 UTC
 
 ## Numbers
 
-- 5 stars — checked on GitHub 2026-11-30 02:15 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-29 09:00 UTC)
+- 5 stars — checked on GitHub 2026-12-01 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-11-30 21:00 UTC)
 - 4 Show HN points — observed 2026-10-10 11:16 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-10-03 21:46 UTC
-- Latest release: v0.4.0 (2026-10-03)
-- Contributors: 1
+- Last commit: 2026-12-01 00:27 UTC
+- Latest release: v0.4.1 (2026-12-01)
+- Contributors: 2
 - Open issues (incl. PRs): 0
 - Made by: an individual
-- Checked on GitHub: 2026-11-30 02:15 UTC
+- Checked on GitHub: 2026-12-01 02:15 UTC
 
 ## Signals and evidence
 

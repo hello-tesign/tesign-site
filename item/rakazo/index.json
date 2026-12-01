@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-11-30T02:29:59.774Z",
+  "generated_at": "2026-12-01T02:29:59.176Z",
   "lang": "ko",
   "slug": "rakazo",
   "url": "https://tesign.com/item/rakazo/",
@@ -111,14 +111,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-29T09:00:00.000Z",
-    "stars": 10219,
+    "as_of": "2026-11-30T21:00:00.000Z",
+    "stars": 10421,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-11-30T02:17:38.406Z",
+    "stars_checked_at": "2026-12-01T02:17:47.776Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": null,
-    "star_delta_7d": null,
-    "star_delta_30d": null,
+    "star_delta_24h": 2,
+    "star_delta_7d": 2,
+    "star_delta_30d": 2,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -134,7 +134,7 @@
       null,
       null,
       null,
-      null
+      2
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -145,18 +145,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-30T01:04:36.000Z",
+    "pushed_at": "2026-12-01T00:00:59.000Z",
     "owner_type": "User",
-    "open_issues": 504,
-    "contributors": 262,
-    "releases_count": 28,
+    "open_issues": 523,
+    "contributors": 266,
+    "releases_count": 29,
     "latest_release": {
-      "tag": "android",
-      "published_at": "2026-10-10T22:04:11.000Z",
-      "prerelease": false
+      "tag": "exact-v0.1.0-alpha.4",
+      "published_at": "2026-11-30T16:49:11.000Z",
+      "prerelease": true
     },
-    "checked_at": "2026-11-30T02:17:38.406Z",
-    "core_checked_at": "2026-11-30T02:17:38.406Z"
+    "checked_at": "2026-12-01T02:17:47.776Z",
+    "core_checked_at": "2026-12-01T02:17:47.776Z"
   },
   "signals": [
     {
