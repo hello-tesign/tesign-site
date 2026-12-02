@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/coucou/
 - JSON: https://tesign.com/en/item/coucou/index.json
 - Korean Markdown: https://tesign.com/item/coucou/index.md
-- Generated: 2026-12-01 02:29 UTC
+- Generated: 2026-12-02 02:30 UTC
 
 ## Numbers
 
-- 7,523 stars — checked on GitHub 2026-12-01 02:15 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-30 21:00 UTC)
+- 7,541 stars — checked on GitHub 2026-12-02 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-01 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-01 02:15 UTC
-- Latest release: v0.8.0 (2026-11-29)
+- Last commit: 2026-12-01 16:26 UTC
+- Latest release: v0.9.1 (2026-12-01)
 - Contributors: 71
-- Open issues (incl. PRs): 485
+- Open issues (incl. PRs): 486
 - Made by: an individual
-- Checked on GitHub: 2026-12-01 02:15 UTC
+- Checked on GitHub: 2026-12-02 02:15 UTC
 
 ## Signals and evidence
 

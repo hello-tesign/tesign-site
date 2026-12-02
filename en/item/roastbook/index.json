@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-01T02:29:59.176Z",
+  "generated_at": "2026-12-02T02:30:07.091Z",
   "lang": "en",
   "slug": "roastbook",
   "url": "https://tesign.com/en/item/roastbook/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-30T21:00:00.000Z",
+    "as_of": "2026-12-01T21:00:00.000Z",
     "stars": 9,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-01T02:15:39.850Z",
+    "stars_checked_at": "2026-12-02T02:15:58.260Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -129,8 +129,8 @@
       "published_at": "2026-11-05T09:24:36.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-01T02:15:39.850Z",
-    "core_checked_at": "2026-12-01T02:15:39.850Z"
+    "checked_at": "2026-12-02T02:15:58.260Z",
+    "core_checked_at": "2026-12-02T02:15:58.260Z"
   },
   "signals": [
     {

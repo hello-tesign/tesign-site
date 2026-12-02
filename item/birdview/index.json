@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-01T02:29:59.176Z",
+  "generated_at": "2026-12-02T02:30:07.091Z",
   "lang": "ko",
   "slug": "birdview",
   "url": "https://tesign.com/item/birdview/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-30T21:00:00.000Z",
-    "stars": 710,
+    "as_of": "2026-12-01T21:00:00.000Z",
+    "stars": 712,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-01T02:17:16.273Z",
+    "stars_checked_at": "2026-12-02T02:17:48.344Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -158,8 +158,8 @@
       "published_at": "2026-11-14T14:01:36.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-01T02:17:16.273Z",
-    "core_checked_at": "2026-12-01T02:17:16.273Z"
+    "checked_at": "2026-12-02T02:17:48.344Z",
+    "core_checked_at": "2026-12-02T02:17:48.344Z"
   },
   "signals": [
     {

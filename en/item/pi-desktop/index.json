@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-01T02:29:59.176Z",
+  "generated_at": "2026-12-02T02:30:07.091Z",
   "lang": "en",
   "slug": "pi-desktop",
   "url": "https://tesign.com/en/item/pi-desktop/",
@@ -105,10 +105,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-30T21:00:00.000Z",
-    "stars": 8366,
+    "as_of": "2026-12-01T21:00:00.000Z",
+    "stars": 8382,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-01T02:16:55.838Z",
+    "stars_checked_at": "2026-12-02T02:17:25.237Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -139,18 +139,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-01T02:11:50.000Z",
+    "pushed_at": "2026-12-01T16:43:13.000Z",
     "owner_type": "User",
-    "open_issues": 304,
-    "contributors": 148,
-    "releases_count": 120,
+    "open_issues": 300,
+    "contributors": 149,
+    "releases_count": 122,
     "latest_release": {
-      "tag": "v0.24.0-beta.7",
-      "published_at": "2026-11-29T19:34:37.000Z",
-      "prerelease": true
+      "tag": "v0.24.0",
+      "published_at": "2026-12-01T15:26:16.000Z",
+      "prerelease": false
     },
-    "checked_at": "2026-12-01T02:16:55.838Z",
-    "core_checked_at": "2026-12-01T02:16:55.838Z"
+    "checked_at": "2026-12-02T02:17:25.237Z",
+    "core_checked_at": "2026-12-02T02:17:25.237Z"
   },
   "signals": [],
   "images": {

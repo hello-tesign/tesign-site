@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-01T02:29:59.176Z",
+  "generated_at": "2026-12-02T02:30:07.091Z",
   "lang": "ko",
   "slug": "deepseek-harness",
   "url": "https://tesign.com/item/deepseek-harness/",
@@ -99,10 +99,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-30T21:00:00.000Z",
-    "stars": 289286,
+    "as_of": "2026-12-01T21:00:00.000Z",
+    "stars": 289759,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-01T02:17:00.967Z",
+    "stars_checked_at": "2026-12-02T02:17:30.994Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": 7,
@@ -119,9 +119,9 @@
       null,
       null,
       null,
-      null,
       4,
       3,
+      null,
       null
     ],
     "hf_likes": null,
@@ -132,7 +132,7 @@
     "method": "별 총합 = GitHub에서 마지막으로 확인한 값(stars_checked_at) + 그 뒤 GH Archive에서 관측한 증가. 24h·7d·30d 증가는 GH Archive 시간별 이벤트를 기준 시각(as_of)까지 합한 값. 우리 점수는 없습니다."
   },
   "ranks": {
-    "as_of": "2026-11-30T21:00:00.000Z",
+    "as_of": "2026-12-01T21:00:00.000Z",
     "all_time": 1,
     "rising": {
       "24h": null,
@@ -163,8 +163,8 @@
       "published_at": "2026-11-28T12:36:49.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-01T02:17:00.967Z",
-    "core_checked_at": "2026-12-01T02:17:00.967Z"
+    "checked_at": "2026-12-02T02:17:30.994Z",
+    "core_checked_at": "2026-12-02T02:17:30.994Z"
   },
   "signals": [],
   "images": {

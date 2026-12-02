@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-01T02:29:59.176Z",
+  "generated_at": "2026-12-02T02:30:07.091Z",
   "lang": "en",
   "slug": "inkstone",
   "url": "https://tesign.com/en/item/inkstone/",
@@ -100,10 +100,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-30T21:00:00.000Z",
-    "stars": 1206,
+    "as_of": "2026-12-01T21:00:00.000Z",
+    "stars": 1209,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-01T02:18:29.901Z",
+    "stars_checked_at": "2026-12-02T02:19:07.962Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -144,8 +144,8 @@
       "published_at": "2026-09-14T07:50:53.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-01T02:18:29.901Z",
-    "core_checked_at": "2026-12-01T02:18:29.901Z"
+    "checked_at": "2026-12-02T02:19:07.962Z",
+    "core_checked_at": "2026-12-02T02:19:07.962Z"
   },
   "signals": [],
   "images": {

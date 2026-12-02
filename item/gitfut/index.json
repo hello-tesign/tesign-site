@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-01T02:29:59.176Z",
+  "generated_at": "2026-12-02T02:30:07.091Z",
   "lang": "ko",
   "slug": "gitfut",
   "url": "https://tesign.com/item/gitfut/",
@@ -105,10 +105,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-30T21:00:00.000Z",
-    "stars": 2695,
+    "as_of": "2026-12-01T21:00:00.000Z",
+    "stars": 2694,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-01T02:17:30.309Z",
+    "stars_checked_at": "2026-12-02T02:18:03.141Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -145,8 +145,8 @@
     "contributors": 9,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-01T02:17:30.309Z",
-    "core_checked_at": "2026-12-01T02:17:30.309Z"
+    "checked_at": "2026-12-02T02:18:03.141Z",
+    "core_checked_at": "2026-12-02T02:18:03.141Z"
   },
   "signals": [
     {

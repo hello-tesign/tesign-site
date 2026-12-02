@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-01T02:29:59.176Z",
+  "generated_at": "2026-12-02T02:30:07.091Z",
   "lang": "en",
   "slug": "pomodoist",
   "url": "https://tesign.com/en/item/pomodoist/",
@@ -116,10 +116,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-30T21:00:00.000Z",
-    "stars": 324,
+    "as_of": "2026-12-01T21:00:00.000Z",
+    "stars": 327,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-01T02:17:50.003Z",
+    "stars_checked_at": "2026-12-02T02:18:23.880Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -150,7 +150,7 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-29T13:42:56.000Z",
+    "pushed_at": "2026-12-01T22:22:48.000Z",
     "owner_type": "User",
     "open_issues": 50,
     "contributors": 2,
@@ -160,8 +160,8 @@
       "published_at": "2026-11-29T13:55:08.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-01T02:17:50.003Z",
-    "core_checked_at": "2026-12-01T02:17:50.003Z"
+    "checked_at": "2026-12-02T02:18:23.880Z",
+    "core_checked_at": "2026-12-02T02:18:23.880Z"
   },
   "signals": [
     {

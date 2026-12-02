@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-01T02:29:59.176Z",
+  "generated_at": "2026-12-02T02:30:07.091Z",
   "lang": "ko",
   "slug": "nurb",
   "url": "https://tesign.com/item/nurb/",
@@ -112,10 +112,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-30T21:00:00.000Z",
-    "stars": 663,
+    "as_of": "2026-12-01T21:00:00.000Z",
+    "stars": 670,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-01T02:18:20.321Z",
+    "stars_checked_at": "2026-12-02T02:18:57.407Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -146,18 +146,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-01T02:12:44.000Z",
+    "pushed_at": "2026-12-01T12:26:04.000Z",
     "owner_type": "User",
     "open_issues": 9,
     "contributors": 14,
-    "releases_count": 60,
+    "releases_count": 61,
     "latest_release": {
-      "tag": "v1.15.0",
-      "published_at": "2026-11-30T15:01:24.000Z",
+      "tag": "v1.16.0",
+      "published_at": "2026-12-01T11:10:54.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-01T02:18:20.321Z",
-    "core_checked_at": "2026-12-01T02:18:20.321Z"
+    "checked_at": "2026-12-02T02:18:57.407Z",
+    "core_checked_at": "2026-12-02T02:18:57.407Z"
   },
   "signals": [
     {

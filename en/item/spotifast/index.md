@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/spotifast/
 - JSON: https://tesign.com/en/item/spotifast/index.json
 - Korean Markdown: https://tesign.com/item/spotifast/index.md
-- Generated: 2026-12-01 02:29 UTC
+- Generated: 2026-12-02 02:30 UTC
 
 ## RANKS
 
-- MEDIA #16 (As of 2026-11-30 21:00 UTC)
+- MEDIA #16 (As of 2026-12-01 21:00 UTC)
 
 ## Numbers
 
-- 10,997 stars — checked on GitHub 2026-12-01 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-11-30 21:00 UTC)
+- 11,037 stars — checked on GitHub 2026-12-02 02:18 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-01 21:00 UTC)
 - 1 Show HN points — observed 2026-09-13 14:04 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -33,12 +33,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-01 01:56 UTC
+- Last commit: 2026-12-01 14:29 UTC
 - Latest release: v0.17.3 (2026-11-29)
 - Contributors: 142
-- Open issues (incl. PRs): 249
+- Open issues (incl. PRs): 250
 - Made by: an individual
-- Checked on GitHub: 2026-12-01 02:17 UTC
+- Checked on GitHub: 2026-12-02 02:18 UTC
 
 ## Signals and evidence
 

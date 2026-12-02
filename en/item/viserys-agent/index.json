@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-01T02:29:59.176Z",
+  "generated_at": "2026-12-02T02:30:07.091Z",
   "lang": "en",
   "slug": "viserys-agent",
   "url": "https://tesign.com/en/item/viserys-agent/",
@@ -98,10 +98,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-30T21:00:00.000Z",
-    "stars": 564,
+    "as_of": "2026-12-01T21:00:00.000Z",
+    "stars": 565,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-01T02:16:58.874Z",
+    "stars_checked_at": "2026-12-02T02:17:28.858Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -138,8 +138,8 @@
     "contributors": 1,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-01T02:16:58.874Z",
-    "core_checked_at": "2026-12-01T02:16:58.874Z"
+    "checked_at": "2026-12-02T02:17:28.858Z",
+    "core_checked_at": "2026-12-02T02:17:28.858Z"
   },
   "signals": [
     {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-01T02:29:59.176Z",
+  "generated_at": "2026-12-02T02:30:07.091Z",
   "lang": "ko",
   "slug": "hypomux",
   "url": "https://tesign.com/item/hypomux/",
@@ -112,10 +112,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-11-30T21:00:00.000Z",
-    "stars": 4256,
+    "as_of": "2026-12-01T21:00:00.000Z",
+    "stars": 4260,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-01T02:18:03.479Z",
+    "stars_checked_at": "2026-12-02T02:18:38.338Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -156,8 +156,8 @@
       "published_at": "2026-11-08T12:27:57.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-01T02:18:03.479Z",
-    "core_checked_at": "2026-12-01T02:18:03.479Z"
+    "checked_at": "2026-12-02T02:18:38.338Z",
+    "core_checked_at": "2026-12-02T02:18:38.338Z"
   },
   "signals": [
     {
