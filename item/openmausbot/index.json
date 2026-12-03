@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "ko",
   "slug": "openmausbot",
   "url": "https://tesign.com/item/openmausbot/",
@@ -115,12 +115,12 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "stars": 29778,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "stars": 30085,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:18:27.767Z",
+    "stars_checked_at": "2026-12-03T02:18:09.388Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 2,
+    "star_delta_24h": null,
     "star_delta_7d": 4,
     "star_delta_30d": 4,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
@@ -133,12 +133,12 @@
       null,
       null,
       null,
-      null,
       2,
       null,
       null,
       null,
-      2
+      2,
+      null
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -148,8 +148,8 @@
     "method": "별 총합 = GitHub에서 마지막으로 확인한 값(stars_checked_at) + 그 뒤 GH Archive에서 관측한 증가. 24h·7d·30d 증가는 GH Archive 시간별 이벤트를 기준 시각(as_of)까지 합한 값. 우리 점수는 없습니다."
   },
   "ranks": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "all_time": 244,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "all_time": 238,
     "rising": {
       "24h": null,
       "7d": null,
@@ -158,18 +158,18 @@
     "categories": []
   },
   "activity": {
-    "pushed_at": "2026-12-01T23:11:31.000Z",
+    "pushed_at": "2026-12-03T01:25:44.000Z",
     "owner_type": "User",
-    "open_issues": 1425,
+    "open_issues": 1378,
     "contributors": 370,
-    "releases_count": 133,
+    "releases_count": 134,
     "latest_release": {
-      "tag": "v0.1.190",
-      "published_at": "2026-12-01T11:15:49.000Z",
+      "tag": "v0.1.192",
+      "published_at": "2026-12-02T06:23:08.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-02T02:18:27.767Z",
-    "core_checked_at": "2026-12-02T02:18:27.767Z"
+    "checked_at": "2026-12-03T02:18:09.388Z",
+    "core_checked_at": "2026-12-03T02:18:09.388Z"
   },
   "signals": [
     {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "ko",
   "slug": "tfm-tui",
   "url": "https://tesign.com/item/tfm-tui/",
@@ -86,10 +86,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "stars": 372,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "stars": 371,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:15:59.588Z",
+    "stars_checked_at": "2026-12-03T02:15:46.168Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -130,8 +130,8 @@
       "published_at": "2026-10-28T12:07:11.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-02T02:15:59.588Z",
-    "core_checked_at": "2026-12-02T02:15:59.588Z"
+    "checked_at": "2026-12-03T02:15:46.168Z",
+    "core_checked_at": "2026-12-03T02:15:46.168Z"
   },
   "signals": [],
   "images": {

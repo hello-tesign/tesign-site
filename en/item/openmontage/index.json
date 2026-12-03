@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "en",
   "slug": "openmontage",
   "url": "https://tesign.com/en/item/openmontage/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "stars": 84924,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "stars": 85128,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:17:33.037Z",
+    "stars_checked_at": "2026-12-03T02:17:15.038Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -147,8 +147,8 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "all_time": 50,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "all_time": 49,
     "rising": {
       "24h": null,
       "7d": null,
@@ -165,12 +165,12 @@
   "activity": {
     "pushed_at": "2026-12-01T18:05:51.000Z",
     "owner_type": "Organization",
-    "open_issues": 369,
+    "open_issues": 376,
     "contributors": 129,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-02T02:17:33.037Z",
-    "core_checked_at": "2026-12-02T02:17:33.037Z"
+    "checked_at": "2026-12-03T02:17:15.038Z",
+    "core_checked_at": "2026-12-03T02:17:15.038Z"
   },
   "signals": [],
   "images": {

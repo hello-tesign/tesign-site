@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/wechatbridge/
 - JSON: https://tesign.com/en/item/wechatbridge/index.json
 - Korean Markdown: https://tesign.com/item/wechatbridge/index.md
-- Generated: 2026-12-02 02:30 UTC
+- Generated: 2026-12-03 02:30 UTC
 
 ## Numbers
 
-- 2,540 stars — checked on GitHub 2026-12-02 02:15 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-01 21:00 UTC)
+- 2,575 stars — checked on GitHub 2026-12-03 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-02 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -18,7 +18,7 @@
 - LICENSE: MIT (permissive) — https://spdx.org/licenses/MIT.html
 - USAGE: Use, change and redistribute, commercially too. Keep the notice.
 - OPEN SOURCE: YES
-- LANGUAGE: Swift
+- LANGUAGE: Kotlin
 - PLATFORM: macos
 - CATEGORY: PRODUCTIVITY · AI
 - Tags: 위챗 · 맥 · ai 연결 · 옵시디언
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-11-30 13:56 UTC
-- Latest release: no releases
+- Last commit: 2026-12-02 11:18 UTC
+- Latest release: v1.0.0-android-beta1 (2026-12-02) · pre-release
 - Contributors: 10
 - Open issues (incl. PRs): 22
 - Made by: an individual
-- Checked on GitHub: 2026-12-02 02:15 UTC
+- Checked on GitHub: 2026-12-03 02:15 UTC
 
 ## Signals and evidence
 

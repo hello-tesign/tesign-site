@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "en",
   "slug": "spec-kit",
   "url": "https://tesign.com/en/item/spec-kit/",
@@ -146,10 +146,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "stars": 153348,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "stars": 153523,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:17:02.032Z",
+    "stars_checked_at": "2026-12-03T02:16:43.488Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": 2,
@@ -163,8 +163,8 @@
       null,
       null,
       null,
-      null,
       2,
+      null,
       null,
       null,
       null,
@@ -179,7 +179,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-01T21:00:00.000Z",
+    "as_of": "2026-12-02T21:00:00.000Z",
     "all_time": 12,
     "rising": {
       "24h": null,
@@ -200,18 +200,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-01T23:02:56.000Z",
+    "pushed_at": "2026-12-02T21:40:08.000Z",
     "owner_type": "Organization",
-    "open_issues": 260,
-    "contributors": 367,
-    "releases_count": 249,
+    "open_issues": 257,
+    "contributors": 370,
+    "releases_count": 250,
     "latest_release": {
-      "tag": "v1.4.6",
-      "published_at": "2026-12-01T16:57:03.000Z",
+      "tag": "v1.4.7",
+      "published_at": "2026-12-02T11:50:44.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-02T02:17:02.032Z",
-    "core_checked_at": "2026-12-02T02:17:02.032Z"
+    "checked_at": "2026-12-03T02:16:43.488Z",
+    "core_checked_at": "2026-12-03T02:16:43.488Z"
   },
   "signals": [],
   "images": {

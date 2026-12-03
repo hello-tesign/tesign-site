@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "ko",
   "slug": "nightwatch",
   "url": "https://tesign.com/item/nightwatch/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
+    "as_of": "2026-12-02T21:00:00.000Z",
     "stars": 99,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:19:25.688Z",
+    "stars_checked_at": "2026-12-03T02:19:05.276Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -128,8 +128,8 @@
       "published_at": "2026-11-25T18:35:11.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-02T02:19:25.688Z",
-    "core_checked_at": "2026-12-02T02:19:25.688Z"
+    "checked_at": "2026-12-03T02:19:05.276Z",
+    "core_checked_at": "2026-12-03T02:19:05.276Z"
   },
   "signals": [
     {

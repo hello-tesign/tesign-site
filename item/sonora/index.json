@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "ko",
   "slug": "sonora",
   "url": "https://tesign.com/item/sonora/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "stars": 3157,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "stars": 3211,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:18:20.399Z",
+    "stars_checked_at": "2026-12-03T02:18:01.868Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -148,18 +148,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-02T01:38:53.000Z",
+    "pushed_at": "2026-12-03T02:00:22.000Z",
     "owner_type": "Organization",
-    "open_issues": 117,
-    "contributors": 110,
+    "open_issues": 125,
+    "contributors": 113,
     "releases_count": 76,
     "latest_release": {
-      "tag": "v0.51.1",
-      "published_at": "2026-12-01T17:02:59.000Z",
-      "prerelease": false
+      "tag": "nightly-build",
+      "published_at": "2026-11-19T12:00:57.000Z",
+      "prerelease": true
     },
-    "checked_at": "2026-12-02T02:18:20.399Z",
-    "core_checked_at": "2026-12-02T02:18:20.399Z"
+    "checked_at": "2026-12-03T02:18:01.868Z",
+    "core_checked_at": "2026-12-03T02:18:01.868Z"
   },
   "signals": [
     {

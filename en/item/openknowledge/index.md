@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/openknowledge/
 - JSON: https://tesign.com/en/item/openknowledge/index.json
 - Korean Markdown: https://tesign.com/item/openknowledge/index.md
-- Generated: 2026-12-02 02:30 UTC
+- Generated: 2026-12-03 02:30 UTC
 
 ## Numbers
 
-- 4,949 stars — checked on GitHub 2026-12-02 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-01 21:00 UTC)
+- 4,951 stars — checked on GitHub 2026-12-03 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-02 21:00 UTC)
 - 381 Show HN points — observed 2026-09-13 15:45 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-02 00:54 UTC
-- Latest release: v0.89.20-cloud.21588 (2026-12-02) · pre-release
+- Last commit: 2026-12-03 01:03 UTC
+- Latest release: v0.89.21-cloud.22144 (2026-12-03) · pre-release
 - Contributors: 16
-- Open issues (incl. PRs): 55
+- Open issues (incl. PRs): 56
 - Made by: an organization
-- Checked on GitHub: 2026-12-02 02:17 UTC
+- Checked on GitHub: 2026-12-03 02:17 UTC
 
 ## Signals and evidence
 

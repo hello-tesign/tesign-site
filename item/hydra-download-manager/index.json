@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "ko",
   "slug": "hydra-download-manager",
   "url": "https://tesign.com/item/hydra-download-manager/",
@@ -113,10 +113,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "stars": 1574,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "stars": 1581,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:18:51.407Z",
+    "stars_checked_at": "2026-12-03T02:18:31.523Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -157,8 +157,8 @@
       "published_at": "2026-11-12T13:07:37.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-02T02:18:51.407Z",
-    "core_checked_at": "2026-12-02T02:18:51.407Z"
+    "checked_at": "2026-12-03T02:18:31.523Z",
+    "core_checked_at": "2026-12-03T02:18:31.523Z"
   },
   "signals": [
     {

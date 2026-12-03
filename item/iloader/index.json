@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "ko",
   "slug": "iloader",
   "url": "https://tesign.com/item/iloader/",
@@ -86,10 +86,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "stars": 5548,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "stars": 5573,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:15:35.127Z",
+    "stars_checked_at": "2026-12-03T02:15:23.806Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -122,7 +122,7 @@
   "activity": {
     "pushed_at": "2026-11-29T22:17:36.000Z",
     "owner_type": "User",
-    "open_issues": 828,
+    "open_issues": 835,
     "contributors": 49,
     "releases_count": 53,
     "latest_release": {
@@ -130,8 +130,8 @@
       "published_at": "2026-11-29T22:17:37.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-02T02:15:35.127Z",
-    "core_checked_at": "2026-12-02T02:15:35.127Z"
+    "checked_at": "2026-12-03T02:15:23.806Z",
+    "core_checked_at": "2026-12-03T02:15:23.806Z"
   },
   "signals": [],
   "images": {

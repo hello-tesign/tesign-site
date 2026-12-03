@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/easel/
 - JSON: https://tesign.com/en/item/easel/index.json
 - Korean Markdown: https://tesign.com/item/easel/index.md
-- Generated: 2026-12-02 02:30 UTC
+- Generated: 2026-12-03 02:30 UTC
 
 ## RANKS
 
-- SOCIAL #15 (As of 2026-12-01 21:00 UTC)
+- SOCIAL #15 (As of 2026-12-02 21:00 UTC)
 
 ## Numbers
 
-- 5,051 stars — checked on GitHub 2026-12-02 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-01 21:00 UTC)
+- 5,075 stars — checked on GitHub 2026-12-03 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-02 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -37,7 +37,7 @@
 - Contributors: 39
 - Open issues (incl. PRs): 18
 - Made by: an organization
-- Checked on GitHub: 2026-12-02 02:17 UTC
+- Checked on GitHub: 2026-12-03 02:17 UTC
 
 ## TESIGN TAKE
 

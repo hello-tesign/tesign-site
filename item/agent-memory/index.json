@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "ko",
   "slug": "agent-memory",
   "url": "https://tesign.com/item/agent-memory/",
@@ -113,12 +113,12 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "stars": 4050,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "stars": 4051,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:17:16.311Z",
+    "stars_checked_at": "2026-12-03T02:16:57.284Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 3,
+    "star_delta_24h": null,
     "star_delta_7d": 3,
     "star_delta_30d": 3,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
@@ -135,8 +135,8 @@
       null,
       null,
       null,
-      null,
-      3
+      3,
+      null
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -149,12 +149,12 @@
   "activity": {
     "pushed_at": "2026-11-12T08:13:46.000Z",
     "owner_type": "Organization",
-    "open_issues": 14,
+    "open_issues": 15,
     "contributors": 23,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-02T02:17:16.311Z",
-    "core_checked_at": "2026-12-02T02:17:16.311Z"
+    "checked_at": "2026-12-03T02:16:57.284Z",
+    "core_checked_at": "2026-12-03T02:16:57.284Z"
   },
   "signals": [],
   "images": {

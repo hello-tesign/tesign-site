@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/acode/
 - JSON: https://tesign.com/en/item/acode/index.json
 - Korean Markdown: https://tesign.com/item/acode/index.md
-- Generated: 2026-12-02 02:30 UTC
+- Generated: 2026-12-03 02:30 UTC
 
 ## Numbers
 
-- 7,998 stars — checked on GitHub 2026-12-02 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-01 21:00 UTC)
+- 8,013 stars — checked on GitHub 2026-12-03 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-02 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-01 14:43 UTC
-- Latest release: 1.13.6-nightly.0e7225c (2026-12-01) · pre-release
-- Contributors: 134
+- Last commit: 2026-12-02 21:00 UTC
+- Latest release: 1.13.7-nightly.dc97185 (2026-12-02) · pre-release
+- Contributors: 136
 - Open issues (incl. PRs): 108
 - Made by: an organization
-- Checked on GitHub: 2026-12-02 02:16 UTC
+- Checked on GitHub: 2026-12-03 02:15 UTC
 
 ## TESIGN TAKE
 

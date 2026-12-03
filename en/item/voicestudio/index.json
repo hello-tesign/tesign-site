@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "en",
   "slug": "voicestudio",
   "url": "https://tesign.com/en/item/voicestudio/",
@@ -118,14 +118,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "stars": 121449,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "stars": 121858,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:16:54.691Z",
+    "stars_checked_at": "2026-12-03T02:16:36.743Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
-    "star_delta_7d": 16,
-    "star_delta_30d": 16,
+    "star_delta_7d": 10,
+    "star_delta_30d": 10,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -135,12 +135,12 @@
       null,
       null,
       null,
-      6,
       4,
       null,
       null,
       2,
       4,
+      null,
       null
     ],
     "hf_likes": null,
@@ -151,7 +151,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-01T21:00:00.000Z",
+    "as_of": "2026-12-02T21:00:00.000Z",
     "all_time": 20,
     "rising": {
       "24h": null,
@@ -172,9 +172,9 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-01T18:15:44.000Z",
+    "pushed_at": "2026-12-03T00:42:35.000Z",
     "owner_type": "User",
-    "open_issues": 10,
+    "open_issues": 13,
     "contributors": 178,
     "releases_count": 64,
     "latest_release": {
@@ -182,8 +182,8 @@
       "published_at": "2026-12-01T12:45:42.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-02T02:16:54.691Z",
-    "core_checked_at": "2026-12-02T02:16:54.691Z"
+    "checked_at": "2026-12-03T02:16:36.743Z",
+    "core_checked_at": "2026-12-03T02:16:36.743Z"
   },
   "signals": [],
   "images": {

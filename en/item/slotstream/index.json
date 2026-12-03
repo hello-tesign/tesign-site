@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "en",
   "slug": "slotstream",
   "url": "https://tesign.com/en/item/slotstream/",
@@ -111,10 +111,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
+    "as_of": "2026-12-02T21:00:00.000Z",
     "stars": 677,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:18:54.984Z",
+    "stars_checked_at": "2026-12-03T02:18:35.191Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -147,7 +147,7 @@
   "activity": {
     "pushed_at": "2026-11-30T04:39:18.000Z",
     "owner_type": "User",
-    "open_issues": 3,
+    "open_issues": 4,
     "contributors": 8,
     "releases_count": 38,
     "latest_release": {
@@ -155,8 +155,8 @@
       "published_at": "2026-10-19T17:55:19.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-02T02:18:54.984Z",
-    "core_checked_at": "2026-12-02T02:18:54.984Z"
+    "checked_at": "2026-12-03T02:18:35.191Z",
+    "core_checked_at": "2026-12-03T02:18:35.191Z"
   },
   "signals": [
     {

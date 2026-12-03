@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/fluxdown/
 - JSON: https://tesign.com/en/item/fluxdown/index.json
 - Korean Markdown: https://tesign.com/item/fluxdown/index.md
-- Generated: 2026-12-02 02:30 UTC
+- Generated: 2026-12-03 02:30 UTC
 
 ## Numbers
 
-- 6,186 stars — checked on GitHub 2026-12-02 02:18 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-01 21:00 UTC)
+- 6,226 stars — checked on GitHub 2026-12-03 02:18 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-02 21:00 UTC)
 - 2 Show HN points — observed 2026-09-13 15:30 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-02 01:19 UTC
-- Latest release: v0.6.10-rc.2 (2026-12-01) · pre-release
+- Last commit: 2026-12-03 00:55 UTC
+- Latest release: v0.6.10-rc.3 (2026-12-02) · pre-release
 - Contributors: 34
-- Open issues (incl. PRs): 170
+- Open issues (incl. PRs): 171
 - Made by: an individual
-- Checked on GitHub: 2026-12-02 02:18 UTC
+- Checked on GitHub: 2026-12-03 02:18 UTC
 
 ## Signals and evidence
 

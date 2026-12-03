@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-02T02:30:07.091Z",
+  "generated_at": "2026-12-03T02:30:01.682Z",
   "lang": "ko",
   "slug": "nodeterm",
   "url": "https://tesign.com/item/nodeterm/",
@@ -117,10 +117,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-01T21:00:00.000Z",
-    "stars": 2595,
+    "as_of": "2026-12-02T21:00:00.000Z",
+    "stars": 2597,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-02T02:18:40.761Z",
+    "stars_checked_at": "2026-12-03T02:18:22.442Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -151,7 +151,7 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-30T10:06:45.000Z",
+    "pushed_at": "2026-12-02T03:10:59.000Z",
     "owner_type": "User",
     "open_issues": 92,
     "contributors": 56,
@@ -161,8 +161,8 @@
       "published_at": "2026-11-23T15:20:11.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-02T02:18:40.761Z",
-    "core_checked_at": "2026-12-02T02:18:40.761Z"
+    "checked_at": "2026-12-03T02:18:22.442Z",
+    "core_checked_at": "2026-12-03T02:18:22.442Z"
   },
   "signals": [
     {

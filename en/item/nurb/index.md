@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/nurb/
 - JSON: https://tesign.com/en/item/nurb/index.json
 - Korean Markdown: https://tesign.com/item/nurb/index.md
-- Generated: 2026-12-02 02:30 UTC
+- Generated: 2026-12-03 02:30 UTC
 
 ## Numbers
 
-- 670 stars — checked on GitHub 2026-12-02 02:18 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-01 21:00 UTC)
+- 671 stars — checked on GitHub 2026-12-03 02:18 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-02 21:00 UTC)
 - 2 Show HN points — observed 2026-09-13 14:48 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-01 12:26 UTC
-- Latest release: v1.16.0 (2026-12-01)
+- Last commit: 2026-12-02 22:44 UTC
+- Latest release: v1.17.0 (2026-12-02)
 - Contributors: 14
-- Open issues (incl. PRs): 9
+- Open issues (incl. PRs): 11
 - Made by: an individual
-- Checked on GitHub: 2026-12-02 02:18 UTC
+- Checked on GitHub: 2026-12-03 02:18 UTC
 
 ## Signals and evidence
 
