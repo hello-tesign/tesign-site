@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "ko",
   "slug": "chat-on-steroids",
   "url": "https://tesign.com/item/chat-on-steroids/",
@@ -111,10 +111,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 5873,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 5893,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:16:49.509Z",
+    "stars_checked_at": "2026-12-04T02:16:38.907Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -145,18 +145,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-02T18:16:56.000Z",
+    "pushed_at": "2026-12-03T06:52:39.000Z",
     "owner_type": "User",
-    "open_issues": 51,
+    "open_issues": 56,
     "contributors": 52,
     "releases_count": 59,
     "latest_release": {
-      "tag": "v2.1.58",
-      "published_at": "2026-12-02T22:04:40.000Z",
-      "prerelease": false
+      "tag": "canary",
+      "published_at": "2026-12-03T06:52:39.000Z",
+      "prerelease": true
     },
-    "checked_at": "2026-12-03T02:16:49.509Z",
-    "core_checked_at": "2026-12-03T02:16:49.509Z"
+    "checked_at": "2026-12-04T02:16:38.907Z",
+    "core_checked_at": "2026-12-04T02:16:38.907Z"
   },
   "signals": [],
   "images": {

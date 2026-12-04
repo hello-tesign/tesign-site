@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "en",
   "slug": "open-code-review",
   "url": "https://tesign.com/en/item/open-code-review/",
@@ -119,10 +119,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 57915,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 58070,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:16:45.943Z",
+    "stars_checked_at": "2026-12-04T02:16:35.756Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -152,8 +152,8 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "all_time": 110,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "all_time": 109,
     "rising": {
       "24h": null,
       "7d": null,
@@ -168,18 +168,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-02T13:43:25.000Z",
+    "pushed_at": "2026-12-04T02:14:16.000Z",
     "owner_type": "Organization",
-    "open_issues": 347,
+    "open_issues": 331,
     "contributors": 239,
-    "releases_count": 159,
+    "releases_count": 160,
     "latest_release": {
-      "tag": "v1.14.7",
-      "published_at": "2026-12-02T09:50:52.000Z",
+      "tag": "v1.14.8",
+      "published_at": "2026-12-03T03:54:48.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-03T02:16:45.943Z",
-    "core_checked_at": "2026-12-03T02:16:45.943Z"
+    "checked_at": "2026-12-04T02:16:35.756Z",
+    "core_checked_at": "2026-12-04T02:16:35.756Z"
   },
   "signals": [],
   "images": {

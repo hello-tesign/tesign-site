@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/sonora/
 - JSON: https://tesign.com/en/item/sonora/index.json
 - Korean Markdown: https://tesign.com/item/sonora/index.md
-- Generated: 2026-12-03 02:30 UTC
+- Generated: 2026-12-04 02:29 UTC
 
 ## Numbers
 
-- 3,211 stars — checked on GitHub 2026-12-03 02:18 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-02 21:00 UTC)
+- 3,227 stars — checked on GitHub 2026-12-04 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-03 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-03 02:00 UTC
+- Last commit: 2026-12-04 00:09 UTC
 - Latest release: nightly-build (2026-11-19) · pre-release
-- Contributors: 113
-- Open issues (incl. PRs): 125
+- Contributors: 114
+- Open issues (incl. PRs): 140
 - Made by: an organization
-- Checked on GitHub: 2026-12-03 02:18 UTC
+- Checked on GitHub: 2026-12-04 02:17 UTC
 
 ## Signals and evidence
 

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "ko",
   "slug": "vercel-labs-fx",
   "url": "https://tesign.com/item/vercel-labs-fx/",
@@ -113,10 +113,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 4110,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 4122,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:18:27.002Z",
+    "stars_checked_at": "2026-12-04T02:18:05.041Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -147,18 +147,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-03T02:17:59.000Z",
+    "pushed_at": "2026-12-04T02:11:17.000Z",
     "owner_type": "Organization",
-    "open_issues": 431,
-    "contributors": 36,
+    "open_issues": 417,
+    "contributors": 37,
     "releases_count": 18,
     "latest_release": {
       "tag": "v0.0.18",
       "published_at": "2026-11-25T16:50:38.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-03T02:18:27.002Z",
-    "core_checked_at": "2026-12-03T02:18:27.002Z"
+    "checked_at": "2026-12-04T02:18:05.041Z",
+    "core_checked_at": "2026-12-04T02:18:05.041Z"
   },
   "signals": [
     {

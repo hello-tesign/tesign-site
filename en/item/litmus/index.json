@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "en",
   "slug": "litmus",
   "url": "https://tesign.com/en/item/litmus/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 5752,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 5753,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:15:08.486Z",
+    "stars_checked_at": "2026-12-04T02:15:04.929Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -128,8 +128,8 @@
       "published_at": "2026-10-15T09:58:53.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-03T02:15:08.486Z",
-    "core_checked_at": "2026-12-03T02:15:08.486Z"
+    "checked_at": "2026-12-04T02:15:04.929Z",
+    "core_checked_at": "2026-12-04T02:15:04.929Z"
   },
   "signals": [],
   "images": {

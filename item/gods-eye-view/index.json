@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "ko",
   "slug": "gods-eye-view",
   "url": "https://tesign.com/item/gods-eye-view/",
@@ -118,12 +118,12 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 67877,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 68012,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:16:35.590Z",
+    "stars_checked_at": "2026-12-04T02:16:26.183Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 4,
+    "star_delta_24h": null,
     "star_delta_7d": 4,
     "star_delta_30d": 4,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
@@ -139,9 +139,9 @@
       null,
       null,
       null,
-      null,
       2,
-      2
+      2,
+      null
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -151,7 +151,7 @@
     "method": "별 총합 = GitHub에서 마지막으로 확인한 값(stars_checked_at) + 그 뒤 GH Archive에서 관측한 증가. 24h·7d·30d 증가는 GH Archive 시간별 이벤트를 기준 시각(as_of)까지 합한 값. 우리 점수는 없습니다."
   },
   "ranks": {
-    "as_of": "2026-12-02T21:00:00.000Z",
+    "as_of": "2026-12-03T21:00:00.000Z",
     "all_time": 80,
     "rising": {
       "24h": null,
@@ -172,18 +172,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-03T02:05:02.000Z",
+    "pushed_at": "2026-12-04T02:08:07.000Z",
     "owner_type": "User",
-    "open_issues": 458,
-    "contributors": 120,
+    "open_issues": 456,
+    "contributors": 121,
     "releases_count": 5,
     "latest_release": {
       "tag": "v0.3.0",
       "published_at": "2026-10-28T05:19:57.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-03T02:16:35.590Z",
-    "core_checked_at": "2026-12-03T02:16:35.590Z"
+    "checked_at": "2026-12-04T02:16:26.183Z",
+    "core_checked_at": "2026-12-04T02:16:26.183Z"
   },
   "signals": [],
   "images": {

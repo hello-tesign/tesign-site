@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "en",
   "slug": "acode",
   "url": "https://tesign.com/en/item/acode/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 8013,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 8029,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:15:58.946Z",
+    "stars_checked_at": "2026-12-04T02:15:52.177Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -119,18 +119,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-02T21:00:24.000Z",
+    "pushed_at": "2026-12-03T23:00:41.000Z",
     "owner_type": "Organization",
-    "open_issues": 108,
+    "open_issues": 114,
     "contributors": 136,
-    "releases_count": 323,
+    "releases_count": 325,
     "latest_release": {
-      "tag": "1.13.7-nightly.dc97185",
-      "published_at": "2026-12-02T07:19:22.000Z",
+      "tag": "1.13.8-nightly.912db6d",
+      "published_at": "2026-12-03T19:57:08.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-03T02:15:58.946Z",
-    "core_checked_at": "2026-12-03T02:15:58.946Z"
+    "checked_at": "2026-12-04T02:15:52.177Z",
+    "core_checked_at": "2026-12-04T02:15:52.177Z"
   },
   "signals": [],
   "images": {

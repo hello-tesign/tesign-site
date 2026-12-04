@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "ko",
   "slug": "mygo",
   "url": "https://tesign.com/item/mygo/",
@@ -86,10 +86,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 7416,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 7478,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:19:02.853Z",
+    "stars_checked_at": "2026-12-04T02:18:37.557Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -120,9 +120,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-02T21:09:44.000Z",
+    "pushed_at": "2026-12-04T01:55:46.000Z",
     "owner_type": "User",
-    "open_issues": 250,
+    "open_issues": 279,
     "contributors": 154,
     "releases_count": 86,
     "latest_release": {
@@ -130,8 +130,8 @@
       "published_at": "2026-12-02T03:30:38.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-03T02:19:02.853Z",
-    "core_checked_at": "2026-12-03T02:19:02.853Z"
+    "checked_at": "2026-12-04T02:18:37.557Z",
+    "core_checked_at": "2026-12-04T02:18:37.557Z"
   },
   "signals": [],
   "images": {

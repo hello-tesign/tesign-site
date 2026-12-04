@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "ko",
   "slug": "wutw-public",
   "url": "https://tesign.com/item/wutw-public/",
@@ -111,10 +111,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 264,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 265,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:16:58.457Z",
+    "stars_checked_at": "2026-12-04T02:16:47.368Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -151,8 +151,8 @@
     "contributors": 1,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-03T02:16:58.457Z",
-    "core_checked_at": "2026-12-03T02:16:58.457Z"
+    "checked_at": "2026-12-04T02:16:47.368Z",
+    "core_checked_at": "2026-12-04T02:16:47.368Z"
   },
   "signals": [
     {

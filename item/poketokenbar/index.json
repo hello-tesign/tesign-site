@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "ko",
   "slug": "poketokenbar",
   "url": "https://tesign.com/item/poketokenbar/",
@@ -105,10 +105,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 581,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 582,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:18:42.033Z",
+    "stars_checked_at": "2026-12-04T02:18:18.974Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -149,8 +149,8 @@
       "published_at": "2026-11-05T03:07:03.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-03T02:18:42.033Z",
-    "core_checked_at": "2026-12-03T02:18:42.033Z"
+    "checked_at": "2026-12-04T02:18:18.974Z",
+    "core_checked_at": "2026-12-04T02:18:18.974Z"
   },
   "signals": [
     {

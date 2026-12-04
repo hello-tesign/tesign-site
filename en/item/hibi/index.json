@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "en",
   "slug": "hibi",
   "url": "https://tesign.com/en/item/hibi/",
@@ -92,10 +92,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
+    "as_of": "2026-12-03T21:00:00.000Z",
     "stars": 214,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:15:54.034Z",
+    "stars_checked_at": "2026-12-04T02:15:47.822Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -126,18 +126,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-02T19:40:57.000Z",
+    "pushed_at": "2026-12-03T19:45:51.000Z",
     "owner_type": "User",
-    "open_issues": 61,
+    "open_issues": 60,
     "contributors": 14,
-    "releases_count": 100,
+    "releases_count": 101,
     "latest_release": {
-      "tag": "nightly-2026-12-02-af77d6a-141-1",
-      "published_at": "2026-12-02T19:40:57.000Z",
+      "tag": "nightly-2026-12-03-46da346-142-1",
+      "published_at": "2026-12-03T19:45:50.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-03T02:15:54.034Z",
-    "core_checked_at": "2026-12-03T02:15:54.034Z"
+    "checked_at": "2026-12-04T02:15:47.822Z",
+    "core_checked_at": "2026-12-04T02:15:47.822Z"
   },
   "signals": [
     {

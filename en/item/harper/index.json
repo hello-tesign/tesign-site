@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "en",
   "slug": "harper",
   "url": "https://tesign.com/en/item/harper/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 18129,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 18166,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:16:19.179Z",
+    "stars_checked_at": "2026-12-04T02:16:10.779Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -118,9 +118,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-02T22:24:12.000Z",
+    "pushed_at": "2026-12-03T22:54:58.000Z",
     "owner_type": "Organization",
-    "open_issues": 1143,
+    "open_issues": 1148,
     "contributors": 181,
     "releases_count": 121,
     "latest_release": {
@@ -128,8 +128,8 @@
       "published_at": "2026-11-18T23:27:37.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-03T02:16:19.179Z",
-    "core_checked_at": "2026-12-03T02:16:19.179Z"
+    "checked_at": "2026-12-04T02:16:10.779Z",
+    "core_checked_at": "2026-12-04T02:16:10.779Z"
   },
   "signals": [],
   "images": {

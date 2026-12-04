@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "en",
   "slug": "openmouse",
   "url": "https://tesign.com/en/item/openmouse/",
@@ -113,10 +113,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 3261,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 3314,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:18:11.853Z",
+    "stars_checked_at": "2026-12-04T02:17:51.093Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -146,7 +146,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-02T21:00:00.000Z",
+    "as_of": "2026-12-03T21:00:00.000Z",
     "all_time": null,
     "rising": {
       "24h": null,
@@ -167,14 +167,14 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-11-26T07:58:26.000Z",
+    "pushed_at": "2026-12-03T20:22:24.000Z",
     "owner_type": "Organization",
-    "open_issues": 37,
-    "contributors": 71,
+    "open_issues": 23,
+    "contributors": 81,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-03T02:18:11.853Z",
-    "core_checked_at": "2026-12-03T02:18:11.853Z"
+    "checked_at": "2026-12-04T02:17:51.093Z",
+    "core_checked_at": "2026-12-04T02:17:51.093Z"
   },
   "signals": [
     {

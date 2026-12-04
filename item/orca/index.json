@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "ko",
   "slug": "orca",
   "url": "https://tesign.com/item/orca/",
@@ -120,14 +120,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
-    "stars": 151880,
+    "as_of": "2026-12-03T21:00:00.000Z",
+    "stars": 154425,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:16:52.927Z",
+    "stars_checked_at": "2026-12-04T02:16:42.104Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 14,
-    "star_delta_7d": 125,
-    "star_delta_30d": 125,
+    "star_delta_24h": 18,
+    "star_delta_7d": 116,
+    "star_delta_30d": 116,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -137,13 +137,13 @@
       null,
       null,
       null,
-      19,
-      24,
+      16,
       20,
       21,
       17,
       10,
-      14
+      14,
+      18
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -154,18 +154,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-03T02:16:08.000Z",
+    "pushed_at": "2026-12-04T02:16:28.000Z",
     "owner_type": "Organization",
-    "open_issues": 10405,
-    "contributors": 902,
-    "releases_count": 1044,
+    "open_issues": 10675,
+    "contributors": 923,
+    "releases_count": 1045,
     "latest_release": {
-      "tag": "v1.4.287",
-      "published_at": "2026-12-02T11:08:56.000Z",
+      "tag": "v1.4.288",
+      "published_at": "2026-12-04T00:21:08.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-03T02:16:52.927Z",
-    "core_checked_at": "2026-12-03T02:16:52.927Z"
+    "checked_at": "2026-12-04T02:16:42.104Z",
+    "core_checked_at": "2026-12-04T02:16:42.104Z"
   },
   "signals": [],
   "images": {

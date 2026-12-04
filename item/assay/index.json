@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-03T02:30:01.682Z",
+  "generated_at": "2026-12-04T02:29:58.763Z",
   "lang": "ko",
   "slug": "assay",
   "url": "https://tesign.com/item/assay/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-02T21:00:00.000Z",
+    "as_of": "2026-12-03T21:00:00.000Z",
     "stars": 109,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-03T02:15:30.719Z",
+    "stars_checked_at": "2026-12-04T02:15:26.127Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -118,9 +118,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-23T16:47:07.000Z",
+    "pushed_at": "2026-12-03T03:51:47.000Z",
     "owner_type": "User",
-    "open_issues": 0,
+    "open_issues": 1,
     "contributors": 2,
     "releases_count": 3,
     "latest_release": {
@@ -128,8 +128,8 @@
       "published_at": "2026-11-23T15:57:18.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-03T02:15:30.719Z",
-    "core_checked_at": "2026-12-03T02:15:30.719Z"
+    "checked_at": "2026-12-04T02:15:26.127Z",
+    "core_checked_at": "2026-12-04T02:15:26.127Z"
   },
   "signals": [
     {
