@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "ko",
   "slug": "headroom",
   "url": "https://tesign.com/item/headroom/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 81461,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 81508,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:17:06.023Z",
+    "stars_checked_at": "2026-12-05T02:17:07.714Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": 2,
@@ -135,8 +135,8 @@
       null,
       null,
       null,
-      null,
       2,
+      null,
       null
     ],
     "hf_likes": null,
@@ -147,7 +147,7 @@
     "method": "별 총합 = GitHub에서 마지막으로 확인한 값(stars_checked_at) + 그 뒤 GH Archive에서 관측한 증가. 24h·7d·30d 증가는 GH Archive 시간별 이벤트를 기준 시각(as_of)까지 합한 값. 우리 점수는 없습니다."
   },
   "ranks": {
-    "as_of": "2026-12-03T21:00:00.000Z",
+    "as_of": "2026-12-04T21:00:00.000Z",
     "all_time": 54,
     "rising": {
       "24h": null,
@@ -157,9 +157,9 @@
     "categories": []
   },
   "activity": {
-    "pushed_at": "2026-12-04T01:28:18.000Z",
+    "pushed_at": "2026-12-05T01:23:56.000Z",
     "owner_type": "Organization",
-    "open_issues": 388,
+    "open_issues": 381,
     "contributors": 427,
     "releases_count": 179,
     "latest_release": {
@@ -167,8 +167,8 @@
       "published_at": "2026-11-22T01:25:35.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-04T02:17:06.023Z",
-    "core_checked_at": "2026-12-04T02:17:06.023Z"
+    "checked_at": "2026-12-05T02:17:07.714Z",
+    "core_checked_at": "2026-12-05T02:17:07.714Z"
   },
   "signals": [],
   "images": {

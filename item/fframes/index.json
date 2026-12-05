@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "ko",
   "slug": "fframes",
   "url": "https://tesign.com/item/fframes/",
@@ -84,12 +84,12 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 4777,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 5224,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:15:13.718Z",
+    "stars_checked_at": "2026-12-05T02:15:16.546Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 6,
+    "star_delta_24h": null,
     "star_delta_7d": 6,
     "star_delta_30d": 6,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
@@ -106,8 +106,8 @@
       null,
       null,
       null,
-      null,
-      6
+      6,
+      null
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -118,18 +118,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-03T15:44:30.000Z",
+    "pushed_at": "2026-12-04T04:18:15.000Z",
     "owner_type": "User",
     "open_issues": 33,
-    "contributors": 31,
+    "contributors": 32,
     "releases_count": 6,
     "latest_release": {
       "tag": "v1.4.2",
       "published_at": "2026-12-03T03:27:58.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-04T02:15:13.718Z",
-    "core_checked_at": "2026-12-04T02:15:13.718Z"
+    "checked_at": "2026-12-05T02:15:16.546Z",
+    "core_checked_at": "2026-12-05T02:15:16.546Z"
   },
   "signals": [],
   "images": {

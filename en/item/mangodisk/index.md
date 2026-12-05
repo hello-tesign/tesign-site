@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/mangodisk/
 - JSON: https://tesign.com/en/item/mangodisk/index.json
 - Korean Markdown: https://tesign.com/item/mangodisk/index.md
-- Generated: 2026-12-04 02:29 UTC
+- Generated: 2026-12-05 02:30 UTC
 
 ## Numbers
 
-- 6,518 stars — checked on GitHub 2026-12-04 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-03 21:00 UTC)
+- 6,570 stars — checked on GitHub 2026-12-05 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-04 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -31,9 +31,9 @@
 - Last commit: 2026-11-27 06:12 UTC
 - Latest release: v2.1.2 (2026-11-27)
 - Contributors: 8
-- Open issues (incl. PRs): 23
+- Open issues (incl. PRs): 20
 - Made by: an individual
-- Checked on GitHub: 2026-12-04 02:17 UTC
+- Checked on GitHub: 2026-12-05 02:17 UTC
 
 ## Signals and evidence
 

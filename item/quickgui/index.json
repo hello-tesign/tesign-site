@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "ko",
   "slug": "quickgui",
   "url": "https://tesign.com/item/quickgui/",
@@ -95,10 +95,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
+    "as_of": "2026-12-04T21:00:00.000Z",
     "stars": 473,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:17:03.759Z",
+    "stars_checked_at": "2026-12-05T02:17:05.409Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -129,7 +129,7 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-10-02T14:50:56.000Z",
+    "pushed_at": "2026-12-04T09:09:09.000Z",
     "owner_type": "User",
     "open_issues": 5,
     "contributors": 3,
@@ -139,8 +139,8 @@
       "published_at": "2026-09-20T04:02:59.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-04T02:17:03.759Z",
-    "core_checked_at": "2026-12-04T02:17:03.759Z"
+    "checked_at": "2026-12-05T02:17:05.409Z",
+    "core_checked_at": "2026-12-05T02:17:05.409Z"
   },
   "signals": [],
   "images": {

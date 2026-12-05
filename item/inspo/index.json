@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "ko",
   "slug": "inspo",
   "url": "https://tesign.com/item/inspo/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 1131,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 1132,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:15:55.725Z",
+    "stars_checked_at": "2026-12-05T02:15:57.308Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -125,8 +125,8 @@
     "contributors": 3,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-04T02:15:55.725Z",
-    "core_checked_at": "2026-12-04T02:15:55.725Z"
+    "checked_at": "2026-12-05T02:15:57.308Z",
+    "core_checked_at": "2026-12-05T02:15:57.308Z"
   },
   "signals": [],
   "images": {

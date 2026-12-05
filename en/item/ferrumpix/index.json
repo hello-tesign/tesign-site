@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "en",
   "slug": "ferrumpix",
   "url": "https://tesign.com/en/item/ferrumpix/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 775,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 773,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:18:13.770Z",
+    "stars_checked_at": "2026-12-05T02:18:13.969Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -148,18 +148,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-03T21:24:48.000Z",
+    "pushed_at": "2026-12-04T22:34:48.000Z",
     "owner_type": "User",
     "open_issues": 10,
     "contributors": 5,
-    "releases_count": 93,
+    "releases_count": 94,
     "latest_release": {
       "tag": "latest",
-      "published_at": "2026-12-02T15:35:25.000Z",
+      "published_at": "2026-12-04T13:38:26.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-04T02:18:13.770Z",
-    "core_checked_at": "2026-12-04T02:18:13.770Z"
+    "checked_at": "2026-12-05T02:18:13.969Z",
+    "core_checked_at": "2026-12-05T02:18:13.969Z"
   },
   "signals": [
     {

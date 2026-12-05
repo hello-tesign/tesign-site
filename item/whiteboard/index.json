@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "ko",
   "slug": "whiteboard",
   "url": "https://tesign.com/item/whiteboard/",
@@ -92,10 +92,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 3585,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 3588,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:15:30.483Z",
+    "stars_checked_at": "2026-12-05T02:15:32.402Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -126,9 +126,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-03T22:48:09.000Z",
+    "pushed_at": "2026-12-05T00:40:35.000Z",
     "owner_type": "Organization",
-    "open_issues": 50,
+    "open_issues": 46,
     "contributors": 19,
     "releases_count": 37,
     "latest_release": {
@@ -136,8 +136,8 @@
       "published_at": "2026-11-22T02:52:25.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-04T02:15:30.483Z",
-    "core_checked_at": "2026-12-04T02:15:30.483Z"
+    "checked_at": "2026-12-05T02:15:32.402Z",
+    "core_checked_at": "2026-12-05T02:15:32.402Z"
   },
   "signals": [
     {

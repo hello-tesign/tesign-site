@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "ko",
   "slug": "duofold-android",
   "url": "https://tesign.com/item/duofold-android/",
@@ -100,10 +100,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 213,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 214,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:16:54.701Z",
+    "stars_checked_at": "2026-12-05T02:16:56.669Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -144,8 +144,8 @@
       "published_at": "2026-10-01T05:09:10.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-04T02:16:54.701Z",
-    "core_checked_at": "2026-12-04T02:16:54.701Z"
+    "checked_at": "2026-12-05T02:16:56.669Z",
+    "core_checked_at": "2026-12-05T02:16:56.669Z"
   },
   "signals": [
     {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "en",
   "slug": "breakscale",
   "url": "https://tesign.com/en/item/breakscale/",
@@ -113,10 +113,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 2616,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 2617,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:17:55.143Z",
+    "stars_checked_at": "2026-12-05T02:17:55.648Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -146,7 +146,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-03T21:00:00.000Z",
+    "as_of": "2026-12-04T21:00:00.000Z",
     "all_time": null,
     "rising": {
       "24h": null,
@@ -162,14 +162,14 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-03T20:13:07.000Z",
+    "pushed_at": "2026-12-04T08:58:20.000Z",
     "owner_type": "Organization",
-    "open_issues": 6,
-    "contributors": 21,
+    "open_issues": 5,
+    "contributors": 23,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-04T02:17:55.143Z",
-    "core_checked_at": "2026-12-04T02:17:55.143Z"
+    "checked_at": "2026-12-05T02:17:55.648Z",
+    "core_checked_at": "2026-12-05T02:17:55.648Z"
   },
   "signals": [
     {

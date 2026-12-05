@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "en",
   "slug": "genoffice",
   "url": "https://tesign.com/en/item/genoffice/",
@@ -112,10 +112,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 13317,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 13352,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:17:34.958Z",
+    "stars_checked_at": "2026-12-05T02:17:36.118Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -146,18 +146,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-03T07:48:57.000Z",
+    "pushed_at": "2026-12-04T09:31:01.000Z",
     "owner_type": "Organization",
-    "open_issues": 112,
-    "contributors": 88,
+    "open_issues": 121,
+    "contributors": 89,
     "releases_count": 46,
     "latest_release": {
       "tag": "v0.14.96",
       "published_at": "2026-12-02T13:54:23.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-04T02:17:34.958Z",
-    "core_checked_at": "2026-12-04T02:17:34.958Z"
+    "checked_at": "2026-12-05T02:17:36.118Z",
+    "core_checked_at": "2026-12-05T02:17:36.118Z"
   },
   "signals": [
     {

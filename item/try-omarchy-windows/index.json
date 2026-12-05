@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "ko",
   "slug": "try-omarchy-windows",
   "url": "https://tesign.com/item/try-omarchy-windows/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 797,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 798,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:15:46.734Z",
+    "stars_checked_at": "2026-12-05T02:15:48.379Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -119,9 +119,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-03T23:25:47.000Z",
+    "pushed_at": "2026-12-05T00:00:27.000Z",
     "owner_type": "Organization",
-    "open_issues": 5,
+    "open_issues": 9,
     "contributors": 16,
     "releases_count": 49,
     "latest_release": {
@@ -129,8 +129,8 @@
       "published_at": "2026-12-03T22:11:58.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-04T02:15:46.734Z",
-    "core_checked_at": "2026-12-04T02:15:46.734Z"
+    "checked_at": "2026-12-05T02:15:48.379Z",
+    "core_checked_at": "2026-12-05T02:15:48.379Z"
   },
   "signals": [
     {

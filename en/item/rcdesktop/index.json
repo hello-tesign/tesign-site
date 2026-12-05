@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "en",
   "slug": "rcdesktop",
   "url": "https://tesign.com/en/item/rcdesktop/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
+    "as_of": "2026-12-04T21:00:00.000Z",
     "stars": 5,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:15:07.300Z",
+    "stars_checked_at": "2026-12-05T02:15:10.351Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -128,8 +128,8 @@
       "published_at": "2026-12-01T00:41:22.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-04T02:15:07.300Z",
-    "core_checked_at": "2026-12-04T02:15:07.300Z"
+    "checked_at": "2026-12-05T02:15:10.351Z",
+    "core_checked_at": "2026-12-05T02:15:10.351Z"
   },
   "signals": [
     {

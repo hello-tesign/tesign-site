@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "ko",
   "slug": "crisp",
   "url": "https://tesign.com/item/crisp/",
@@ -111,10 +111,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 2594,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 2605,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:18:17.883Z",
+    "stars_checked_at": "2026-12-05T02:18:18.470Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -147,7 +147,7 @@
   "activity": {
     "pushed_at": "2026-12-03T00:43:14.000Z",
     "owner_type": "User",
-    "open_issues": 12,
+    "open_issues": 13,
     "contributors": 22,
     "releases_count": 18,
     "latest_release": {
@@ -155,8 +155,8 @@
       "published_at": "2026-12-02T00:45:08.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-04T02:18:17.883Z",
-    "core_checked_at": "2026-12-04T02:18:17.883Z"
+    "checked_at": "2026-12-05T02:18:18.470Z",
+    "core_checked_at": "2026-12-05T02:18:18.470Z"
   },
   "signals": [
     {

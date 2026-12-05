@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-04T02:29:58.763Z",
+  "generated_at": "2026-12-05T02:30:01.998Z",
   "lang": "ko",
   "slug": "monocode",
   "url": "https://tesign.com/item/monocode/",
@@ -115,10 +115,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-03T21:00:00.000Z",
-    "stars": 4273,
+    "as_of": "2026-12-04T21:00:00.000Z",
+    "stars": 4282,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-04T02:17:56.167Z",
+    "stars_checked_at": "2026-12-05T02:17:56.609Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -151,7 +151,7 @@
   "activity": {
     "pushed_at": "2026-11-12T08:35:54.000Z",
     "owner_type": "User",
-    "open_issues": 699,
+    "open_issues": 701,
     "contributors": 88,
     "releases_count": 86,
     "latest_release": {
@@ -159,8 +159,8 @@
       "published_at": "2026-11-05T14:34:00.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-04T02:17:56.167Z",
-    "core_checked_at": "2026-12-04T02:17:56.167Z"
+    "checked_at": "2026-12-05T02:17:56.609Z",
+    "core_checked_at": "2026-12-05T02:17:56.609Z"
   },
   "signals": [
     {
