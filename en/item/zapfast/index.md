@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/zapfast/
 - JSON: https://tesign.com/en/item/zapfast/index.json
 - Korean Markdown: https://tesign.com/item/zapfast/index.md
-- Generated: 2026-12-05 02:30 UTC
+- Generated: 2026-12-06 02:29 UTC
 
 ## RANKS
 
-- SOCIAL #14 (As of 2026-12-04 21:00 UTC)
+- SOCIAL #14 (As of 2026-12-05 22:00 UTC)
 
 ## Numbers
 
-- 5,592 stars — checked on GitHub 2026-12-05 02:18 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-04 21:00 UTC)
+- 5,632 stars — checked on GitHub 2026-12-06 02:18 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-05 22:00 UTC)
 - 5 Show HN points — observed 2026-11-10 00:06 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -33,12 +33,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-04 23:59 UTC
+- Last commit: 2026-12-05 18:09 UTC
 - Latest release: v0.21.3 (2026-11-17)
-- Contributors: 113
-- Open issues (incl. PRs): 375
+- Contributors: 119
+- Open issues (incl. PRs): 360
 - Made by: an individual
-- Checked on GitHub: 2026-12-05 02:18 UTC
+- Checked on GitHub: 2026-12-06 02:18 UTC
 
 ## Signals and evidence
 

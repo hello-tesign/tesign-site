@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "audionaut",
   "url": "https://tesign.com/en/item/audionaut/",
@@ -86,10 +86,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
+    "as_of": "2026-12-05T22:00:00.000Z",
     "stars": 279,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:15:05.587Z",
+    "stars_checked_at": "2026-12-06T02:15:02.532Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -120,9 +120,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-04T20:44:28.000Z",
+    "pushed_at": "2026-12-05T17:08:41.000Z",
     "owner_type": "User",
-    "open_issues": 5,
+    "open_issues": 6,
     "contributors": 3,
     "releases_count": 15,
     "latest_release": {
@@ -130,8 +130,8 @@
       "published_at": "2026-11-28T11:15:50.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:15:05.587Z",
-    "core_checked_at": "2026-12-05T02:15:05.587Z"
+    "checked_at": "2026-12-06T02:15:02.532Z",
+    "core_checked_at": "2026-12-06T02:15:02.532Z"
   },
   "signals": [
     {

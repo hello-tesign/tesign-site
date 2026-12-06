@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "ko",
   "slug": "deskbox",
   "url": "https://tesign.com/item/deskbox/",
@@ -108,10 +108,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 10352,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 10425,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:17:09.725Z",
+    "stars_checked_at": "2026-12-06T02:17:03.417Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -152,8 +152,8 @@
       "published_at": "2026-11-25T08:18:29.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:17:09.725Z",
-    "core_checked_at": "2026-12-05T02:17:09.725Z"
+    "checked_at": "2026-12-06T02:17:03.417Z",
+    "core_checked_at": "2026-12-06T02:17:03.417Z"
   },
   "signals": [],
   "images": {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "ko",
   "slug": "decimen-optical-transfer",
   "url": "https://tesign.com/item/decimen-optical-transfer/",
@@ -115,10 +115,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 7093,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 7096,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:17:31.974Z",
+    "stars_checked_at": "2026-12-06T02:17:25.276Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -159,8 +159,8 @@
       "published_at": "2026-08-20T00:46:56.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:17:31.974Z",
-    "core_checked_at": "2026-12-05T02:17:31.974Z"
+    "checked_at": "2026-12-06T02:17:25.276Z",
+    "core_checked_at": "2026-12-06T02:17:25.276Z"
   },
   "signals": [
     {

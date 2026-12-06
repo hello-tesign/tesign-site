@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "ko",
   "slug": "podroid",
   "url": "https://tesign.com/item/podroid/",
@@ -108,10 +108,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 3967,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 3968,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:16:22.871Z",
+    "stars_checked_at": "2026-12-06T02:16:17.875Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -152,8 +152,8 @@
       "published_at": "2026-11-09T23:02:28.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:16:22.871Z",
-    "core_checked_at": "2026-12-05T02:16:22.871Z"
+    "checked_at": "2026-12-06T02:16:17.875Z",
+    "core_checked_at": "2026-12-06T02:16:17.875Z"
   },
   "signals": [],
   "images": {

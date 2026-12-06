@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "hermes-agent",
   "url": "https://tesign.com/en/item/hermes-agent/",
@@ -119,10 +119,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 268381,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 268569,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:16:52.633Z",
+    "stars_checked_at": "2026-12-06T02:16:46.005Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": 4,
@@ -139,8 +139,8 @@
       null,
       null,
       null,
-      null,
       4,
+      null,
       null,
       null
     ],
@@ -152,7 +152,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-04T21:00:00.000Z",
+    "as_of": "2026-12-05T22:00:00.000Z",
     "all_time": 2,
     "rising": {
       "24h": null,
@@ -173,18 +173,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-05T02:12:57.000Z",
+    "pushed_at": "2026-12-06T02:11:52.000Z",
     "owner_type": "Organization",
-    "open_issues": 54558,
-    "contributors": 7113,
-    "releases_count": 64,
+    "open_issues": 54356,
+    "contributors": 7188,
+    "releases_count": 63,
     "latest_release": {
       "tag": "canary.20261204T064749Z-v0.23.6",
       "published_at": "2026-12-04T08:03:28.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-05T02:16:52.633Z",
-    "core_checked_at": "2026-12-05T02:16:52.633Z"
+    "checked_at": "2026-12-06T02:16:46.005Z",
+    "core_checked_at": "2026-12-06T02:16:46.005Z"
   },
   "signals": [],
   "images": {

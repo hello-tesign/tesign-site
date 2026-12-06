@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "roborock-local-server",
   "url": "https://tesign.com/en/item/roborock-local-server/",
@@ -88,10 +88,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 1487,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 1488,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:15:27.120Z",
+    "stars_checked_at": "2026-12-06T02:15:23.576Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -121,7 +121,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-04T21:00:00.000Z",
+    "as_of": "2026-12-05T22:00:00.000Z",
     "all_time": null,
     "rising": {
       "24h": null,
@@ -139,7 +139,7 @@
   "activity": {
     "pushed_at": "2026-11-29T19:36:37.000Z",
     "owner_type": "Organization",
-    "open_issues": 86,
+    "open_issues": 88,
     "contributors": 38,
     "releases_count": 16,
     "latest_release": {
@@ -147,8 +147,8 @@
       "published_at": "2026-11-29T19:36:38.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-05T02:15:27.120Z",
-    "core_checked_at": "2026-12-05T02:15:27.120Z"
+    "checked_at": "2026-12-06T02:15:23.576Z",
+    "core_checked_at": "2026-12-06T02:15:23.576Z"
   },
   "signals": [
     {

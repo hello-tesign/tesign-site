@@ -5,17 +5,16 @@
 - Page: https://tesign.com/en/item/taste-skill/
 - JSON: https://tesign.com/en/item/taste-skill/index.json
 - Korean Markdown: https://tesign.com/item/taste-skill/index.md
-- Generated: 2026-12-05 02:30 UTC
+- Generated: 2026-12-06 02:29 UTC
 
 ## RANKS
 
-- All-time #17 · AI #13 · DESIGN #2 (As of 2026-12-04 21:00 UTC)
+- All-time #17 · AI #13 · DESIGN #2 (As of 2026-12-05 22:00 UTC)
 
 ## Numbers
 
-- 125,635 stars — checked on GitHub 2026-12-05 02:16 UTC
-- 7-day +4 observed via GH Archive (as of 2026-12-04 21:00 UTC)
-- 24h +2 ★ · 30d +4 ★ (as of 2026-12-04 21:00 UTC)
+- 126,009 stars — checked on GitHub 2026-12-06 02:16 UTC
+- 7-day +4 observed via GH Archive (as of 2026-12-05 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -38,7 +37,7 @@
 - Contributors: 27
 - Open issues (incl. PRs): 17
 - Made by: an individual
-- Checked on GitHub: 2026-12-05 02:16 UTC
+- Checked on GitHub: 2026-12-06 02:16 UTC
 
 ## TESIGN TAKE
 

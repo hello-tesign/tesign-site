@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "ko",
   "slug": "lets-seal",
   "url": "https://tesign.com/item/lets-seal/",
@@ -113,10 +113,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
+    "as_of": "2026-12-05T22:00:00.000Z",
     "stars": 379,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:18:17.183Z",
+    "stars_checked_at": "2026-12-06T02:18:10.692Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -147,7 +147,7 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-04T16:53:19.000Z",
+    "pushed_at": "2026-12-05T20:07:35.000Z",
     "owner_type": "User",
     "open_issues": 31,
     "contributors": 2,
@@ -157,8 +157,8 @@
       "published_at": "2026-07-23T15:51:28.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:18:17.183Z",
-    "core_checked_at": "2026-12-05T02:18:17.183Z"
+    "checked_at": "2026-12-06T02:18:10.692Z",
+    "core_checked_at": "2026-12-06T02:18:10.692Z"
   },
   "signals": [
     {

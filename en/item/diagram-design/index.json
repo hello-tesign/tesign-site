@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "diagram-design",
   "url": "https://tesign.com/en/item/diagram-design/",
@@ -113,12 +113,12 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 79204,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 79578,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:16:41.210Z",
+    "stars_checked_at": "2026-12-06T02:16:36.533Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 3,
+    "star_delta_24h": null,
     "star_delta_7d": 13,
     "star_delta_30d": 13,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
@@ -131,12 +131,12 @@
       null,
       null,
       null,
-      null,
       6,
       2,
       2,
       null,
-      3
+      3,
+      null
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -146,7 +146,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-04T21:00:00.000Z",
+    "as_of": "2026-12-05T22:00:00.000Z",
     "all_time": 59,
     "rising": {
       "24h": null,
@@ -167,14 +167,14 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-01T23:45:54.000Z",
+    "pushed_at": "2026-12-05T21:19:26.000Z",
     "owner_type": "User",
-    "open_issues": 41,
-    "contributors": 81,
+    "open_issues": 45,
+    "contributors": 82,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-05T02:16:41.210Z",
-    "core_checked_at": "2026-12-05T02:16:41.210Z"
+    "checked_at": "2026-12-06T02:16:36.533Z",
+    "core_checked_at": "2026-12-06T02:16:36.533Z"
   },
   "signals": [],
   "images": {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "explainroo",
   "url": "https://tesign.com/en/item/explainroo/",
@@ -89,10 +89,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 1584,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 1590,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:15:18.489Z",
+    "stars_checked_at": "2026-12-06T02:15:15.335Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -133,8 +133,8 @@
       "published_at": "2026-11-21T17:50:20.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:15:18.489Z",
-    "core_checked_at": "2026-12-05T02:15:18.489Z"
+    "checked_at": "2026-12-06T02:15:15.335Z",
+    "core_checked_at": "2026-12-06T02:15:15.335Z"
   },
   "signals": [
     {

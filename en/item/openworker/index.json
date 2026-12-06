@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "openworker",
   "url": "https://tesign.com/en/item/openworker/",
@@ -114,14 +114,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 20435,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 20873,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:17:30.930Z",
+    "stars_checked_at": "2026-12-06T02:17:24.264Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": 2,
-    "star_delta_7d": 2,
-    "star_delta_30d": 2,
+    "star_delta_7d": 4,
+    "star_delta_30d": 4,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -136,7 +136,7 @@
       null,
       null,
       null,
-      null,
+      2,
       2
     ],
     "hf_likes": null,
@@ -146,11 +146,26 @@
     "store": null,
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
-  "ranks": null,
+  "ranks": {
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "all_time": null,
+    "rising": {
+      "24h": null,
+      "7d": null,
+      "30d": null
+    },
+    "categories": [
+      {
+        "category": "productivity",
+        "label": "PRODUCTIVITY",
+        "rank": 20
+      }
+    ]
+  },
   "activity": {
     "pushed_at": "2026-12-04T06:07:15.000Z",
     "owner_type": "User",
-    "open_issues": 459,
+    "open_issues": 462,
     "contributors": 77,
     "releases_count": 9,
     "latest_release": {
@@ -158,8 +173,8 @@
       "published_at": "2026-11-07T01:58:14.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-05T02:17:30.930Z",
-    "core_checked_at": "2026-12-05T02:17:30.930Z"
+    "checked_at": "2026-12-06T02:17:24.264Z",
+    "core_checked_at": "2026-12-06T02:17:24.264Z"
   },
   "signals": [
     {

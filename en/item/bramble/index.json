@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "bramble",
   "url": "https://tesign.com/en/item/bramble/",
@@ -112,10 +112,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 721,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 728,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:18:21.575Z",
+    "stars_checked_at": "2026-12-06T02:18:14.626Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -146,18 +146,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-04T05:25:54.000Z",
+    "pushed_at": "2026-12-05T22:51:42.000Z",
     "owner_type": "Organization",
-    "open_issues": 53,
+    "open_issues": 47,
     "contributors": 14,
-    "releases_count": 187,
+    "releases_count": 191,
     "latest_release": {
-      "tag": "1.47.1-chromium",
-      "published_at": "2026-12-04T05:25:38.000Z",
+      "tag": "1.47.2-chromium",
+      "published_at": "2026-12-05T05:12:10.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:18:21.575Z",
-    "core_checked_at": "2026-12-05T02:18:21.575Z"
+    "checked_at": "2026-12-06T02:18:14.626Z",
+    "core_checked_at": "2026-12-06T02:18:14.626Z"
   },
   "signals": [
     {

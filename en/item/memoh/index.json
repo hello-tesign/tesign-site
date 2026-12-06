@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "memoh",
   "url": "https://tesign.com/en/item/memoh/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 2838,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 2840,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:16:09.891Z",
+    "stars_checked_at": "2026-12-06T02:16:04.898Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -120,7 +120,7 @@
   "activity": {
     "pushed_at": "2026-12-05T00:15:28.000Z",
     "owner_type": "Organization",
-    "open_issues": 37,
+    "open_issues": 39,
     "contributors": 64,
     "releases_count": 64,
     "latest_release": {
@@ -128,8 +128,8 @@
       "published_at": "2026-11-08T00:30:40.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:16:09.891Z",
-    "core_checked_at": "2026-12-05T02:16:09.891Z"
+    "checked_at": "2026-12-06T02:16:04.898Z",
+    "core_checked_at": "2026-12-06T02:16:04.898Z"
   },
   "signals": [],
   "images": {

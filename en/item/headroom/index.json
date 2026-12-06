@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "headroom",
   "url": "https://tesign.com/en/item/headroom/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 81508,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 81567,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:17:07.714Z",
+    "stars_checked_at": "2026-12-06T02:17:01.401Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": 2,
@@ -134,8 +134,8 @@
       null,
       null,
       null,
-      null,
       2,
+      null,
       null,
       null
     ],
@@ -147,7 +147,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-04T21:00:00.000Z",
+    "as_of": "2026-12-05T22:00:00.000Z",
     "all_time": 54,
     "rising": {
       "24h": null,
@@ -157,9 +157,9 @@
     "categories": []
   },
   "activity": {
-    "pushed_at": "2026-12-05T01:23:56.000Z",
+    "pushed_at": "2026-12-06T01:42:16.000Z",
     "owner_type": "Organization",
-    "open_issues": 381,
+    "open_issues": 380,
     "contributors": 427,
     "releases_count": 179,
     "latest_release": {
@@ -167,8 +167,8 @@
       "published_at": "2026-11-22T01:25:35.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:17:07.714Z",
-    "core_checked_at": "2026-12-05T02:17:07.714Z"
+    "checked_at": "2026-12-06T02:17:01.401Z",
+    "core_checked_at": "2026-12-06T02:17:01.401Z"
   },
   "signals": [],
   "images": {

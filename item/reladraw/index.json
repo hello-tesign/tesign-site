@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "ko",
   "slug": "reladraw",
   "url": "https://tesign.com/item/reladraw/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 1212,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 1213,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:15:24.986Z",
+    "stars_checked_at": "2026-12-06T02:15:21.581Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -119,9 +119,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-02T23:42:13.000Z",
+    "pushed_at": "2026-12-05T17:38:00.000Z",
     "owner_type": "Organization",
-    "open_issues": 1,
+    "open_issues": 0,
     "contributors": 1,
     "releases_count": 38,
     "latest_release": {
@@ -129,8 +129,8 @@
       "published_at": "2026-12-01T00:52:34.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:15:24.986Z",
-    "core_checked_at": "2026-12-05T02:15:24.986Z"
+    "checked_at": "2026-12-06T02:15:21.581Z",
+    "core_checked_at": "2026-12-06T02:15:21.581Z"
   },
   "signals": [
     {

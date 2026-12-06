@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/try-omarchy-windows/
 - JSON: https://tesign.com/en/item/try-omarchy-windows/index.json
 - Korean Markdown: https://tesign.com/item/try-omarchy-windows/index.md
-- Generated: 2026-12-05 02:30 UTC
+- Generated: 2026-12-06 02:29 UTC
 
 ## Numbers
 
-- 798 stars — checked on GitHub 2026-12-05 02:15 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-04 21:00 UTC)
+- 801 stars — checked on GitHub 2026-12-06 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-05 22:00 UTC)
 - 5 Show HN points — observed 2026-09-27 15:57 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-05 00:00 UTC
-- Latest release: v0.16.0 (2026-12-03)
+- Last commit: 2026-12-05 18:23 UTC
+- Latest release: v0.17.0 (2026-12-05)
 - Contributors: 16
-- Open issues (incl. PRs): 9
+- Open issues (incl. PRs): 7
 - Made by: an organization
-- Checked on GitHub: 2026-12-05 02:15 UTC
+- Checked on GitHub: 2026-12-06 02:15 UTC
 
 ## Signals and evidence
 

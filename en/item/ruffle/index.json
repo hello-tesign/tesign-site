@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "ruffle",
   "url": "https://tesign.com/en/item/ruffle/",
@@ -88,10 +88,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 19043,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 19045,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:15:52.816Z",
+    "stars_checked_at": "2026-12-06T02:15:48.687Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -121,7 +121,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-04T21:00:00.000Z",
+    "as_of": "2026-12-05T22:00:00.000Z",
     "all_time": null,
     "rising": {
       "24h": null,
@@ -142,18 +142,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-05T01:50:33.000Z",
+    "pushed_at": "2026-12-06T00:10:17.000Z",
     "owner_type": "Organization",
-    "open_issues": 5859,
-    "contributors": 246,
-    "releases_count": 1913,
+    "open_issues": 5862,
+    "contributors": 247,
+    "releases_count": 1914,
     "latest_release": {
-      "tag": "nightly-2026-12-05",
-      "published_at": "2026-12-05T00:10:47.000Z",
+      "tag": "nightly-2026-12-06",
+      "published_at": "2026-12-06T00:10:21.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-05T02:15:52.816Z",
-    "core_checked_at": "2026-12-05T02:15:52.816Z"
+    "checked_at": "2026-12-06T02:15:48.687Z",
+    "core_checked_at": "2026-12-06T02:15:48.687Z"
   },
   "signals": [],
   "images": {

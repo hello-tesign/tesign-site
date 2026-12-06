@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "ko",
   "slug": "colibri",
   "url": "https://tesign.com/item/colibri/",
@@ -125,14 +125,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 54751,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 54972,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:16:31.860Z",
+    "stars_checked_at": "2026-12-06T02:16:27.101Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 2,
-    "star_delta_7d": 6,
-    "star_delta_30d": 6,
+    "star_delta_24h": null,
+    "star_delta_7d": 4,
+    "star_delta_30d": 4,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -142,13 +142,13 @@
       null,
       null,
       null,
-      2,
       null,
       null,
       null,
       null,
       2,
-      2
+      2,
+      null
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -161,7 +161,7 @@
   "activity": {
     "pushed_at": "2026-12-03T12:21:17.000Z",
     "owner_type": "User",
-    "open_issues": 135,
+    "open_issues": 149,
     "contributors": 257,
     "releases_count": 23,
     "latest_release": {
@@ -169,8 +169,8 @@
       "published_at": "2026-12-03T12:21:31.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:16:31.860Z",
-    "core_checked_at": "2026-12-05T02:16:31.860Z"
+    "checked_at": "2026-12-06T02:16:27.101Z",
+    "core_checked_at": "2026-12-06T02:16:27.101Z"
   },
   "signals": [
     {

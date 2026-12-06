@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "ko",
   "slug": "memos",
   "url": "https://tesign.com/item/memos/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 12576,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 12582,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:16:13.355Z",
+    "stars_checked_at": "2026-12-06T02:16:08.380Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -119,9 +119,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-04T06:19:23.000Z",
+    "pushed_at": "2026-12-05T10:02:52.000Z",
     "owner_type": "Organization",
-    "open_issues": 105,
+    "open_issues": 113,
     "contributors": 108,
     "releases_count": 62,
     "latest_release": {
@@ -129,8 +129,8 @@
       "published_at": "2026-11-09T12:35:22.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:16:13.355Z",
-    "core_checked_at": "2026-12-05T02:16:13.355Z"
+    "checked_at": "2026-12-06T02:16:08.380Z",
+    "core_checked_at": "2026-12-06T02:16:08.380Z"
   },
   "signals": [],
   "images": {

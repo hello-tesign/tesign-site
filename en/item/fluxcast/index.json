@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "fluxcast",
   "url": "https://tesign.com/en/item/fluxcast/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
+    "as_of": "2026-12-05T22:00:00.000Z",
     "stars": 518,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:15:31.327Z",
+    "stars_checked_at": "2026-12-06T02:15:27.677Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -128,8 +128,8 @@
       "published_at": "2026-12-04T21:40:00.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:15:31.327Z",
-    "core_checked_at": "2026-12-05T02:15:31.327Z"
+    "checked_at": "2026-12-06T02:15:27.677Z",
+    "core_checked_at": "2026-12-06T02:15:27.677Z"
   },
   "signals": [
     {

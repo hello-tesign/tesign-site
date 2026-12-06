@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "opendots",
   "url": "https://tesign.com/en/item/opendots/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 6873,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 6880,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:15:04.457Z",
+    "stars_checked_at": "2026-12-06T02:15:01.562Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -118,14 +118,14 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-11-30T15:28:57.000Z",
+    "pushed_at": "2026-12-05T08:23:18.000Z",
     "owner_type": "Organization",
-    "open_issues": 80,
+    "open_issues": 79,
     "contributors": 27,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-05T02:15:04.457Z",
-    "core_checked_at": "2026-12-05T02:15:04.457Z"
+    "checked_at": "2026-12-06T02:15:01.562Z",
+    "core_checked_at": "2026-12-06T02:15:01.562Z"
   },
   "signals": [
     {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-05T02:30:01.998Z",
+  "generated_at": "2026-12-06T02:29:59.119Z",
   "lang": "en",
   "slug": "status-trio",
   "url": "https://tesign.com/en/item/status-trio/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-04T21:00:00.000Z",
-    "stars": 2268,
+    "as_of": "2026-12-05T22:00:00.000Z",
+    "stars": 2278,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-05T02:16:07.673Z",
+    "stars_checked_at": "2026-12-06T02:16:02.837Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -118,9 +118,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-04T13:26:47.000Z",
+    "pushed_at": "2026-12-05T11:57:24.000Z",
     "owner_type": "User",
-    "open_issues": 39,
+    "open_issues": 41,
     "contributors": 24,
     "releases_count": 31,
     "latest_release": {
@@ -128,8 +128,8 @@
       "published_at": "2026-12-04T05:43:00.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-05T02:16:07.673Z",
-    "core_checked_at": "2026-12-05T02:16:07.673Z"
+    "checked_at": "2026-12-06T02:16:02.837Z",
+    "core_checked_at": "2026-12-06T02:16:02.837Z"
   },
   "signals": [],
   "images": {
