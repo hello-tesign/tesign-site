@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "ko",
   "slug": "blurt",
   "url": "https://tesign.com/item/blurt/",
@@ -91,10 +91,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
+    "as_of": "2026-12-07T21:00:00.000Z",
     "stars": 86,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:15:54.025Z",
+    "stars_checked_at": "2026-12-08T02:16:03.861Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -125,9 +125,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-05T06:34:20.000Z",
+    "pushed_at": "2026-12-08T02:11:57.000Z",
     "owner_type": "Organization",
-    "open_issues": 1,
+    "open_issues": 0,
     "contributors": 20,
     "releases_count": 48,
     "latest_release": {
@@ -135,8 +135,8 @@
       "published_at": "2026-12-04T14:24:24.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-06T02:15:54.025Z",
-    "core_checked_at": "2026-12-06T02:15:54.025Z"
+    "checked_at": "2026-12-08T02:16:03.861Z",
+    "core_checked_at": "2026-12-08T02:16:03.861Z"
   },
   "signals": [
     {

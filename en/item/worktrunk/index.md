@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/worktrunk/
 - JSON: https://tesign.com/en/item/worktrunk/index.json
 - Korean Markdown: https://tesign.com/item/worktrunk/index.md
-- Generated: 2026-12-06 02:29 UTC
+- Generated: 2026-12-08 02:29 UTC
 
 ## Numbers
 
-- 12,950 stars — checked on GitHub 2026-12-06 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-05 22:00 UTC)
+- 12,968 stars — checked on GitHub 2026-12-08 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-07 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-06 02:12 UTC
+- Last commit: 2026-12-08 01:50 UTC
 - Latest release: v0.83.0 (2026-11-21)
 - Contributors: 95
-- Open issues (incl. PRs): 38
+- Open issues (incl. PRs): 41
 - Made by: an individual
-- Checked on GitHub: 2026-12-06 02:16 UTC
+- Checked on GitHub: 2026-12-08 02:16 UTC
 
 ## TESIGN TAKE
 

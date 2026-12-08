@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/hibi/
 - JSON: https://tesign.com/en/item/hibi/index.json
 - Korean Markdown: https://tesign.com/item/hibi/index.md
-- Generated: 2026-12-06 02:29 UTC
+- Generated: 2026-12-08 02:29 UTC
 
 ## Numbers
 
-- 214 stars — checked on GitHub 2026-12-06 02:15 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-05 22:00 UTC)
+- 214 stars — checked on GitHub 2026-12-08 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-07 21:00 UTC)
 - 6 Show HN points — observed 2026-09-27 15:57 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-05 19:28 UTC
-- Latest release: nightly-2026-12-05-6880bc0-144-1 (2026-12-05) · pre-release
+- Last commit: 2026-12-07 19:38 UTC
+- Latest release: nightly-2026-12-07-6880bc0-146-1 (2026-12-07) · pre-release
 - Contributors: 15
-- Open issues (incl. PRs): 60
+- Open issues (incl. PRs): 61
 - Made by: an individual
-- Checked on GitHub: 2026-12-06 02:15 UTC
+- Checked on GitHub: 2026-12-08 02:15 UTC
 
 ## Signals and evidence
 

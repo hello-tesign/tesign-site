@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "en",
   "slug": "edgeever",
   "url": "https://tesign.com/en/item/edgeever/",
@@ -89,10 +89,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
-    "stars": 4032,
+    "as_of": "2026-12-07T21:00:00.000Z",
+    "stars": 4127,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:15:11.289Z",
+    "stars_checked_at": "2026-12-08T02:15:13.648Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -123,18 +123,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-05T17:30:43.000Z",
+    "pushed_at": "2026-12-07T15:12:57.000Z",
     "owner_type": "User",
-    "open_issues": 95,
-    "contributors": 30,
-    "releases_count": 358,
+    "open_issues": 89,
+    "contributors": 33,
+    "releases_count": 360,
     "latest_release": {
-      "tag": "v2.43.0",
-      "published_at": "2026-12-05T16:25:56.000Z",
+      "tag": "v2.46.0",
+      "published_at": "2026-12-07T14:12:54.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-06T02:15:11.289Z",
-    "core_checked_at": "2026-12-06T02:15:11.289Z"
+    "checked_at": "2026-12-08T02:15:13.648Z",
+    "core_checked_at": "2026-12-08T02:15:13.648Z"
   },
   "signals": [],
   "images": {

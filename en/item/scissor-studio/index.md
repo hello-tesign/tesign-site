@@ -5,7 +5,7 @@
 - Page: https://tesign.com/en/item/scissor-studio/
 - JSON: https://tesign.com/en/item/scissor-studio/index.json
 - Korean Markdown: https://tesign.com/item/scissor-studio/index.md
-- Generated: 2026-12-06 02:29 UTC
+- Generated: 2026-12-08 02:29 UTC
 
 ## Numbers
 

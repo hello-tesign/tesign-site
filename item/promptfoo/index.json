@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "ko",
   "slug": "promptfoo",
   "url": "https://tesign.com/item/promptfoo/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
-    "stars": 28041,
+    "as_of": "2026-12-07T21:00:00.000Z",
+    "stars": 28121,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:15:58.460Z",
+    "stars_checked_at": "2026-12-08T02:16:08.901Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -119,18 +119,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-05T22:44:23.000Z",
+    "pushed_at": "2026-12-08T02:14:53.000Z",
     "owner_type": "Organization",
-    "open_issues": 1194,
-    "contributors": 406,
+    "open_issues": 1298,
+    "contributors": 409,
     "releases_count": 435,
     "latest_release": {
       "tag": "0.127.0",
       "published_at": "2026-12-02T22:46:07.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-06T02:15:58.460Z",
-    "core_checked_at": "2026-12-06T02:15:58.460Z"
+    "checked_at": "2026-12-08T02:16:08.901Z",
+    "core_checked_at": "2026-12-08T02:16:08.901Z"
   },
   "signals": [],
   "images": {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "en",
   "slug": "supercmo-skills",
   "url": "https://tesign.com/en/item/supercmo-skills/",
@@ -91,10 +91,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
-    "stars": 354,
+    "as_of": "2026-12-07T21:00:00.000Z",
+    "stars": 359,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:18:30.161Z",
+    "stars_checked_at": "2026-12-08T02:18:55.736Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -127,7 +127,7 @@
   "activity": {
     "pushed_at": "2026-11-16T22:06:47.000Z",
     "owner_type": "Organization",
-    "open_issues": 13,
+    "open_issues": 12,
     "contributors": 5,
     "releases_count": 22,
     "latest_release": {
@@ -135,8 +135,8 @@
       "published_at": "2026-10-21T12:24:13.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-06T02:18:30.161Z",
-    "core_checked_at": "2026-12-06T02:18:30.161Z"
+    "checked_at": "2026-12-08T02:18:55.736Z",
+    "core_checked_at": "2026-12-08T02:18:55.736Z"
   },
   "signals": [
     {

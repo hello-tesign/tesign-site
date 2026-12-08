@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "ko",
   "slug": "llm-space",
   "url": "https://tesign.com/item/llm-space/",
@@ -109,10 +109,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
-    "stars": 2187,
+    "as_of": "2026-12-07T21:00:00.000Z",
+    "stars": 2188,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:17:23.259Z",
+    "stars_checked_at": "2026-12-08T02:17:42.994Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -153,8 +153,8 @@
       "published_at": "2026-10-12T08:53:29.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-06T02:17:23.259Z",
-    "core_checked_at": "2026-12-06T02:17:23.259Z"
+    "checked_at": "2026-12-08T02:17:42.994Z",
+    "core_checked_at": "2026-12-08T02:17:42.994Z"
   },
   "signals": [
     {

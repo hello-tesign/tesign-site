@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "en",
   "slug": "edge-drop",
   "url": "https://tesign.com/en/item/edge-drop/",
@@ -130,10 +130,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
-    "stars": 852,
+    "as_of": "2026-12-07T21:00:00.000Z",
+    "stars": 856,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:15:00.479Z",
+    "stars_checked_at": "2026-12-08T02:15:01.432Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -164,9 +164,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-05T12:11:36.000Z",
+    "pushed_at": "2026-12-07T13:45:07.000Z",
     "owner_type": "User",
-    "open_issues": 45,
+    "open_issues": 46,
     "contributors": 5,
     "releases_count": 17,
     "latest_release": {
@@ -174,8 +174,8 @@
       "published_at": "2026-10-30T17:53:49.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-06T02:15:00.479Z",
-    "core_checked_at": "2026-12-06T02:15:00.479Z"
+    "checked_at": "2026-12-08T02:15:01.432Z",
+    "core_checked_at": "2026-12-08T02:15:01.432Z"
   },
   "signals": [
     {

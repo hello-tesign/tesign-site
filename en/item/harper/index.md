@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/harper/
 - JSON: https://tesign.com/en/item/harper/index.json
 - Korean Markdown: https://tesign.com/item/harper/index.md
-- Generated: 2026-12-06 02:29 UTC
+- Generated: 2026-12-08 02:29 UTC
 
 ## Numbers
 
-- 18,213 stars — checked on GitHub 2026-12-06 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-05 22:00 UTC)
+- 18,268 stars — checked on GitHub 2026-12-08 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-07 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-05 16:13 UTC
-- Latest release: v3.3.0 (2026-11-18)
-- Contributors: 182
-- Open issues (incl. PRs): 1,155
+- Last commit: 2026-12-07 23:03 UTC
+- Latest release: v3.4.0 (2026-12-08)
+- Contributors: 183
+- Open issues (incl. PRs): 1,172
 - Made by: an organization
-- Checked on GitHub: 2026-12-06 02:16 UTC
+- Checked on GitHub: 2026-12-08 02:16 UTC
 
 ## TESIGN TAKE
 

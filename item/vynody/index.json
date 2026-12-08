@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "ko",
   "slug": "vynody",
   "url": "https://tesign.com/item/vynody/",
@@ -87,10 +87,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
+    "as_of": "2026-12-07T21:00:00.000Z",
     "stars": 198,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:15:17.635Z",
+    "stars_checked_at": "2026-12-08T02:15:20.811Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -121,18 +121,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-04T06:38:41.000Z",
+    "pushed_at": "2026-12-06T13:47:15.000Z",
     "owner_type": "User",
-    "open_issues": 39,
+    "open_issues": 37,
     "contributors": 5,
-    "releases_count": 148,
+    "releases_count": 149,
     "latest_release": {
-      "tag": "3.8.1",
-      "published_at": "2026-12-04T06:38:42.000Z",
+      "tag": "3.9.0",
+      "published_at": "2026-12-06T13:47:16.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-06T02:15:17.635Z",
-    "core_checked_at": "2026-12-06T02:15:17.635Z"
+    "checked_at": "2026-12-08T02:15:20.811Z",
+    "core_checked_at": "2026-12-08T02:15:20.811Z"
   },
   "signals": [
     {

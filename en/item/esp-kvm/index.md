@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/esp-kvm/
 - JSON: https://tesign.com/en/item/esp-kvm/index.json
 - Korean Markdown: https://tesign.com/item/esp-kvm/index.md
-- Generated: 2026-12-06 02:29 UTC
+- Generated: 2026-12-08 02:29 UTC
 
 ## Numbers
 
-- 747 stars — checked on GitHub 2026-12-06 02:18 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-05 22:00 UTC)
+- 753 stars — checked on GitHub 2026-12-08 02:18 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-07 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-03 23:11 UTC
-- Latest release: v.0.96.0 (2026-12-03)
+- Last commit: 2026-12-07 21:05 UTC
+- Latest release: v.0.97.1 (2026-12-07)
 - Contributors: 8
 - Open issues (incl. PRs): 3
 - Made by: an organization
-- Checked on GitHub: 2026-12-06 02:18 UTC
+- Checked on GitHub: 2026-12-08 02:18 UTC
 
 ## Signals and evidence
 

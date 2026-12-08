@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "ko",
   "slug": "amagine3d",
   "url": "https://tesign.com/item/amagine3d/",
@@ -117,10 +117,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
-    "stars": 5976,
+    "as_of": "2026-12-07T21:00:00.000Z",
+    "stars": 5965,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:16:56.825Z",
+    "stars_checked_at": "2026-12-08T02:17:13.023Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -157,8 +157,8 @@
     "contributors": 4,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-06T02:16:56.825Z",
-    "core_checked_at": "2026-12-06T02:16:56.825Z"
+    "checked_at": "2026-12-08T02:17:13.023Z",
+    "core_checked_at": "2026-12-08T02:17:13.023Z"
   },
   "signals": [],
   "images": {

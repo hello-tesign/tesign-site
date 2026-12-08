@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "ko",
   "slug": "arcreel",
   "url": "https://tesign.com/item/arcreel/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
-    "stars": 7124,
+    "as_of": "2026-12-07T21:00:00.000Z",
+    "stars": 7274,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:16:10.416Z",
+    "stars_checked_at": "2026-12-08T02:16:21.949Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -119,18 +119,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-05T22:18:34.000Z",
+    "pushed_at": "2026-12-07T23:01:43.000Z",
     "owner_type": "Organization",
-    "open_issues": 62,
-    "contributors": 26,
-    "releases_count": 68,
+    "open_issues": 86,
+    "contributors": 27,
+    "releases_count": 69,
     "latest_release": {
-      "tag": "v0.39.0",
-      "published_at": "2026-12-03T04:44:03.000Z",
+      "tag": "v0.40.0",
+      "published_at": "2026-12-06T12:12:59.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-06T02:16:10.416Z",
-    "core_checked_at": "2026-12-06T02:16:10.416Z"
+    "checked_at": "2026-12-08T02:16:21.949Z",
+    "core_checked_at": "2026-12-08T02:16:21.949Z"
   },
   "signals": [],
   "images": {

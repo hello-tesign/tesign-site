@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "ko",
   "slug": "openclip",
   "url": "https://tesign.com/item/openclip/",
@@ -120,10 +120,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
-    "stars": 859,
+    "as_of": "2026-12-07T21:00:00.000Z",
+    "stars": 872,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:17:52.972Z",
+    "stars_checked_at": "2026-12-08T02:18:15.947Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -154,7 +154,7 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-05T19:36:26.000Z",
+    "pushed_at": "2026-12-06T11:22:46.000Z",
     "owner_type": "User",
     "open_issues": 14,
     "contributors": 24,
@@ -164,8 +164,8 @@
       "published_at": "2026-11-30T10:59:23.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-06T02:17:52.972Z",
-    "core_checked_at": "2026-12-06T02:17:52.972Z"
+    "checked_at": "2026-12-08T02:18:15.947Z",
+    "core_checked_at": "2026-12-08T02:18:15.947Z"
   },
   "signals": [
     {

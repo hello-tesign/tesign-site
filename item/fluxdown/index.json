@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-06T02:29:59.119Z",
+  "generated_at": "2026-12-08T02:29:59.731Z",
   "lang": "ko",
   "slug": "fluxdown",
   "url": "https://tesign.com/item/fluxdown/",
@@ -120,10 +120,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-05T22:00:00.000Z",
-    "stars": 6340,
+    "as_of": "2026-12-07T21:00:00.000Z",
+    "stars": 6418,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-06T02:18:01.390Z",
+    "stars_checked_at": "2026-12-08T02:18:25.036Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -154,9 +154,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-05T22:21:19.000Z",
+    "pushed_at": "2026-12-08T01:24:06.000Z",
     "owner_type": "User",
-    "open_issues": 191,
+    "open_issues": 198,
     "contributors": 36,
     "releases_count": 197,
     "latest_release": {
@@ -164,8 +164,8 @@
       "published_at": "2026-12-03T15:54:26.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-06T02:18:01.390Z",
-    "core_checked_at": "2026-12-06T02:18:01.390Z"
+    "checked_at": "2026-12-08T02:18:25.036Z",
+    "core_checked_at": "2026-12-08T02:18:25.036Z"
   },
   "signals": [
     {
