@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-08T02:29:59.731Z",
+  "generated_at": "2026-12-09T02:30:02.107Z",
   "lang": "ko",
   "slug": "bramble",
   "url": "https://tesign.com/item/bramble/",
@@ -112,10 +112,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "stars": 741,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "stars": 745,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-08T02:18:38.610Z",
+    "stars_checked_at": "2026-12-09T02:18:31.928Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -148,7 +148,7 @@
   "activity": {
     "pushed_at": "2026-12-08T01:31:00.000Z",
     "owner_type": "Organization",
-    "open_issues": 53,
+    "open_issues": 56,
     "contributors": 14,
     "releases_count": 191,
     "latest_release": {
@@ -156,8 +156,8 @@
       "published_at": "2026-12-05T05:12:10.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-08T02:18:38.610Z",
-    "core_checked_at": "2026-12-08T02:18:38.610Z"
+    "checked_at": "2026-12-09T02:18:31.928Z",
+    "core_checked_at": "2026-12-09T02:18:31.928Z"
   },
   "signals": [
     {

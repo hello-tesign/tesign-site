@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-08T02:29:59.731Z",
+  "generated_at": "2026-12-09T02:30:02.107Z",
   "lang": "ko",
   "slug": "openanalytics",
   "url": "https://tesign.com/item/openanalytics/",
@@ -134,10 +134,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "stars": 657,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "stars": 658,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-08T02:18:23.919Z",
+    "stars_checked_at": "2026-12-09T02:18:16.944Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -178,8 +178,8 @@
       "published_at": "2026-09-19T09:24:13.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-08T02:18:23.919Z",
-    "core_checked_at": "2026-12-08T02:18:23.919Z"
+    "checked_at": "2026-12-09T02:18:16.944Z",
+    "core_checked_at": "2026-12-09T02:18:16.944Z"
   },
   "signals": [
     {

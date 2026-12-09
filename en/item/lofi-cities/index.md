@@ -5,7 +5,7 @@
 - Page: https://tesign.com/en/item/lofi-cities/
 - JSON: https://tesign.com/en/item/lofi-cities/index.json
 - Korean Markdown: https://tesign.com/item/lofi-cities/index.md
-- Generated: 2026-12-08 02:29 UTC
+- Generated: 2026-12-09 02:30 UTC
 
 ## Numbers
 

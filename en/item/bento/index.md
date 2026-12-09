@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/bento/
 - JSON: https://tesign.com/en/item/bento/index.json
 - Korean Markdown: https://tesign.com/item/bento/index.md
-- Generated: 2026-12-08 02:29 UTC
+- Generated: 2026-12-09 02:30 UTC
 
 ## Numbers
 
-- 5,737 stars — checked on GitHub 2026-12-08 02:18 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-07 21:00 UTC)
+- 5,744 stars — checked on GitHub 2026-12-09 02:18 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-08 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -31,9 +31,9 @@
 - Last commit: 2026-12-07 18:25 UTC
 - Latest release: v1.3.1 (2026-12-06)
 - Contributors: 24
-- Open issues (incl. PRs): 16
+- Open issues (incl. PRs): 17
 - Made by: an individual
-- Checked on GitHub: 2026-12-08 02:18 UTC
+- Checked on GitHub: 2026-12-09 02:18 UTC
 
 ## Signals and evidence
 

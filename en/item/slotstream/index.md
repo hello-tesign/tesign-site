@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/slotstream/
 - JSON: https://tesign.com/en/item/slotstream/index.json
 - Korean Markdown: https://tesign.com/item/slotstream/index.md
-- Generated: 2026-12-08 02:29 UTC
+- Generated: 2026-12-09 02:30 UTC
 
 ## Numbers
 
-- 682 stars — checked on GitHub 2026-12-08 02:18 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-07 21:00 UTC)
+- 681 stars — checked on GitHub 2026-12-09 02:18 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-08 21:00 UTC)
 - 240 Show HN points — observed 2026-09-13 13:59 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -32,9 +32,9 @@
 - Last commit: 2026-12-07 04:38 UTC
 - Latest release: v0.2.30 (2026-10-19)
 - Contributors: 8
-- Open issues (incl. PRs): 5
+- Open issues (incl. PRs): 6
 - Made by: an individual
-- Checked on GitHub: 2026-12-08 02:18 UTC
+- Checked on GitHub: 2026-12-09 02:18 UTC
 
 ## Signals and evidence
 

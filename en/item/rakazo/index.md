@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/rakazo/
 - JSON: https://tesign.com/en/item/rakazo/index.json
 - Korean Markdown: https://tesign.com/item/rakazo/index.md
-- Generated: 2026-12-08 02:29 UTC
+- Generated: 2026-12-09 02:30 UTC
 
 ## Numbers
 
-- 11,300 stars — checked on GitHub 2026-12-08 02:17 UTC
-- 7-day +2 observed via GH Archive (as of 2026-12-07 21:00 UTC)
+- 11,406 stars — checked on GitHub 2026-12-09 02:17 UTC
+- 7-day +2 observed via GH Archive (as of 2026-12-08 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-08 02:16 UTC
-- Latest release: v0.21.0 (2026-12-08)
-- Contributors: 283
-- Open issues (incl. PRs): 546
+- Last commit: 2026-12-09 02:17 UTC
+- Latest release: v0.22.0 (2026-12-08)
+- Contributors: 291
+- Open issues (incl. PRs): 561
 - Made by: an individual
-- Checked on GitHub: 2026-12-08 02:17 UTC
+- Checked on GitHub: 2026-12-09 02:17 UTC
 
 ## Signals and evidence
 

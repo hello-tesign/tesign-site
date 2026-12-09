@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-08T02:29:59.731Z",
+  "generated_at": "2026-12-09T02:30:02.107Z",
   "lang": "en",
   "slug": "ecc",
   "url": "https://tesign.com/en/item/ecc/",
@@ -114,14 +114,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "stars": 318586,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "stars": 319586,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-08T02:16:33.606Z",
+    "stars_checked_at": "2026-12-09T02:16:32.809Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 4,
-    "star_delta_7d": 12,
-    "star_delta_30d": 12,
+    "star_delta_24h": 2,
+    "star_delta_7d": 10,
+    "star_delta_30d": 10,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -131,13 +131,13 @@
       null,
       null,
       null,
+      null,
+      2,
+      null,
+      null,
+      2,
       4,
-      null,
-      2,
-      null,
-      null,
-      2,
-      4
+      2
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -150,16 +150,16 @@
   "activity": {
     "pushed_at": "2026-12-07T20:54:38.000Z",
     "owner_type": "User",
-    "open_issues": 297,
-    "contributors": 546,
+    "open_issues": 298,
+    "contributors": 547,
     "releases_count": 19,
     "latest_release": {
       "tag": "v2.2.3",
       "published_at": "2026-10-01T23:00:36.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-08T02:16:33.606Z",
-    "core_checked_at": "2026-12-08T02:16:33.606Z"
+    "checked_at": "2026-12-09T02:16:32.809Z",
+    "core_checked_at": "2026-12-09T02:16:32.809Z"
   },
   "signals": [],
   "images": {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-08T02:29:59.731Z",
+  "generated_at": "2026-12-09T02:30:02.107Z",
   "lang": "en",
   "slug": "vorssaint",
   "url": "https://tesign.com/en/item/vorssaint/",
@@ -108,10 +108,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "stars": 38025,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "stars": 38155,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-08T02:17:21.412Z",
+    "stars_checked_at": "2026-12-09T02:17:17.879Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -141,7 +141,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-07T21:00:00.000Z",
+    "as_of": "2026-12-08T21:00:00.000Z",
     "all_time": 169,
     "rising": {
       "24h": null,
@@ -159,7 +159,7 @@
   "activity": {
     "pushed_at": "2026-12-06T03:06:57.000Z",
     "owner_type": "User",
-    "open_issues": 2019,
+    "open_issues": 2050,
     "contributors": 291,
     "releases_count": 97,
     "latest_release": {
@@ -167,8 +167,8 @@
       "published_at": "2026-12-06T03:06:00.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-08T02:17:21.412Z",
-    "core_checked_at": "2026-12-08T02:17:21.412Z"
+    "checked_at": "2026-12-09T02:17:17.879Z",
+    "core_checked_at": "2026-12-09T02:17:17.879Z"
   },
   "signals": [],
   "images": {

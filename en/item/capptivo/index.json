@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-08T02:29:59.731Z",
+  "generated_at": "2026-12-09T02:30:02.107Z",
   "lang": "en",
   "slug": "capptivo",
   "url": "https://tesign.com/en/item/capptivo/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "stars": 1197,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "stars": 1199,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-08T02:17:50.667Z",
+    "stars_checked_at": "2026-12-09T02:17:45.482Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -158,8 +158,8 @@
       "published_at": "2026-10-13T01:23:43.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-08T02:17:50.667Z",
-    "core_checked_at": "2026-12-08T02:17:50.667Z"
+    "checked_at": "2026-12-09T02:17:45.482Z",
+    "core_checked_at": "2026-12-09T02:17:45.482Z"
   },
   "signals": [
     {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-08T02:29:59.731Z",
+  "generated_at": "2026-12-09T02:30:02.107Z",
   "lang": "en",
   "slug": "smarttube",
   "url": "https://tesign.com/en/item/smarttube/",
@@ -83,10 +83,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "stars": 37017,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "stars": 37050,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-08T02:15:10.223Z",
+    "stars_checked_at": "2026-12-09T02:15:13.795Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -116,8 +116,8 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "all_time": 180,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "all_time": 179,
     "rising": {
       "24h": null,
       "7d": null,
@@ -127,14 +127,14 @@
       {
         "category": "media",
         "label": "MEDIA",
-        "rank": 7
+        "rank": 6
       }
     ]
   },
   "activity": {
     "pushed_at": "2026-12-08T01:16:19.000Z",
     "owner_type": "User",
-    "open_issues": 854,
+    "open_issues": 861,
     "contributors": 52,
     "releases_count": 1035,
     "latest_release": {
@@ -142,8 +142,8 @@
       "published_at": "2026-12-07T16:02:47.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-08T02:15:10.223Z",
-    "core_checked_at": "2026-12-08T02:15:10.223Z"
+    "checked_at": "2026-12-09T02:15:13.795Z",
+    "core_checked_at": "2026-12-09T02:15:13.795Z"
   },
   "signals": [],
   "images": {

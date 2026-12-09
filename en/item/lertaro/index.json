@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-08T02:29:59.731Z",
+  "generated_at": "2026-12-09T02:30:02.107Z",
   "lang": "en",
   "slug": "lertaro",
   "url": "https://tesign.com/en/item/lertaro/",
@@ -106,10 +106,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "stars": 1563,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "stars": 1567,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-08T02:18:27.373Z",
+    "stars_checked_at": "2026-12-09T02:18:20.396Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -140,7 +140,7 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-07T12:59:38.000Z",
+    "pushed_at": "2026-12-08T15:09:47.000Z",
     "owner_type": "Organization",
     "open_issues": 3,
     "contributors": 7,
@@ -150,8 +150,8 @@
       "published_at": "2026-12-07T11:38:49.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-08T02:18:27.373Z",
-    "core_checked_at": "2026-12-08T02:18:27.373Z"
+    "checked_at": "2026-12-09T02:18:20.396Z",
+    "core_checked_at": "2026-12-09T02:18:20.396Z"
   },
   "signals": [
     {

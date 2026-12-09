@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-08T02:29:59.731Z",
+  "generated_at": "2026-12-09T02:30:02.107Z",
   "lang": "ko",
   "slug": "conduit",
   "url": "https://tesign.com/item/conduit/",
@@ -111,10 +111,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "stars": 447,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "stars": 449,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-08T02:18:40.911Z",
+    "stars_checked_at": "2026-12-09T02:18:34.171Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -145,18 +145,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-07T13:41:17.000Z",
+    "pushed_at": "2026-12-09T00:07:11.000Z",
     "owner_type": "User",
-    "open_issues": 36,
+    "open_issues": 4,
     "contributors": 11,
-    "releases_count": 37,
+    "releases_count": 38,
     "latest_release": {
-      "tag": "v1.5.0",
-      "published_at": "2026-12-07T13:41:17.000Z",
+      "tag": "v1.5.1",
+      "published_at": "2026-12-08T12:35:15.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-08T02:18:40.911Z",
-    "core_checked_at": "2026-12-08T02:18:40.911Z"
+    "checked_at": "2026-12-09T02:18:34.171Z",
+    "core_checked_at": "2026-12-09T02:18:34.171Z"
   },
   "signals": [
     {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-08T02:29:59.731Z",
+  "generated_at": "2026-12-09T02:30:02.107Z",
   "lang": "en",
   "slug": "bento",
   "url": "https://tesign.com/en/item/bento/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "stars": 5737,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "stars": 5744,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-08T02:18:13.592Z",
+    "stars_checked_at": "2026-12-09T02:18:06.949Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -150,7 +150,7 @@
   "activity": {
     "pushed_at": "2026-12-07T18:25:46.000Z",
     "owner_type": "User",
-    "open_issues": 16,
+    "open_issues": 17,
     "contributors": 24,
     "releases_count": 31,
     "latest_release": {
@@ -158,8 +158,8 @@
       "published_at": "2026-12-06T02:33:48.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-08T02:18:13.592Z",
-    "core_checked_at": "2026-12-08T02:18:13.592Z"
+    "checked_at": "2026-12-09T02:18:06.949Z",
+    "core_checked_at": "2026-12-09T02:18:06.949Z"
   },
   "signals": [
     {

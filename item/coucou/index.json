@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-08T02:29:59.731Z",
+  "generated_at": "2026-12-09T02:30:02.107Z",
   "lang": "ko",
   "slug": "coucou",
   "url": "https://tesign.com/item/coucou/",
@@ -86,10 +86,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-07T21:00:00.000Z",
-    "stars": 7619,
+    "as_of": "2026-12-08T21:00:00.000Z",
+    "stars": 7623,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-08T02:15:19.388Z",
+    "stars_checked_at": "2026-12-09T02:15:23.022Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -120,18 +120,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-04T18:29:53.000Z",
+    "pushed_at": "2026-12-08T12:23:50.000Z",
     "owner_type": "User",
-    "open_issues": 495,
+    "open_issues": 494,
     "contributors": 76,
-    "releases_count": 71,
+    "releases_count": 72,
     "latest_release": {
-      "tag": "v0.10.0",
-      "published_at": "2026-12-04T05:46:55.000Z",
+      "tag": "brain-v0.15.8",
+      "published_at": "2026-12-08T12:23:50.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-08T02:15:19.388Z",
-    "core_checked_at": "2026-12-08T02:15:19.388Z"
+    "checked_at": "2026-12-09T02:15:23.022Z",
+    "core_checked_at": "2026-12-09T02:15:23.022Z"
   },
   "signals": [
     {

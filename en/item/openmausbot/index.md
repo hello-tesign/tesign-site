@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/openmausbot/
 - JSON: https://tesign.com/en/item/openmausbot/index.json
 - Korean Markdown: https://tesign.com/item/openmausbot/index.md
-- Generated: 2026-12-08 02:29 UTC
+- Generated: 2026-12-09 02:30 UTC
 
 ## RANKS
 
-- All-time #222 (As of 2026-12-07 21:00 UTC)
+- All-time #219 (As of 2026-12-08 21:00 UTC)
 
 ## Numbers
 
-- 31,249 stars — checked on GitHub 2026-12-08 02:18 UTC
-- 7-day +4 observed via GH Archive (as of 2026-12-07 21:00 UTC)
+- 31,439 stars — checked on GitHub 2026-12-09 02:17 UTC
+- 7-day +2 observed via GH Archive (as of 2026-12-08 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +32,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-08 00:01 UTC
-- Latest release: v0.1.198 (2026-12-06)
-- Contributors: 387
-- Open issues (incl. PRs): 1,480
+- Last commit: 2026-12-09 01:52 UTC
+- Latest release: v0.1.199 (2026-12-08)
+- Contributors: 393
+- Open issues (incl. PRs): 1,458
 - Made by: an individual
-- Checked on GitHub: 2026-12-08 02:18 UTC
+- Checked on GitHub: 2026-12-09 02:17 UTC
 
 ## Signals and evidence
 
