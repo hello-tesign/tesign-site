@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/openworker/
 - JSON: https://tesign.com/en/item/openworker/index.json
 - Korean Markdown: https://tesign.com/item/openworker/index.md
-- Generated: 2026-12-09 02:30 UTC
+- Generated: 2026-12-10 02:29 UTC
 
 ## RANKS
 
-- PRODUCTIVITY #20 (As of 2026-12-08 21:00 UTC)
+- PRODUCTIVITY #20 (As of 2026-12-09 22:00 UTC)
 
 ## Numbers
 
-- 22,213 stars — checked on GitHub 2026-12-09 02:17 UTC
-- 7-day +8 observed via GH Archive (as of 2026-12-08 21:00 UTC)
+- 22,582 stars — checked on GitHub 2026-12-10 02:17 UTC
+- 7-day +8 observed via GH Archive (as of 2026-12-09 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +32,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-07 05:23 UTC
+- Last commit: 2026-12-10 01:13 UTC
 - Latest release: skills-v0.1.0-beta.2 (2026-11-07) · pre-release
 - Contributors: 77
-- Open issues (incl. PRs): 482
+- Open issues (incl. PRs): 487
 - Made by: an individual
-- Checked on GitHub: 2026-12-09 02:17 UTC
+- Checked on GitHub: 2026-12-10 02:17 UTC
 
 ## Signals and evidence
 

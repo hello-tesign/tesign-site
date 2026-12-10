@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-09T02:30:02.107Z",
+  "generated_at": "2026-12-10T02:29:59.534Z",
   "lang": "en",
   "slug": "hermes-agent",
   "url": "https://tesign.com/en/item/hermes-agent/",
@@ -119,14 +119,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-08T21:00:00.000Z",
-    "stars": 269389,
+    "as_of": "2026-12-09T22:00:00.000Z",
+    "stars": 269709,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-09T02:16:58.581Z",
+    "stars_checked_at": "2026-12-10T02:17:03.169Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
-    "star_delta_7d": 4,
-    "star_delta_30d": 4,
+    "star_delta_7d": null,
+    "star_delta_30d": null,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -136,7 +136,7 @@
       null,
       null,
       null,
-      4,
+      null,
       null,
       null,
       null,
@@ -152,7 +152,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-08T21:00:00.000Z",
+    "as_of": "2026-12-09T22:00:00.000Z",
     "all_time": 2,
     "rising": {
       "24h": null,
@@ -173,18 +173,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-09T02:11:05.000Z",
+    "pushed_at": "2026-12-10T02:17:00.000Z",
     "owner_type": "Organization",
-    "open_issues": 54765,
-    "contributors": 7296,
-    "releases_count": 62,
+    "open_issues": 54995,
+    "contributors": 7301,
+    "releases_count": 63,
     "latest_release": {
-      "tag": "v1.0.0",
-      "published_at": "2026-12-08T12:23:18.000Z",
-      "prerelease": false
+      "tag": "canary.20261209T065445Z-v1.0.0",
+      "published_at": "2026-12-09T08:08:10.000Z",
+      "prerelease": true
     },
-    "checked_at": "2026-12-09T02:16:58.581Z",
-    "core_checked_at": "2026-12-09T02:16:58.581Z"
+    "checked_at": "2026-12-10T02:17:03.169Z",
+    "core_checked_at": "2026-12-10T02:17:03.169Z"
   },
   "signals": [],
   "images": {

@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/blurt/
 - JSON: https://tesign.com/en/item/blurt/index.json
 - Korean Markdown: https://tesign.com/item/blurt/index.md
-- Generated: 2026-12-09 02:30 UTC
+- Generated: 2026-12-10 02:29 UTC
 
 ## Numbers
 
-- 86 stars — checked on GitHub 2026-12-09 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-08 21:00 UTC)
+- 87 stars — checked on GitHub 2026-12-10 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
 - 1 Show HN points — observed 2026-10-21 21:59 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-08 03:59 UTC
-- Latest release: v0.1.77 (2026-12-08)
-- Contributors: 20
-- Open issues (incl. PRs): 2
+- Last commit: 2026-12-09 19:52 UTC
+- Latest release: v0.1.78 (2026-12-09)
+- Contributors: 21
+- Open issues (incl. PRs): 0
 - Made by: an organization
-- Checked on GitHub: 2026-12-09 02:16 UTC
+- Checked on GitHub: 2026-12-10 02:16 UTC
 
 ## Signals and evidence
 

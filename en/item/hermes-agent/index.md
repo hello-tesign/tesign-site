@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/hermes-agent/
 - JSON: https://tesign.com/en/item/hermes-agent/index.json
 - Korean Markdown: https://tesign.com/item/hermes-agent/index.md
-- Generated: 2026-12-09 02:30 UTC
+- Generated: 2026-12-10 02:29 UTC
 
 ## RANKS
 
-- All-time #2 · AI #2 · PRODUCTIVITY #1 (As of 2026-12-08 21:00 UTC)
+- All-time #2 · AI #2 · PRODUCTIVITY #1 (As of 2026-12-09 22:00 UTC)
 
 ## Numbers
 
-- 269,389 stars — checked on GitHub 2026-12-09 02:16 UTC
-- 7-day +4 observed via GH Archive (as of 2026-12-08 21:00 UTC)
+- 269,709 stars — checked on GitHub 2026-12-10 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -30,12 +30,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-09 02:11 UTC
-- Latest release: v1.0.0 (2026-12-08)
-- Contributors: 7,296
-- Open issues (incl. PRs): 54,765
+- Last commit: 2026-12-10 02:17 UTC
+- Latest release: canary.20261209T065445Z-v1.0.0 (2026-12-09) · pre-release
+- Contributors: 7,301
+- Open issues (incl. PRs): 54,995
 - Made by: an organization
-- Checked on GitHub: 2026-12-09 02:16 UTC
+- Checked on GitHub: 2026-12-10 02:17 UTC
 
 ## TESIGN TAKE
 

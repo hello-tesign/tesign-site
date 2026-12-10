@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/promptfoo/
 - JSON: https://tesign.com/en/item/promptfoo/index.json
 - Korean Markdown: https://tesign.com/item/promptfoo/index.md
-- Generated: 2026-12-09 02:30 UTC
+- Generated: 2026-12-10 02:29 UTC
 
 ## Numbers
 
-- 28,161 stars — checked on GitHub 2026-12-09 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-08 21:00 UTC)
+- 28,198 stars — checked on GitHub 2026-12-10 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-09 01:59 UTC
+- Last commit: 2026-12-10 02:04 UTC
 - Latest release: 0.127.0 (2026-12-02)
-- Contributors: 410
-- Open issues (incl. PRs): 1,295
+- Contributors: 415
+- Open issues (incl. PRs): 1,289
 - Made by: an organization
-- Checked on GitHub: 2026-12-09 02:16 UTC
+- Checked on GitHub: 2026-12-10 02:16 UTC
 
 ## TESIGN TAKE
 

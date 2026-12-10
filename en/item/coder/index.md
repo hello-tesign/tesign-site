@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/coder/
 - JSON: https://tesign.com/en/item/coder/index.json
 - Korean Markdown: https://tesign.com/item/coder/index.md
-- Generated: 2026-12-09 02:30 UTC
+- Generated: 2026-12-10 02:29 UTC
 
 ## RANKS
 
-- INFRA #13 (As of 2026-12-08 21:00 UTC)
+- INFRA #13 (As of 2026-12-09 22:00 UTC)
 
 ## Numbers
 
-- 17,603 stars — checked on GitHub 2026-12-09 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-08 21:00 UTC)
+- 17,611 stars — checked on GitHub 2026-12-10 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +32,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-09 01:59 UTC
+- Last commit: 2026-12-10 02:15 UTC
 - Latest release: v2.40.1 (2026-12-08)
-- Contributors: 303
-- Open issues (incl. PRs): 750
+- Contributors: 304
+- Open issues (incl. PRs): 739
 - Made by: an organization
-- Checked on GitHub: 2026-12-09 02:16 UTC
+- Checked on GitHub: 2026-12-10 02:16 UTC
 
 ## TESIGN TAKE
 

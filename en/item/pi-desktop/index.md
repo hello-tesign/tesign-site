@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/pi-desktop/
 - JSON: https://tesign.com/en/item/pi-desktop/index.json
 - Korean Markdown: https://tesign.com/item/pi-desktop/index.md
-- Generated: 2026-12-09 02:30 UTC
+- Generated: 2026-12-10 02:29 UTC
 
 ## Numbers
 
-- 8,493 stars — checked on GitHub 2026-12-09 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-08 21:00 UTC)
+- 8,508 stars — checked on GitHub 2026-12-10 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-08 16:39 UTC
-- Latest release: v0.25.0-beta.2 (2026-12-04) · pre-release
-- Contributors: 155
-- Open issues (incl. PRs): 287
+- Last commit: 2026-12-10 02:13 UTC
+- Latest release: v0.25.0-beta.3 (2026-12-09) · pre-release
+- Contributors: 156
+- Open issues (incl. PRs): 292
 - Made by: an individual
-- Checked on GitHub: 2026-12-09 02:17 UTC
+- Checked on GitHub: 2026-12-10 02:17 UTC
 
 ## TESIGN TAKE
 

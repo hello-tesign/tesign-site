@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-09T02:30:02.107Z",
+  "generated_at": "2026-12-10T02:29:59.534Z",
   "lang": "ko",
   "slug": "terminal-browser",
   "url": "https://tesign.com/item/terminal-browser/",
@@ -121,10 +121,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-08T21:00:00.000Z",
-    "stars": 5307,
+    "as_of": "2026-12-09T22:00:00.000Z",
+    "stars": 5328,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-09T02:17:53.894Z",
+    "stars_checked_at": "2026-12-10T02:18:02.494Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -155,18 +155,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-09T02:03:31.000Z",
+    "pushed_at": "2026-12-10T01:26:43.000Z",
     "owner_type": "Organization",
-    "open_issues": 172,
+    "open_issues": 178,
     "contributors": 10,
-    "releases_count": 129,
+    "releases_count": 131,
     "latest_release": {
-      "tag": "electron-v44.12.2",
-      "published_at": "2026-12-09T02:03:31.000Z",
+      "tag": "pixel-v0.4.3",
+      "published_at": "2026-12-10T01:32:32.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-09T02:17:53.894Z",
-    "core_checked_at": "2026-12-09T02:17:53.894Z"
+    "checked_at": "2026-12-10T02:18:02.494Z",
+    "core_checked_at": "2026-12-10T02:18:02.494Z"
   },
   "signals": [
     {

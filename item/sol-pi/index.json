@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-09T02:30:02.107Z",
+  "generated_at": "2026-12-10T02:29:59.534Z",
   "lang": "ko",
   "slug": "sol-pi",
   "url": "https://tesign.com/item/sol-pi/",
@@ -101,10 +101,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-08T21:00:00.000Z",
-    "stars": 3723,
+    "as_of": "2026-12-09T22:00:00.000Z",
+    "stars": 3726,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-09T02:17:15.780Z",
+    "stars_checked_at": "2026-12-10T02:17:22.780Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -135,14 +135,14 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-09T01:20:27.000Z",
+    "pushed_at": "2026-12-10T01:29:32.000Z",
     "owner_type": "Organization",
     "open_issues": 97,
     "contributors": 9,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-09T02:17:15.780Z",
-    "core_checked_at": "2026-12-09T02:17:15.780Z"
+    "checked_at": "2026-12-10T02:17:22.780Z",
+    "core_checked_at": "2026-12-10T02:17:22.780Z"
   },
   "signals": [],
   "images": {

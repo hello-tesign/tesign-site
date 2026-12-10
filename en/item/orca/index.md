@@ -5,13 +5,13 @@
 - Page: https://tesign.com/en/item/orca/
 - JSON: https://tesign.com/en/item/orca/index.json
 - Korean Markdown: https://tesign.com/item/orca/index.md
-- Generated: 2026-12-09 02:30 UTC
+- Generated: 2026-12-10 02:29 UTC
 
 ## Numbers
 
-- 166,706 stars — checked on GitHub 2026-12-09 02:16 UTC
-- 7-day +111 observed via GH Archive (as of 2026-12-08 21:00 UTC)
-- 24h +26 ★ · 30d +111 ★ (as of 2026-12-08 21:00 UTC)
+- 169,678 stars — checked on GitHub 2026-12-10 02:16 UTC
+- 7-day +98 observed via GH Archive (as of 2026-12-09 22:00 UTC)
+- 24h +4 ★ · 30d +98 ★ (as of 2026-12-09 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-09 02:15 UTC
-- Latest release: v1.4.299 (2026-12-08)
-- Contributors: 1,004
-- Open issues (incl. PRs): 12,235
+- Last commit: 2026-12-10 02:16 UTC
+- Latest release: v1.4.302 (2026-12-09)
+- Contributors: 1,028
+- Open issues (incl. PRs): 12,537
 - Made by: an organization
-- Checked on GitHub: 2026-12-09 02:16 UTC
+- Checked on GitHub: 2026-12-10 02:16 UTC
 
 ## TESIGN TAKE
 

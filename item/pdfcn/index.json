@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-09T02:30:02.107Z",
+  "generated_at": "2026-12-10T02:29:59.534Z",
   "lang": "ko",
   "slug": "pdfcn",
   "url": "https://tesign.com/item/pdfcn/",
@@ -87,10 +87,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-08T21:00:00.000Z",
-    "stars": 3250,
+    "as_of": "2026-12-09T22:00:00.000Z",
+    "stars": 3251,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-09T02:17:18.929Z",
+    "stars_checked_at": "2026-12-10T02:17:26.085Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -127,8 +127,8 @@
     "contributors": 12,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-09T02:17:18.929Z",
-    "core_checked_at": "2026-12-09T02:17:18.929Z"
+    "checked_at": "2026-12-10T02:17:26.085Z",
+    "core_checked_at": "2026-12-10T02:17:26.085Z"
   },
   "signals": [],
   "images": {

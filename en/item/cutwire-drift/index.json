@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-09T02:30:02.107Z",
+  "generated_at": "2026-12-10T02:29:59.534Z",
   "lang": "en",
   "slug": "cutwire-drift",
   "url": "https://tesign.com/en/item/cutwire-drift/",
@@ -111,10 +111,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-08T21:00:00.000Z",
-    "stars": 2588,
+    "as_of": "2026-12-09T22:00:00.000Z",
+    "stars": 2591,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-09T02:18:11.519Z",
+    "stars_checked_at": "2026-12-10T02:18:20.748Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -145,9 +145,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-08T17:08:08.000Z",
+    "pushed_at": "2026-12-09T18:32:34.000Z",
     "owner_type": "Organization",
-    "open_issues": 69,
+    "open_issues": 71,
     "contributors": 45,
     "releases_count": 18,
     "latest_release": {
@@ -155,8 +155,8 @@
       "published_at": "2026-11-24T04:04:05.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-09T02:18:11.519Z",
-    "core_checked_at": "2026-12-09T02:18:11.519Z"
+    "checked_at": "2026-12-10T02:18:20.748Z",
+    "core_checked_at": "2026-12-10T02:18:20.748Z"
   },
   "signals": [
     {

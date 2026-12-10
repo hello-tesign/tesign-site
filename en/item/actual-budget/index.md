@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/actual-budget/
 - JSON: https://tesign.com/en/item/actual-budget/index.json
 - Korean Markdown: https://tesign.com/item/actual-budget/index.md
-- Generated: 2026-12-09 02:30 UTC
+- Generated: 2026-12-10 02:29 UTC
 
 ## RANKS
 
-- All-time #225 · PRODUCTIVITY #17 · FINANCE #3 (As of 2026-12-08 21:00 UTC)
+- All-time #222 · PRODUCTIVITY #17 · FINANCE #3 (As of 2026-12-09 22:00 UTC)
 
 ## Numbers
 
-- 30,775 stars — checked on GitHub 2026-12-09 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-08 21:00 UTC)
+- 30,789 stars — checked on GitHub 2026-12-10 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +32,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-08 22:14 UTC
+- Last commit: 2026-12-09 22:06 UTC
 - Latest release: v26.12.0 (2026-12-01)
 - Contributors: 832
-- Open issues (incl. PRs): 162
+- Open issues (incl. PRs): 167
 - Made by: an organization
-- Checked on GitHub: 2026-12-09 02:16 UTC
+- Checked on GitHub: 2026-12-10 02:16 UTC
 
 ## TESIGN TAKE
 

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-09T02:30:02.107Z",
+  "generated_at": "2026-12-10T02:29:59.534Z",
   "lang": "en",
   "slug": "openworker",
   "url": "https://tesign.com/en/item/openworker/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-08T21:00:00.000Z",
-    "stars": 22213,
+    "as_of": "2026-12-09T22:00:00.000Z",
+    "stars": 22582,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-09T02:17:38.748Z",
+    "stars_checked_at": "2026-12-10T02:17:46.952Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": 8,
@@ -132,11 +132,11 @@
       null,
       null,
       null,
+      2,
+      2,
+      2,
+      2,
       null,
-      2,
-      2,
-      2,
-      2,
       null
     ],
     "hf_likes": null,
@@ -147,7 +147,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-08T21:00:00.000Z",
+    "as_of": "2026-12-09T22:00:00.000Z",
     "all_time": null,
     "rising": {
       "24h": null,
@@ -163,9 +163,9 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-07T05:23:34.000Z",
+    "pushed_at": "2026-12-10T01:13:08.000Z",
     "owner_type": "User",
-    "open_issues": 482,
+    "open_issues": 487,
     "contributors": 77,
     "releases_count": 9,
     "latest_release": {
@@ -173,8 +173,8 @@
       "published_at": "2026-11-07T01:58:14.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-09T02:17:38.748Z",
-    "core_checked_at": "2026-12-09T02:17:38.748Z"
+    "checked_at": "2026-12-10T02:17:46.952Z",
+    "core_checked_at": "2026-12-10T02:17:46.952Z"
   },
   "signals": [
     {

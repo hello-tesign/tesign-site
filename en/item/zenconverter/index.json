@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-09T02:30:02.107Z",
+  "generated_at": "2026-12-10T02:29:59.534Z",
   "lang": "en",
   "slug": "zenconverter",
   "url": "https://tesign.com/en/item/zenconverter/",
@@ -105,10 +105,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-08T21:00:00.000Z",
-    "stars": 2092,
+    "as_of": "2026-12-09T22:00:00.000Z",
+    "stars": 2095,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-09T02:18:02.731Z",
+    "stars_checked_at": "2026-12-10T02:18:11.969Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -141,7 +141,7 @@
   "activity": {
     "pushed_at": "2026-11-24T01:23:05.000Z",
     "owner_type": "User",
-    "open_issues": 3,
+    "open_issues": 5,
     "contributors": 4,
     "releases_count": 18,
     "latest_release": {
@@ -149,8 +149,8 @@
       "published_at": "2026-11-21T13:02:34.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-09T02:18:02.731Z",
-    "core_checked_at": "2026-12-09T02:18:02.731Z"
+    "checked_at": "2026-12-10T02:18:11.969Z",
+    "core_checked_at": "2026-12-10T02:18:11.969Z"
   },
   "signals": [
     {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-09T02:30:02.107Z",
+  "generated_at": "2026-12-10T02:29:59.534Z",
   "lang": "ko",
   "slug": "gitdiagram",
   "url": "https://tesign.com/item/gitdiagram/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-08T21:00:00.000Z",
-    "stars": 19355,
+    "as_of": "2026-12-09T22:00:00.000Z",
+    "stars": 19584,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-09T02:16:25.016Z",
+    "stars_checked_at": "2026-12-10T02:16:28.768Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -118,14 +118,14 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-08T22:53:29.000Z",
+    "pushed_at": "2026-12-09T02:57:59.000Z",
     "owner_type": "User",
-    "open_issues": 55,
+    "open_issues": 56,
     "contributors": 5,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-09T02:16:25.016Z",
-    "core_checked_at": "2026-12-09T02:16:25.016Z"
+    "checked_at": "2026-12-10T02:16:28.768Z",
+    "core_checked_at": "2026-12-10T02:16:28.768Z"
   },
   "signals": [],
   "images": {

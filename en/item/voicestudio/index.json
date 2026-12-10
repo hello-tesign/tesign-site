@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-09T02:30:02.107Z",
+  "generated_at": "2026-12-10T02:29:59.534Z",
   "lang": "en",
   "slug": "voicestudio",
   "url": "https://tesign.com/en/item/voicestudio/",
@@ -118,10 +118,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-08T21:00:00.000Z",
-    "stars": 124720,
+    "as_of": "2026-12-09T22:00:00.000Z",
+    "stars": 125233,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-09T02:15:03.848Z",
+    "stars_checked_at": "2026-12-10T02:15:01.486Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": 8,
@@ -135,10 +135,10 @@
       null,
       null,
       null,
-      null,
       4,
       2,
       2,
+      null,
       null,
       null,
       null
@@ -151,7 +151,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-08T21:00:00.000Z",
+    "as_of": "2026-12-09T22:00:00.000Z",
     "all_time": 19,
     "rising": {
       "24h": null,
@@ -172,18 +172,18 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-09T01:31:22.000Z",
+    "pushed_at": "2026-12-10T01:23:14.000Z",
     "owner_type": "User",
-    "open_issues": 46,
-    "contributors": 179,
-    "releases_count": 67,
+    "open_issues": 45,
+    "contributors": 181,
+    "releases_count": 69,
     "latest_release": {
       "tag": "v0.6.0",
       "published_at": "2026-12-08T22:40:59.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-09T02:15:03.848Z",
-    "core_checked_at": "2026-12-09T02:15:03.848Z"
+    "checked_at": "2026-12-10T02:15:01.486Z",
+    "core_checked_at": "2026-12-10T02:15:01.486Z"
   },
   "signals": [],
   "images": {

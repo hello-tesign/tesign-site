@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/opendisplay/
 - JSON: https://tesign.com/en/item/opendisplay/index.json
 - Korean Markdown: https://tesign.com/item/opendisplay/index.md
-- Generated: 2026-12-09 02:30 UTC
+- Generated: 2026-12-10 02:29 UTC
 
 ## RANKS
 
-- HARDWARE #3 (As of 2026-12-08 21:00 UTC)
+- HARDWARE #3 (As of 2026-12-09 22:00 UTC)
 
 ## Numbers
 
-- 6,816 stars — checked on GitHub 2026-12-09 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-08 21:00 UTC)
+- 6,830 stars — checked on GitHub 2026-12-10 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +32,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-07 10:12 UTC
-- Latest release: v1.31.1 (2026-12-05)
-- Contributors: 16
-- Open issues (incl. PRs): 244
+- Last commit: 2026-12-09 11:27 UTC
+- Latest release: v1.32.0 (2026-12-09)
+- Contributors: 17
+- Open issues (incl. PRs): 242
 - Made by: an individual
-- Checked on GitHub: 2026-12-09 02:16 UTC
+- Checked on GitHub: 2026-12-10 02:16 UTC
 
 ## TESIGN TAKE
 
