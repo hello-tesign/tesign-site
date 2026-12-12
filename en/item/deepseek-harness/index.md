@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/deepseek-harness/
 - JSON: https://tesign.com/en/item/deepseek-harness/index.json
 - Korean Markdown: https://tesign.com/item/deepseek-harness/index.md
-- Generated: 2026-12-10 02:29 UTC
+- Generated: 2026-12-12 02:30 UTC
 
 ## RANKS
 
-- All-time #1 · AI #1 · DEV TOOLS #1 (As of 2026-12-09 22:00 UTC)
+- All-time #1 · AI #1 · DEV TOOLS #1 (As of 2026-12-11 22:00 UTC)
 
 ## Numbers
 
-- 292,758 stars — checked on GitHub 2026-12-10 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
+- 293,601 stars — checked on GitHub 2026-12-12 02:17 UTC
+- 7-day +2 observed via GH Archive (as of 2026-12-11 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -32,12 +32,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-05 14:05 UTC
-- Latest release: dsh-v0.2.3-alpha.4 (2026-12-05) · pre-release
-- Contributors: 74
+- Last commit: 2026-12-11 13:38 UTC
+- Latest release: dsh-v0.3.0-alpha.1 (2026-12-11) · pre-release
+- Contributors: 77
 - Open issues (incl. PRs): 0
 - Made by: an organization
-- Checked on GitHub: 2026-12-10 02:17 UTC
+- Checked on GitHub: 2026-12-12 02:17 UTC
 
 ## TESIGN TAKE
 

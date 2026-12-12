@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/proton-cli/
 - JSON: https://tesign.com/en/item/proton-cli/index.json
 - Korean Markdown: https://tesign.com/item/proton-cli/index.md
-- Generated: 2026-12-10 02:29 UTC
+- Generated: 2026-12-12 02:30 UTC
 
 ## Numbers
 
-- 136 stars — checked on GitHub 2026-12-10 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
+- 138 stars — checked on GitHub 2026-12-12 02:17 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-11 22:00 UTC)
 - 3 Show HN points — observed 2026-09-20 04:28 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-07 14:25 UTC
+- Last commit: 2026-12-10 12:13 UTC
 - Latest release: v5.8.0 (2026-12-05)
 - Contributors: 1
 - Open issues (incl. PRs): 0
 - Made by: an individual
-- Checked on GitHub: 2026-12-10 02:17 UTC
+- Checked on GitHub: 2026-12-12 02:17 UTC
 
 ## Signals and evidence
 

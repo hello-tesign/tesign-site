@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "en",
   "slug": "kage",
   "url": "https://tesign.com/en/item/kage/",
@@ -121,10 +121,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
+    "as_of": "2026-12-11T22:00:00.000Z",
     "stars": 3575,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:17:36.938Z",
+    "stars_checked_at": "2026-12-12T02:17:23.059Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -165,8 +165,8 @@
       "published_at": "2026-08-10T07:20:08.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:17:36.938Z",
-    "core_checked_at": "2026-12-10T02:17:36.938Z"
+    "checked_at": "2026-12-12T02:17:23.059Z",
+    "core_checked_at": "2026-12-12T02:17:23.059Z"
   },
   "signals": [
     {

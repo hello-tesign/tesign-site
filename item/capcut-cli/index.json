@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "capcut-cli",
   "url": "https://tesign.com/item/capcut-cli/",
@@ -87,10 +87,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 1336,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 1348,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:15:40.349Z",
+    "stars_checked_at": "2026-12-12T02:15:36.041Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -131,8 +131,8 @@
       "published_at": "2026-12-07T16:16:16.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:15:40.349Z",
-    "core_checked_at": "2026-12-10T02:15:40.349Z"
+    "checked_at": "2026-12-12T02:15:36.041Z",
+    "core_checked_at": "2026-12-12T02:15:36.041Z"
   },
   "signals": [],
   "images": {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "en",
   "slug": "omnigent",
   "url": "https://tesign.com/en/item/omnigent/",
@@ -115,10 +115,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 11735,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 11758,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:17:32.725Z",
+    "stars_checked_at": "2026-12-12T02:17:18.993Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -149,18 +149,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-10T02:14:13.000Z",
+    "pushed_at": "2026-12-12T02:14:52.000Z",
     "owner_type": "Organization",
-    "open_issues": 2842,
-    "contributors": 341,
+    "open_issues": 2760,
+    "contributors": 346,
     "releases_count": 28,
     "latest_release": {
       "tag": "v0.25.0",
       "published_at": "2026-12-09T23:54:41.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:17:32.725Z",
-    "core_checked_at": "2026-12-10T02:17:32.725Z"
+    "checked_at": "2026-12-12T02:17:18.993Z",
+    "core_checked_at": "2026-12-12T02:17:18.993Z"
   },
   "signals": [
     {

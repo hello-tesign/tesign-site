@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/sparkyfitness/
 - JSON: https://tesign.com/en/item/sparkyfitness/index.json
 - Korean Markdown: https://tesign.com/item/sparkyfitness/index.md
-- Generated: 2026-12-10 02:29 UTC
+- Generated: 2026-12-12 02:30 UTC
 
 ## RANKS
 
-- DATA #18 (As of 2026-12-09 22:00 UTC)
+- DATA #18 (As of 2026-12-11 22:00 UTC)
 
 ## Numbers
 
-- 7,035 stars — checked on GitHub 2026-12-10 02:18 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
+- 7,087 stars — checked on GitHub 2026-12-12 02:18 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-11 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -31,12 +31,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-10 01:46 UTC
+- Last commit: 2026-12-12 00:46 UTC
 - Latest release: v1.13.2 (2026-11-30)
-- Contributors: 206
-- Open issues (incl. PRs): 189
+- Contributors: 207
+- Open issues (incl. PRs): 167
 - Made by: an individual
-- Checked on GitHub: 2026-12-10 02:18 UTC
+- Checked on GitHub: 2026-12-12 02:18 UTC
 
 ## TESIGN TAKE
 

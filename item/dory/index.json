@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "dory",
   "url": "https://tesign.com/item/dory/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
+    "as_of": "2026-12-11T22:00:00.000Z",
     "stars": 1641,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:17:44.489Z",
+    "stars_checked_at": "2026-12-12T02:17:30.496Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -158,8 +158,8 @@
       "published_at": "2026-08-13T14:20:03.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:17:44.489Z",
-    "core_checked_at": "2026-12-10T02:17:44.489Z"
+    "checked_at": "2026-12-12T02:17:30.496Z",
+    "core_checked_at": "2026-12-12T02:17:30.496Z"
   },
   "signals": [
     {

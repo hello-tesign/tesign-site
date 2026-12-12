@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "enzo",
   "url": "https://tesign.com/item/enzo/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
+    "as_of": "2026-12-11T22:00:00.000Z",
     "stars": 126,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:15:41.835Z",
+    "stars_checked_at": "2026-12-12T02:15:37.034Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -118,7 +118,7 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-09T14:05:43.000Z",
+    "pushed_at": "2026-12-11T11:20:42.000Z",
     "owner_type": "User",
     "open_issues": 5,
     "contributors": 5,
@@ -128,8 +128,8 @@
       "published_at": "2026-11-19T20:20:14.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:15:41.835Z",
-    "core_checked_at": "2026-12-10T02:15:41.835Z"
+    "checked_at": "2026-12-12T02:15:37.034Z",
+    "core_checked_at": "2026-12-12T02:15:37.034Z"
   },
   "signals": [
     {

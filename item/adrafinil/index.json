@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "adrafinil",
   "url": "https://tesign.com/item/adrafinil/",
@@ -111,10 +111,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 537,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 538,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:17:42.367Z",
+    "stars_checked_at": "2026-12-12T02:17:28.395Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -147,7 +147,7 @@
   "activity": {
     "pushed_at": "2026-12-01T18:53:06.000Z",
     "owner_type": "User",
-    "open_issues": 0,
+    "open_issues": 1,
     "contributors": 12,
     "releases_count": 27,
     "latest_release": {
@@ -155,8 +155,8 @@
       "published_at": "2026-12-01T18:53:07.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:17:42.367Z",
-    "core_checked_at": "2026-12-10T02:17:42.367Z"
+    "checked_at": "2026-12-12T02:17:28.395Z",
+    "core_checked_at": "2026-12-12T02:17:28.395Z"
   },
   "signals": [
     {

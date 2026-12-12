@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "worktrunk",
   "url": "https://tesign.com/item/worktrunk/",
@@ -113,10 +113,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 12992,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 13019,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:17:00.632Z",
+    "stars_checked_at": "2026-12-12T02:16:51.097Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -147,18 +147,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-09T09:04:45.000Z",
+    "pushed_at": "2026-12-12T01:23:44.000Z",
     "owner_type": "User",
-    "open_issues": 33,
-    "contributors": 95,
+    "open_issues": 32,
+    "contributors": 96,
     "releases_count": 156,
     "latest_release": {
       "tag": "v0.84.0",
       "published_at": "2026-12-08T02:57:03.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:17:00.632Z",
-    "core_checked_at": "2026-12-10T02:17:00.632Z"
+    "checked_at": "2026-12-12T02:16:51.097Z",
+    "core_checked_at": "2026-12-12T02:16:51.097Z"
   },
   "signals": [],
   "images": {

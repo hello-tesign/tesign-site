@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/open-code-review/
 - JSON: https://tesign.com/en/item/open-code-review/index.json
 - Korean Markdown: https://tesign.com/item/open-code-review/index.md
-- Generated: 2026-12-10 02:29 UTC
+- Generated: 2026-12-12 02:30 UTC
 
 ## RANKS
 
-- All-time #109 · SECURITY #1 (As of 2026-12-09 22:00 UTC)
+- All-time #96 · SECURITY #1 (As of 2026-12-11 22:00 UTC)
 
 ## Numbers
 
-- 59,100 stars — checked on GitHub 2026-12-10 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
+- 59,259 stars — checked on GitHub 2026-12-12 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-11 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -31,12 +31,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-09 12:06 UTC
-- Latest release: v1.14.10 (2026-12-09)
-- Contributors: 242
-- Open issues (incl. PRs): 322
+- Last commit: 2026-12-11 14:48 UTC
+- Latest release: v1.14.11 (2026-12-10)
+- Contributors: 244
+- Open issues (incl. PRs): 320
 - Made by: an organization
-- Checked on GitHub: 2026-12-10 02:16 UTC
+- Checked on GitHub: 2026-12-12 02:16 UTC
 
 ## TESIGN TAKE
 

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "en",
   "slug": "ecc",
   "url": "https://tesign.com/en/item/ecc/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 320295,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 321383,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:16:36.777Z",
+    "stars_checked_at": "2026-12-12T02:16:28.571Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": 10,
@@ -131,11 +131,11 @@
       null,
       null,
       null,
-      2,
-      null,
       null,
       2,
       4,
+      2,
+      null,
       2,
       null
     ],
@@ -148,9 +148,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-07T20:54:38.000Z",
+    "pushed_at": "2026-12-10T04:25:46.000Z",
     "owner_type": "User",
-    "open_issues": 304,
+    "open_issues": 309,
     "contributors": 547,
     "releases_count": 19,
     "latest_release": {
@@ -158,8 +158,8 @@
       "published_at": "2026-10-01T23:00:36.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:16:36.777Z",
-    "core_checked_at": "2026-12-10T02:16:36.777Z"
+    "checked_at": "2026-12-12T02:16:28.571Z",
+    "core_checked_at": "2026-12-12T02:16:28.571Z"
   },
   "signals": [],
   "images": {

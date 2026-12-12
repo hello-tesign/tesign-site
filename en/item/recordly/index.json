@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "en",
   "slug": "recordly",
   "url": "https://tesign.com/en/item/recordly/",
@@ -110,10 +110,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 38270,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 38341,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:16:49.400Z",
+    "stars_checked_at": "2026-12-12T02:16:40.626Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": 2,
@@ -128,9 +128,9 @@
       null,
       null,
       null,
-      null,
-      null,
       2,
+      null,
+      null,
       null,
       null,
       null
@@ -143,8 +143,8 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "all_time": 168,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "all_time": 160,
     "rising": {
       "24h": null,
       "7d": null,
@@ -164,9 +164,9 @@
     ]
   },
   "activity": {
-    "pushed_at": "2026-12-09T09:11:13.000Z",
+    "pushed_at": "2026-12-11T08:19:12.000Z",
     "owner_type": "Organization",
-    "open_issues": 288,
+    "open_issues": 300,
     "contributors": 119,
     "releases_count": 51,
     "latest_release": {
@@ -174,8 +174,8 @@
       "published_at": "2026-12-01T06:33:49.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-10T02:16:49.400Z",
-    "core_checked_at": "2026-12-10T02:16:49.400Z"
+    "checked_at": "2026-12-12T02:16:40.626Z",
+    "core_checked_at": "2026-12-12T02:16:40.626Z"
   },
   "signals": [],
   "images": {

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "bongocat",
   "url": "https://tesign.com/item/bongocat/",
@@ -106,10 +106,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 4280,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 4290,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:17:08.630Z",
+    "stars_checked_at": "2026-12-12T02:16:58.526Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -150,8 +150,8 @@
       "published_at": "2026-09-26T12:41:28.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:17:08.630Z",
-    "core_checked_at": "2026-12-10T02:17:08.630Z"
+    "checked_at": "2026-12-12T02:16:58.526Z",
+    "core_checked_at": "2026-12-12T02:16:58.526Z"
   },
   "signals": [],
   "images": {

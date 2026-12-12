@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "en",
   "slug": "promptfoo",
   "url": "https://tesign.com/en/item/promptfoo/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 28198,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 28273,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:16:12.599Z",
+    "stars_checked_at": "2026-12-12T02:16:04.565Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -117,20 +117,29 @@
     "store": null,
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
-  "ranks": null,
+  "ranks": {
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "all_time": 237,
+    "rising": {
+      "24h": null,
+      "7d": null,
+      "30d": null
+    },
+    "categories": []
+  },
   "activity": {
-    "pushed_at": "2026-12-10T02:04:41.000Z",
+    "pushed_at": "2026-12-12T02:14:46.000Z",
     "owner_type": "Organization",
-    "open_issues": 1289,
-    "contributors": 415,
+    "open_issues": 1096,
+    "contributors": 467,
     "releases_count": 435,
     "latest_release": {
       "tag": "0.127.0",
       "published_at": "2026-12-02T22:46:07.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:16:12.599Z",
-    "core_checked_at": "2026-12-10T02:16:12.599Z"
+    "checked_at": "2026-12-12T02:16:04.565Z",
+    "core_checked_at": "2026-12-12T02:16:04.565Z"
   },
   "signals": [],
   "images": {

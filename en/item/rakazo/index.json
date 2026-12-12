@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "en",
   "slug": "rakazo",
   "url": "https://tesign.com/en/item/rakazo/",
@@ -111,10 +111,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 11517,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 11683,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:18:01.348Z",
+    "stars_checked_at": "2026-12-12T02:17:46.411Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -145,18 +145,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-10T01:55:22.000Z",
+    "pushed_at": "2026-12-11T23:59:28.000Z",
     "owner_type": "User",
-    "open_issues": 567,
-    "contributors": 292,
-    "releases_count": 36,
+    "open_issues": 584,
+    "contributors": 297,
+    "releases_count": 39,
     "latest_release": {
-      "tag": "v0.23.0",
-      "published_at": "2026-12-09T05:55:04.000Z",
+      "tag": "v0.26.0",
+      "published_at": "2026-12-11T08:57:27.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:18:01.348Z",
-    "core_checked_at": "2026-12-10T02:18:01.348Z"
+    "checked_at": "2026-12-12T02:17:46.411Z",
+    "core_checked_at": "2026-12-12T02:17:46.411Z"
   },
   "signals": [
     {

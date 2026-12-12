@@ -5,16 +5,16 @@
 - Page: https://tesign.com/en/item/ruffle/
 - JSON: https://tesign.com/en/item/ruffle/index.json
 - Korean Markdown: https://tesign.com/item/ruffle/index.md
-- Generated: 2026-12-10 02:29 UTC
+- Generated: 2026-12-12 02:30 UTC
 
 ## RANKS
 
-- MEDIA #10 · GAMES #2 (As of 2026-12-09 22:00 UTC)
+- MEDIA #10 · GAMES #2 (As of 2026-12-11 22:00 UTC)
 
 ## Numbers
 
-- 19,069 stars — checked on GitHub 2026-12-10 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
+- 19,076 stars — checked on GitHub 2026-12-12 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-11 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -31,12 +31,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-10 00:11 UTC
-- Latest release: nightly-2026-12-10 (2026-12-10) · pre-release
+- Last commit: 2026-12-12 00:11 UTC
+- Latest release: nightly-2026-12-12 (2026-12-12) · pre-release
 - Contributors: 248
-- Open issues (incl. PRs): 5,857
+- Open issues (incl. PRs): 5,841
 - Made by: an organization
-- Checked on GitHub: 2026-12-10 02:16 UTC
+- Checked on GitHub: 2026-12-12 02:15 UTC
 
 ## TESIGN TAKE
 

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "agentmeasure",
   "url": "https://tesign.com/item/agentmeasure/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 295,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 309,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:15:54.284Z",
+    "stars_checked_at": "2026-12-12T02:15:48.538Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -119,18 +119,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-10T00:23:29.000Z",
+    "pushed_at": "2026-12-11T23:35:26.000Z",
     "owner_type": "User",
     "open_issues": 11,
     "contributors": 23,
-    "releases_count": 52,
+    "releases_count": 54,
     "latest_release": {
-      "tag": "v1.9.0",
-      "published_at": "2026-12-10T00:24:45.000Z",
+      "tag": "v1.10.0",
+      "published_at": "2026-12-11T05:48:23.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:15:54.284Z",
-    "core_checked_at": "2026-12-10T02:15:54.284Z"
+    "checked_at": "2026-12-12T02:15:48.538Z",
+    "core_checked_at": "2026-12-12T02:15:48.538Z"
   },
   "signals": [
     {

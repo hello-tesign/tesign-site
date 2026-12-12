@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "en",
   "slug": "humanizer",
   "url": "https://tesign.com/en/item/humanizer/",
@@ -109,12 +109,12 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 78851,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 79607,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:17:05.367Z",
+    "stars_checked_at": "2026-12-12T02:16:55.393Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 4,
+    "star_delta_24h": null,
     "star_delta_7d": 4,
     "star_delta_30d": 4,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
@@ -130,9 +130,9 @@
       null,
       null,
       null,
+      4,
       null,
-      null,
-      4
+      null
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -142,8 +142,8 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "all_time": 59,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "all_time": 53,
     "rising": {
       "24h": null,
       "7d": null,
@@ -160,7 +160,7 @@
   "activity": {
     "pushed_at": "2026-11-19T18:53:14.000Z",
     "owner_type": "User",
-    "open_issues": 21,
+    "open_issues": 23,
     "contributors": 30,
     "releases_count": 7,
     "latest_release": {
@@ -168,8 +168,8 @@
       "published_at": "2026-11-10T01:35:15.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:17:05.367Z",
-    "core_checked_at": "2026-12-10T02:17:05.367Z"
+    "checked_at": "2026-12-12T02:16:55.393Z",
+    "core_checked_at": "2026-12-12T02:16:55.393Z"
   },
   "signals": [],
   "images": {

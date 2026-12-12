@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "en",
   "slug": "wechatbridge",
   "url": "https://tesign.com/en/item/wechatbridge/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 2782,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 2807,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:15:35.723Z",
+    "stars_checked_at": "2026-12-12T02:15:31.489Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -129,8 +129,8 @@
       "published_at": "2026-12-02T11:14:15.000Z",
       "prerelease": true
     },
-    "checked_at": "2026-12-10T02:15:35.723Z",
-    "core_checked_at": "2026-12-10T02:15:35.723Z"
+    "checked_at": "2026-12-12T02:15:31.489Z",
+    "core_checked_at": "2026-12-12T02:15:31.489Z"
   },
   "signals": [
     {

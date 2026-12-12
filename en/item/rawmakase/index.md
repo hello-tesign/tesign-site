@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/rawmakase/
 - JSON: https://tesign.com/en/item/rawmakase/index.json
 - Korean Markdown: https://tesign.com/item/rawmakase/index.md
-- Generated: 2026-12-10 02:29 UTC
+- Generated: 2026-12-12 02:30 UTC
 
 ## Numbers
 
-- 1,790 stars — checked on GitHub 2026-12-10 02:15 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
+- 1,798 stars — checked on GitHub 2026-12-12 02:15 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-11 22:00 UTC)
 - 9 Show HN points — observed 2026-10-06 19:35 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-09 22:56 UTC
+- Last commit: 2026-12-11 16:20 UTC
 - Latest release: v0.12.1 (2026-12-07)
-- Contributors: 32
-- Open issues (incl. PRs): 11
+- Contributors: 34
+- Open issues (incl. PRs): 13
 - Made by: an individual
-- Checked on GitHub: 2026-12-10 02:15 UTC
+- Checked on GitHub: 2026-12-12 02:15 UTC
 
 ## Signals and evidence
 

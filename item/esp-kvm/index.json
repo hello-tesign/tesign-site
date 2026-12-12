@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "esp-kvm",
   "url": "https://tesign.com/item/esp-kvm/",
@@ -113,10 +113,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 759,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 765,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:18:30.554Z",
+    "stars_checked_at": "2026-12-12T02:18:14.938Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -147,18 +147,18 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-09T21:15:24.000Z",
+    "pushed_at": "2026-12-11T21:35:23.000Z",
     "owner_type": "Organization",
     "open_issues": 1,
     "contributors": 8,
-    "releases_count": 158,
+    "releases_count": 160,
     "latest_release": {
-      "tag": "v.0.97.1",
-      "published_at": "2026-12-07T21:26:49.000Z",
+      "tag": "v.0.98.1",
+      "published_at": "2026-12-11T21:53:22.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:18:30.554Z",
-    "core_checked_at": "2026-12-10T02:18:30.554Z"
+    "checked_at": "2026-12-12T02:18:14.938Z",
+    "core_checked_at": "2026-12-12T02:18:14.938Z"
   },
   "signals": [
     {

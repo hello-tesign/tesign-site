@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/colibri/
 - JSON: https://tesign.com/en/item/colibri/index.json
 - Korean Markdown: https://tesign.com/item/colibri/index.md
-- Generated: 2026-12-10 02:29 UTC
+- Generated: 2026-12-12 02:30 UTC
 
 ## Numbers
 
-- 55,664 stars — checked on GitHub 2026-12-10 02:16 UTC
-- 7-day +4 observed via GH Archive (as of 2026-12-09 22:00 UTC)
+- 55,922 stars — checked on GitHub 2026-12-12 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-11 22:00 UTC)
 - 937 Show HN points — observed 2026-09-13 15:23 UTC
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
@@ -29,12 +29,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-09 23:48 UTC
+- Last commit: 2026-12-11 11:40 UTC
 - Latest release: v2.4.0 (2026-12-06)
 - Contributors: 258
-- Open issues (incl. PRs): 208
+- Open issues (incl. PRs): 235
 - Made by: an individual
-- Checked on GitHub: 2026-12-10 02:16 UTC
+- Checked on GitHub: 2026-12-12 02:16 UTC
 
 ## Signals and evidence
 

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "artemis",
   "url": "https://tesign.com/item/artemis/",
@@ -113,12 +113,12 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 18830,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 18956,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:16:41.145Z",
+    "stars_checked_at": "2026-12-12T02:16:32.981Z",
     "stars_observed_since_check": 0,
-    "star_delta_24h": 2,
+    "star_delta_24h": null,
     "star_delta_7d": 2,
     "star_delta_30d": 2,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
@@ -134,9 +134,9 @@
       null,
       null,
       null,
+      2,
       null,
-      null,
-      2
+      null
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -149,12 +149,12 @@
   "activity": {
     "pushed_at": "2026-10-01T21:37:15.000Z",
     "owner_type": "Organization",
-    "open_issues": 200,
+    "open_issues": 201,
     "contributors": 8,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-10T02:16:41.145Z",
-    "core_checked_at": "2026-12-10T02:16:41.145Z"
+    "checked_at": "2026-12-12T02:16:32.981Z",
+    "core_checked_at": "2026-12-12T02:16:32.981Z"
   },
   "signals": [],
   "images": {

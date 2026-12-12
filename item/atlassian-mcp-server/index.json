@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "atlassian-mcp-server",
   "url": "https://tesign.com/item/atlassian-mcp-server/",
@@ -85,10 +85,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 1211,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 1215,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:16:15.904Z",
+    "stars_checked_at": "2026-12-12T02:16:07.840Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -121,12 +121,12 @@
   "activity": {
     "pushed_at": "2026-12-01T23:49:43.000Z",
     "owner_type": "Organization",
-    "open_issues": 126,
+    "open_issues": 128,
     "contributors": 18,
     "releases_count": 0,
     "latest_release": null,
-    "checked_at": "2026-12-10T02:16:15.904Z",
-    "core_checked_at": "2026-12-10T02:16:15.904Z"
+    "checked_at": "2026-12-12T02:16:07.840Z",
+    "core_checked_at": "2026-12-12T02:16:07.840Z"
   },
   "signals": [],
   "images": {

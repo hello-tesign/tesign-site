@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "en",
   "slug": "fluxcast",
   "url": "https://tesign.com/en/item/fluxcast/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 535,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 542,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:15:36.858Z",
+    "stars_checked_at": "2026-12-12T02:15:32.627Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -118,9 +118,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-04T21:40:00.000Z",
+    "pushed_at": "2026-12-11T23:14:40.000Z",
     "owner_type": "User",
-    "open_issues": 44,
+    "open_issues": 40,
     "contributors": 32,
     "releases_count": 21,
     "latest_release": {
@@ -128,8 +128,8 @@
       "published_at": "2026-12-04T21:40:00.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:15:36.858Z",
-    "core_checked_at": "2026-12-10T02:15:36.858Z"
+    "checked_at": "2026-12-12T02:15:32.627Z",
+    "core_checked_at": "2026-12-12T02:15:32.627Z"
   },
   "signals": [
     {

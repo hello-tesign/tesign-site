@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "en",
   "slug": "mangodisk",
   "url": "https://tesign.com/en/item/mangodisk/",
@@ -114,10 +114,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 6824,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 6942,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:18:06.317Z",
+    "stars_checked_at": "2026-12-12T02:17:50.901Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -148,9 +148,9 @@
   },
   "ranks": null,
   "activity": {
-    "pushed_at": "2026-12-07T23:07:24.000Z",
+    "pushed_at": "2026-12-10T04:37:49.000Z",
     "owner_type": "User",
-    "open_issues": 9,
+    "open_issues": 11,
     "contributors": 8,
     "releases_count": 29,
     "latest_release": {
@@ -158,8 +158,8 @@
       "published_at": "2026-12-07T23:13:23.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:18:06.317Z",
-    "core_checked_at": "2026-12-10T02:18:06.317Z"
+    "checked_at": "2026-12-12T02:17:50.901Z",
+    "core_checked_at": "2026-12-12T02:17:50.901Z"
   },
   "signals": [
     {

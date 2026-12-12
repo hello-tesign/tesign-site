@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/chat-on-steroids/
 - JSON: https://tesign.com/en/item/chat-on-steroids/index.json
 - Korean Markdown: https://tesign.com/item/chat-on-steroids/index.md
-- Generated: 2026-12-10 02:29 UTC
+- Generated: 2026-12-12 02:30 UTC
 
 ## Numbers
 
-- 5,928 stars — checked on GitHub 2026-12-10 02:16 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-09 22:00 UTC)
+- 5,942 stars — checked on GitHub 2026-12-12 02:16 UTC
+- no 7-day star increase observed (GH Archive) (as of 2026-12-11 22:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
@@ -28,12 +28,12 @@
 
 ## ACTIVITY
 
-- Last commit: 2026-12-09 00:33 UTC
-- Latest release: v2.1.59 (2026-12-09)
-- Contributors: 55
-- Open issues (incl. PRs): 69
+- Last commit: 2026-12-12 00:00 UTC
+- Latest release: canary (2026-12-12) · pre-release
+- Contributors: 56
+- Open issues (incl. PRs): 53
 - Made by: an individual
-- Checked on GitHub: 2026-12-10 02:16 UTC
+- Checked on GitHub: 2026-12-12 02:16 UTC
 
 ## TESIGN TAKE
 

@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-10T02:29:59.534Z",
+  "generated_at": "2026-12-12T02:30:00.278Z",
   "lang": "ko",
   "slug": "litmus",
   "url": "https://tesign.com/item/litmus/",
@@ -84,10 +84,10 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-09T22:00:00.000Z",
-    "stars": 5754,
+    "as_of": "2026-12-11T22:00:00.000Z",
+    "stars": 5758,
     "stars_unit": "GitHub stars",
-    "stars_checked_at": "2026-12-10T02:15:09.329Z",
+    "stars_checked_at": "2026-12-12T02:15:07.862Z",
     "stars_observed_since_check": 0,
     "star_delta_24h": null,
     "star_delta_7d": null,
@@ -120,7 +120,7 @@
   "activity": {
     "pushed_at": "2026-12-05T17:38:23.000Z",
     "owner_type": "Organization",
-    "open_issues": 458,
+    "open_issues": 463,
     "contributors": 335,
     "releases_count": 122,
     "latest_release": {
@@ -128,8 +128,8 @@
       "published_at": "2026-10-15T09:58:53.000Z",
       "prerelease": false
     },
-    "checked_at": "2026-12-10T02:15:09.329Z",
-    "core_checked_at": "2026-12-10T02:15:09.329Z"
+    "checked_at": "2026-12-12T02:15:07.862Z",
+    "core_checked_at": "2026-12-12T02:15:07.862Z"
   },
   "signals": [],
   "images": {
