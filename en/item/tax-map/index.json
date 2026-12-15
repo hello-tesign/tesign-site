@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-12T02:30:00.278Z",
+  "generated_at": "2026-12-15T22:55:22.389Z",
   "lang": "en",
   "slug": "tax-map",
   "url": "https://tesign.com/en/item/tax-map/",
@@ -84,7 +84,7 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-11T22:00:00.000Z",
+    "as_of": "2026-12-12T21:00:00.000Z",
     "stars": 1,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:18:46.058Z",

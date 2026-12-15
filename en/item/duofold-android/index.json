@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-12T02:30:00.278Z",
+  "generated_at": "2026-12-15T22:55:22.389Z",
   "lang": "en",
   "slug": "duofold-android",
   "url": "https://tesign.com/en/item/duofold-android/",
@@ -100,7 +100,7 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-11T22:00:00.000Z",
+    "as_of": "2026-12-12T21:00:00.000Z",
     "stars": 222,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:16:57.499Z",

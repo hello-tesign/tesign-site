@@ -5,7 +5,7 @@
 - Page: https://tesign.com/en/item/seasonmap/
 - JSON: https://tesign.com/en/item/seasonmap/index.json
 - Korean Markdown: https://tesign.com/item/seasonmap/index.md
-- Generated: 2026-12-12 02:30 UTC
+- Generated: 2026-12-15 22:55 UTC
 
 ## Numbers
 
