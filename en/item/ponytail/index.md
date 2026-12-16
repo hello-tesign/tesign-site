@@ -5,17 +5,17 @@
 - Page: https://tesign.com/en/item/ponytail/
 - JSON: https://tesign.com/en/item/ponytail/index.json
 - Korean Markdown: https://tesign.com/item/ponytail/index.md
-- Generated: 2026-12-15 22:55 UTC
+- Generated: 2026-12-16 02:30 UTC
 
 ## RANKS
 
-- All-time #3 · AI #3 · DEV TOOLS #2 (As of 2026-12-12 21:00 UTC)
+- All-time #3 · AI #3 · DEV TOOLS #2 (As of 2026-12-13 21:00 UTC)
 
 ## Numbers
 
-- 209,476 stars — checked on GitHub 2026-12-12 02:16 UTC (+7 observed since the check)
-- 7-day +17 observed via GH Archive (as of 2026-12-12 21:00 UTC)
-- 24h +11 ★ · 30d +17 ★ (as of 2026-12-12 21:00 UTC)
+- 209,495 stars — checked on GitHub 2026-12-12 02:16 UTC (+26 observed since the check)
+- 7-day +32 observed via GH Archive (as of 2026-12-13 21:00 UTC)
+- 24h +19 ★ · 30d +32 ★ (as of 2026-12-13 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE

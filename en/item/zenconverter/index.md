@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/zenconverter/
 - JSON: https://tesign.com/en/item/zenconverter/index.json
 - Korean Markdown: https://tesign.com/item/zenconverter/index.md
-- Generated: 2026-12-15 22:55 UTC
+- Generated: 2026-12-16 02:30 UTC
 
 ## Numbers
 
 - 2,101 stars — checked on GitHub 2026-12-12 02:17 UTC
-- no 7-day star increase observed (GH Archive) (as of 2026-12-12 21:00 UTC)
+- no 7-day star increase observed (GH Archive) (as of 2026-12-13 21:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
