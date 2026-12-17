@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-16T02:30:00.161Z",
+  "generated_at": "2026-12-17T02:30:01.423Z",
   "lang": "ko",
   "slug": "enzo",
   "url": "https://tesign.com/item/enzo/",
@@ -84,7 +84,7 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-13T21:00:00.000Z",
+    "as_of": "2026-12-15T09:00:00.000Z",
     "stars": 126,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:15:37.034Z",

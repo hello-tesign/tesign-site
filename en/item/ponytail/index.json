@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-16T02:30:00.161Z",
+  "generated_at": "2026-12-17T02:30:01.423Z",
   "lang": "en",
   "slug": "ponytail",
   "url": "https://tesign.com/en/item/ponytail/",
@@ -109,14 +109,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-13T21:00:00.000Z",
-    "stars": 209495,
+    "as_of": "2026-12-15T09:00:00.000Z",
+    "stars": 209499,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:16:30.571Z",
-    "stars_observed_since_check": 26,
-    "star_delta_24h": 19,
-    "star_delta_7d": 32,
-    "star_delta_30d": 32,
+    "stars_observed_since_check": 30,
+    "star_delta_24h": null,
+    "star_delta_7d": 36,
+    "star_delta_30d": 36,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -128,11 +128,11 @@
       null,
       null,
       null,
-      null,
-      null,
       2,
       15,
-      15
+      15,
+      4,
+      null
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
@@ -142,7 +142,7 @@
     "method": "Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours."
   },
   "ranks": {
-    "as_of": "2026-12-13T21:00:00.000Z",
+    "as_of": "2026-12-15T09:00:00.000Z",
     "all_time": 3,
     "rising": {
       "24h": null,
