@@ -5,16 +5,17 @@
 - Page: https://tesign.com/en/item/ui-ux-pro-max-skill/
 - JSON: https://tesign.com/en/item/ui-ux-pro-max-skill/index.json
 - Korean Markdown: https://tesign.com/item/ui-ux-pro-max-skill/index.md
-- Generated: 2026-12-17 02:30 UTC
+- Generated: 2026-12-18 02:29 UTC
 
 ## RANKS
 
-- All-time #6 · AI #6 · DESIGN #1 (As of 2026-12-15 09:00 UTC)
+- All-time #6 · AI #6 · DESIGN #1 (As of 2026-12-17 15:00 UTC)
 
 ## Numbers
 
-- 162,640 stars — checked on GitHub 2026-12-12 02:15 UTC (+2 observed since the check)
-- 7-day +6 observed via GH Archive (as of 2026-12-15 09:00 UTC)
+- 162,642 stars — checked on GitHub 2026-12-12 02:15 UTC (+4 observed since the check)
+- 7-day +6 observed via GH Archive (as of 2026-12-17 15:00 UTC)
+- 24h +2 ★ · 30d +6 ★ (as of 2026-12-17 15:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE

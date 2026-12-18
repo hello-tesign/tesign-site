@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-17T02:30:01.423Z",
+  "generated_at": "2026-12-18T02:29:59.752Z",
   "lang": "ko",
   "slug": "orca",
   "url": "https://tesign.com/item/orca/",
@@ -120,14 +120,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-15T09:00:00.000Z",
-    "stars": 175940,
+    "as_of": "2026-12-17T15:00:00.000Z",
+    "stars": 175972,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:16:44.983Z",
-    "stars_observed_since_check": 45,
-    "star_delta_24h": 11,
-    "star_delta_7d": 99,
-    "star_delta_30d": 99,
+    "stars_observed_since_check": 77,
+    "star_delta_24h": 14,
+    "star_delta_7d": 101,
+    "star_delta_30d": 101,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -137,13 +137,13 @@
       null,
       null,
       null,
-      null,
       24,
-      30,
       18,
       10,
       10,
-      7
+      13,
+      12,
+      14
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
