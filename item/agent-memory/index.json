@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-18T02:29:59.752Z",
+  "generated_at": "2026-12-22T02:30:01.111Z",
   "lang": "ko",
   "slug": "agent-memory",
   "url": "https://tesign.com/item/agent-memory/",
@@ -113,14 +113,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-17T15:00:00.000Z",
-    "stars": 4052,
+    "as_of": "2026-12-21T19:00:00.000Z",
+    "stars": 4055,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:16:48.974Z",
-    "stars_observed_since_check": 0,
+    "stars_observed_since_check": 3,
     "star_delta_24h": null,
-    "star_delta_7d": null,
-    "star_delta_30d": null,
+    "star_delta_7d": 3,
+    "star_delta_30d": 3,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -134,7 +134,7 @@
       null,
       null,
       null,
-      null,
+      3,
       null,
       null
     ],

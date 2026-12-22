@@ -5,12 +5,12 @@
 - Page: https://tesign.com/en/item/genoffice/
 - JSON: https://tesign.com/en/item/genoffice/index.json
 - Korean Markdown: https://tesign.com/item/genoffice/index.md
-- Generated: 2026-12-18 02:29 UTC
+- Generated: 2026-12-22 02:30 UTC
 
 ## Numbers
 
 - 14,469 stars — checked on GitHub 2026-12-12 02:17 UTC (+2 observed since the check)
-- 7-day +2 observed via GH Archive (as of 2026-12-17 15:00 UTC)
+- 7-day +2 observed via GH Archive (as of 2026-12-21 19:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE
