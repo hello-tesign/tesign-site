@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-23T02:30:02.081Z",
+  "generated_at": "2026-12-24T02:30:00.417Z",
   "lang": "en",
   "slug": "laranode",
   "url": "https://tesign.com/en/item/laranode/",
@@ -86,7 +86,7 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-22T22:00:00.000Z",
+    "as_of": "2026-12-23T21:00:00.000Z",
     "stars": 650,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:18:39.299Z",

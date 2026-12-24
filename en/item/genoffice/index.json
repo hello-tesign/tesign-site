@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-23T02:30:02.081Z",
+  "generated_at": "2026-12-24T02:30:00.417Z",
   "lang": "en",
   "slug": "genoffice",
   "url": "https://tesign.com/en/item/genoffice/",
@@ -112,14 +112,14 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-22T22:00:00.000Z",
-    "stars": 14469,
+    "as_of": "2026-12-23T21:00:00.000Z",
+    "stars": 14467,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:17:38.044Z",
-    "stars_observed_since_check": 2,
+    "stars_observed_since_check": 0,
     "star_delta_24h": null,
-    "star_delta_7d": 2,
-    "star_delta_30d": 2,
+    "star_delta_7d": null,
+    "star_delta_30d": null,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
       null,
@@ -129,7 +129,7 @@
       null,
       null,
       null,
-      2,
+      null,
       null,
       null,
       null,

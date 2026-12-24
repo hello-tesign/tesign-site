@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-23T02:30:02.081Z",
+  "generated_at": "2026-12-24T02:30:00.417Z",
   "lang": "ko",
   "slug": "assay",
   "url": "https://tesign.com/item/assay/",
@@ -84,7 +84,7 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-22T22:00:00.000Z",
+    "as_of": "2026-12-23T21:00:00.000Z",
     "stars": 109,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:15:29.308Z",
