@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-24T02:30:00.417Z",
+  "generated_at": "2026-12-26T02:30:00.852Z",
   "lang": "en",
   "slug": "design-studio-ai",
   "url": "https://tesign.com/en/item/design-studio-ai/",
@@ -110,7 +110,7 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-23T21:00:00.000Z",
+    "as_of": "2026-12-25T16:00:00.000Z",
     "stars": 236,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:17:15.657Z",

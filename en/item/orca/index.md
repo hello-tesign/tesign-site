@@ -5,13 +5,13 @@
 - Page: https://tesign.com/en/item/orca/
 - JSON: https://tesign.com/en/item/orca/index.json
 - Korean Markdown: https://tesign.com/item/orca/index.md
-- Generated: 2026-12-24 02:30 UTC
+- Generated: 2026-12-26 02:30 UTC
 
 ## Numbers
 
-- 176,023 stars — checked on GitHub 2026-12-12 02:16 UTC (+128 observed since the check)
-- 7-day +128 observed via GH Archive (as of 2026-12-23 21:00 UTC)
-- 24h +10 ★ · 30d +128 ★ (as of 2026-12-23 21:00 UTC)
+- 176,025 stars — checked on GitHub 2026-12-12 02:16 UTC (+130 observed since the check)
+- 7-day +130 observed via GH Archive (as of 2026-12-25 16:00 UTC)
+- 24h +18 ★ · 30d +130 ★ (as of 2026-12-25 16:00 UTC)
 - Star total = the value last checked on GitHub (stars_checked_at) + increases observed via GH Archive since. The 24h · 7d · 30d gains are GH Archive hourly events summed to the reference time (as_of). No score of ours.
 
 ## AT A GLANCE

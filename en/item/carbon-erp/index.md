@@ -5,7 +5,7 @@
 - Page: https://tesign.com/en/item/carbon-erp/
 - JSON: https://tesign.com/en/item/carbon-erp/index.json
 - Korean Markdown: https://tesign.com/item/carbon-erp/index.md
-- Generated: 2026-12-24 02:30 UTC
+- Generated: 2026-12-26 02:30 UTC
 
 ## Numbers
 

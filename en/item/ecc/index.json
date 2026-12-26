@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-24T02:30:00.417Z",
+  "generated_at": "2026-12-26T02:30:00.852Z",
   "lang": "en",
   "slug": "ecc",
   "url": "https://tesign.com/en/item/ecc/",
@@ -114,18 +114,16 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-23T21:00:00.000Z",
-    "stars": 321389,
+    "as_of": "2026-12-25T16:00:00.000Z",
+    "stars": 321391,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:16:28.571Z",
-    "stars_observed_since_check": 6,
-    "star_delta_24h": null,
-    "star_delta_7d": 6,
-    "star_delta_30d": 6,
+    "stars_observed_since_check": 8,
+    "star_delta_24h": 2,
+    "star_delta_7d": 8,
+    "star_delta_30d": 8,
     "star_delta_unit": "GitHub stars gained in the window, GH Archive events summed to as_of",
     "spark_14d": [
-      null,
-      null,
       null,
       null,
       null,
@@ -137,7 +135,9 @@
       null,
       4,
       null,
-      null
+      null,
+      null,
+      2
     ],
     "hf_likes": null,
     "hf_likes_observed_at": null,
