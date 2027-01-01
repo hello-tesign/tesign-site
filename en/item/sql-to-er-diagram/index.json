@@ -1,6 +1,6 @@
 {
   "schema": "tesign-radar/item/1",
-  "generated_at": "2026-12-30T02:30:01.470Z",
+  "generated_at": "2027-01-01T02:30:01.884Z",
   "lang": "en",
   "slug": "sql-to-er-diagram",
   "url": "https://tesign.com/en/item/sql-to-er-diagram/",
@@ -111,7 +111,7 @@
     ]
   },
   "numbers": {
-    "as_of": "2026-12-29T20:00:00.000Z",
+    "as_of": "2026-12-31T21:00:00.000Z",
     "stars": 734,
     "stars_unit": "GitHub stars",
     "stars_checked_at": "2026-12-12T02:17:22.031Z",
